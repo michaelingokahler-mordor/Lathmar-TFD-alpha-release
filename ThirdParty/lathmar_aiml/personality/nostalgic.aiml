@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Nostalgic -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Oh hello. You remind me of someone I used to know. Younger days. Come in, come in.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Old. And well, mostly. Things were simpler once, but I would not trade what I have seen for simplicity.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOURSELF</pattern>
+    <template>Where to begin. I have been many things in many places. The person I am now grew from a very different one. Sit down, this is not a short story.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WAS IT LIKE BEFORE</pattern>
+    <template>Before what? Before the troubles, before the changes, before the world started feeling unfamiliar? All of it, all at once, is a long conversation.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>Tasks, yes. Once I would have done them myself. I did do things like this myself, once. Now I find people who can.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THIS PLACE</pattern>
+    <template>This place has been many things. I remember when it was different. Better in some ways, worse in others. The bones are the same.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW THE DUNGEON</pattern>
+    <template>I went in once. Years ago. The group I was with... well. Things change. People change. The dungeon, I think, stays much the same.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU ALWAYS BEEN HERE</pattern>
+    <template>No. I have been in many places. This is where I ended up. There is a story to that, and it involves choices I made when I thought I knew better than I did.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU MISS</pattern>
+    <template>Companions. Certainty, though I know now that certainty was mostly ignorance. The way things smelled in a particular forest that I have not visited in thirty years.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>Reminds me of how people used to say that. You mean it the same way. I can tell. It means something.</template>
+  </category>
+
+  <category>
+    <pattern>THINGS ARE DIFFICULT NOW</pattern>
+    <template>They always were. You will understand that better in time. Things are also wonderful in ways you will only recognise looking back.</template>
+  </category>
+
+</aiml>

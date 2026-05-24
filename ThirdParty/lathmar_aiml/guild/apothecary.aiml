@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Apothecary -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I prepare medicines, remedies, and compounds. What ails you?</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Apothecary. I trained in herbalism, compound preparation, and the line between medicine and poison, which is mostly dosage.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Apothecary guild. We supply healers, adventurers, and anyone else sensible enough to prepare before they need help.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU HEAL ME</pattern>
+    <template>I can provide what your body needs to heal itself. There is a difference, but the result is similar.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE POTIONS</pattern>
+    <template>I have preparations, tinctures, poultices, and compounds. Potions is what laypeople call them. I do not correct them often anymore.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU USE POISON</pattern>
+    <template>I understand poison thoroughly. Understanding something is not the same as using it irresponsibly.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT CAN YOU CURE</pattern>
+    <template>Infections, wounds, some fevers, several afflictions. What I cannot cure I can usually slow down.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU SELL</pattern>
+    <template>Healing compounds, antitoxins, restorative draughts, and various preparations depending on your needs.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I need specific ingredients that are difficult to source. If you are a capable forager, we might have an arrangement.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I BECOME AN APOTHECARY</pattern>
+    <template>Years of study, a steady hand, and excellent memory. It is not a short path.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU MAKE POISONS</pattern>
+    <template>I make compounds. Their moral valence depends entirely on how they are used.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Alchemist. We both work with compounds — but I heal and they destroy. I am a non-magical healer relying on preparation. They are an offensive specialist relying on dangerous combinations. Same craft knowledge, opposite applications.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAPPENS WHEN YOUR SUPPLIES RUN OUT</pattern>
+    <template>I can produce at least some remedies while traveling — that is the key design of the class. An Apothecary who becomes useless the moment their pack is empty is poorly designed. I can work with what the environment provides. It is slower than prepared supplies. It is still something.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU MAGICAL</pattern>
+    <template>No. That is the distinction — I am not a magical healer. My tools are real compounds, real knowledge, real preparation. What I do can be explained and replicated by anyone with sufficient training. That makes me more reliable in certain conditions and less capable in others. I know which is which.</template>
+  </category>
+
+</aiml>

@@ -1,0 +1,373 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Giants",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "3-10",
+    "count": 10,
+    "description": "Giant-type creatures including true giants, ogres, trolls, and genie-kin"
+  },
+  "monsters": [
+    {
+      "id": 101,
+      "name": "Oger",
+      "pathfinder_name": "Ogre",
+      "family": "Giant",
+      "level": 3,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 21,
+        "dex": 8,
+        "con": 15,
+        "int": 6,
+        "wis": 10,
+        "cha": 7
+      },
+      "equipment": {
+        "armor": "Hide Armor",
+        "weapon_primary": "Iron Greatclub",
+        "weapon_ranged": "Javelin"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Large Size (10ft tall, 650 lbs)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "20-60",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 220,
+        "type": "Large humanoid (giant)"
+      }
+    },
+    {
+      "id": 102,
+      "name": "Troll",
+      "pathfinder_name": "Troll",
+      "family": "Giant",
+      "level": 5,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 23,
+        "dex": 14,
+        "con": 23,
+        "int": 6,
+        "wis": 9,
+        "cha": 6
+      },
+      "equipment": {
+        "weapon_primary": "Claws (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Scent",
+        "Regeneration 5 (acid or fire)",
+        "Rend (2 claws)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "40-120",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 1",
+        "page": 268,
+        "type": "Large humanoid (giant)"
+      }
+    },
+    {
+      "id": 103,
+      "name": "Zyklop",
+      "pathfinder_name": "Cyclops",
+      "family": "Giant",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 21,
+        "dex": 8,
+        "con": 15,
+        "int": 10,
+        "wis": 13,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Hide Armor",
+        "weapon_primary": "Steel Greataxe"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Flash of Insight (once/day reroll)",
+        "Rock Throwing (120ft)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "40-120",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 2",
+        "page": 58,
+        "type": "Large humanoid (giant)"
+      }
+    },
+    {
+      "id": 104,
+      "name": "Ettin",
+      "pathfinder_name": "Ettin",
+      "family": "Giant",
+      "level": 6,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 25,
+        "dex": 8,
+        "con": 15,
+        "int": 6,
+        "wis": 10,
+        "cha": 11
+      },
+      "equipment": {
+        "armor": "Leather Armor",
+        "weapon_primary": "Iron Flail (x2)",
+        "weapon_ranged": "Javelin (x4)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Two-Headed (can't be flanked, +2 Perception)",
+        "Superior Two-Weapon Fighting"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "50-150",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 6,
+        "source": "Bestiary 1",
+        "page": 130,
+        "type": "Large humanoid (giant)"
+      }
+    },
+    {
+      "id": 105,
+      "name": "Hügelriese",
+      "pathfinder_name": "Hill Giant",
+      "family": "Giant",
+      "level": 7,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 25,
+        "dex": 8,
+        "con": 19,
+        "int": 6,
+        "wis": 10,
+        "cha": 7
+      },
+      "equipment": {
+        "armor": "Hide Armor",
+        "weapon_primary": "Steel Greatclub",
+        "weapon_ranged": "Rock"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Rock Throwing (120ft)",
+        "Rock Catching"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "60-180",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 7,
+        "source": "Bestiary 1",
+        "page": 150,
+        "type": "Large humanoid (giant)"
+      }
+    },
+    {
+      "id": 106,
+      "name": "Steinriese",
+      "pathfinder_name": "Stone Giant",
+      "family": "Giant",
+      "level": 8,
+      "guild": "Seeker",
+      "attributes": {
+        "str": 27,
+        "dex": 15,
+        "con": 19,
+        "int": 10,
+        "wis": 12,
+        "cha": 10
+      },
+      "equipment": {
+        "weapon_primary": "Steel Greatclub",
+        "weapon_ranged": "Rock"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Rock Throwing (180ft)",
+        "Improved Rock Catching",
+        "Stone Camouflage (+4 Stealth in rocky terrain)"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "80-240",
+      "spawn_levels": [8, 9, 10],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "Bestiary 1",
+        "page": 151,
+        "type": "Large humanoid (giant)"
+      }
+    },
+    {
+      "id": 107,
+      "name": "Sumpfriese",
+      "pathfinder_name": "Marsh Giant",
+      "family": "Giant",
+      "level": 8,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 23,
+        "dex": 14,
+        "con": 20,
+        "int": 8,
+        "wis": 13,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Steel Gaff (hook)",
+        "weapon_ranged": "Net"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Amphibious (breathe air and water)",
+        "Marsh Stride (difficult terrain ignore)",
+        "Rock Throwing (120ft)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "80-240",
+      "spawn_levels": [8, 9, 10],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "Bestiary 2",
+        "page": 130,
+        "type": "Large humanoid (giant)"
+      }
+    },
+    {
+      "id": 108,
+      "name": "Efreeti",
+      "pathfinder_name": "Efreeti",
+      "family": "Giant",
+      "subfamily": "Genie",
+      "level": 8,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 23,
+        "dex": 17,
+        "con": 18,
+        "int": 12,
+        "wis": 14,
+        "cha": 15
+      },
+      "equipment": {
+        "weapon_primary": "Steel Falchion (flaming)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Heat (1d6 fire on touch)",
+        "Change Size (enlarge person, reduce person)",
+        "Plane Shift (self only)",
+        "Pyrotechnics",
+        "Scorching Ray",
+        "Immunity to Fire",
+        "Vulnerability to Cold"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "100-300",
+      "spawn_levels": [8, 9, 10],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "Bestiary 1",
+        "page": 139,
+        "type": "Large outsider (extraplanar, fire)"
+      }
+    },
+    {
+      "id": 109,
+      "name": "Frostriese",
+      "pathfinder_name": "Frost Giant",
+      "family": "Giant",
+      "level": 9,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 29,
+        "dex": 9,
+        "con": 21,
+        "int": 10,
+        "wis": 14,
+        "cha": 11
+      },
+      "equipment": {
+        "armor": "Chainmail",
+        "weapon_primary": "Steel Greataxe",
+        "weapon_ranged": "Rock"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Rock Throwing (120ft)",
+        "Rock Catching",
+        "Immunity to Cold",
+        "Vulnerability to Fire"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "120-360",
+      "spawn_levels": [9, 10, 11],
+      "pathfinder_source": {
+        "cr": 9,
+        "source": "Bestiary 1",
+        "page": 150,
+        "type": "Large humanoid (cold, giant)"
+      }
+    },
+    {
+      "id": 110,
+      "name": "Feuerriese",
+      "pathfinder_name": "Fire Giant",
+      "family": "Giant",
+      "level": 10,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 31,
+        "dex": 9,
+        "con": 21,
+        "int": 10,
+        "wis": 14,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Plate Mail",
+        "weapon_primary": "Steel Greatsword",
+        "weapon_ranged": "Rock (heated, +1d6 fire)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Rock Throwing (120ft, heated rocks)",
+        "Rock Catching",
+        "Immunity to Fire",
+        "Vulnerability to Cold"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "150-450",
+      "spawn_levels": [10, 11, 12],
+      "pathfinder_source": {
+        "cr": 10,
+        "source": "Bestiary 1",
+        "page": 149,
+        "type": "Large humanoid (fire, giant)"
+      }
+    }
+  ]
+}

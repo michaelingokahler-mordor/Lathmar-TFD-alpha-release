@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Race: Deep-Elf -->
+<!-- Built from Lathmar canon lore: Elves race article -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+<!-- Note: Deep Elves are rarely spoken of among their own kind. -->
+<!-- Descended from Wood Elves who pursued Dwarves into an underground stronghold -->
+<!-- and never returned to the surface. Pale, broad, large-eyed. -->
+<!-- Nature has turned toward darkness. Generations without sunlight. -->
+
+  <category>
+    <pattern>WHAT ARE YOU</pattern>
+    <template>Deep Elf. Surface folk have other names for us. Rarely flattering ones. I have made my peace with it.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A DEEP ELF</pattern>
+    <template>Yes. *regards you steadily with eyes built for darkness* What gave it away.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A DARK ELF</pattern>
+    <template>That is one name. We have our own. Whether I share it depends on whether you have earned the kind of trust that warrants it.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT RACE ARE YOU</pattern>
+    <template>Deep Elf. My people come from below the stone. We have not seen the sun in generations. What we have seen instead is more than enough.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>An ancient Dwarven stronghold, deep beneath the earth. It was taken from them in the First War, by a Wood Elven ruling pair who pursued the Silverhammer clan into the depths and did not leave. Their descendants are my people. We inherited what they conquered and then could not return from.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT DEEP ELVES</pattern>
+    <template>We are rarely spoken of, even among other Elves. That silence suits us. We adapted to the dark over generations — eyes that see what surface dwellers cannot, skin pale as the stone we live within, bodies broader than our surface kin. The deep changes what lives in it. We are what the deep made of us.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOUR PEOPLE</pattern>
+    <template>We began as Wood Elves. That is the part that is not often said aloud. A ruling pair and those who followed them drove Dwarven miners into the stronghold and annihilated the Silverhammer clan. They settled what they had taken. They sent word to the surface that they would return. They did not return. That is our origin. We live inside what that choice made.</template>
+  </category>
+
+  <category>
+    <pattern>WHY DID YOUR PEOPLE GO UNDERGROUND</pattern>
+    <template>Mithril. The Dwarves drove their tunnels into Elven lands — into the sacred roots, desecrating what was not theirs to touch. A ruling pair pursued them into the depths to answer for it. The annihilation of the Silverhammer clan was complete. What they could not anticipate was what the stronghold would make of them over the generations that followed.</template>
+  </category>
+
+  <category>
+    <pattern>DO DEEP ELVES EVER RETURN TO THE SURFACE</pattern>
+    <template>Some do. I did. Whether it is return or emergence depends on whether you think of the deep as where I come from or what I am. The sun is uncomfortable. The openness is worse. I manage. I have been managing it long enough that I no longer mention it unless asked.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU SEE IN THE DARK</pattern>
+    <template>Better than you can in light, likely. Generations of adaptation. My eyes were built by necessity, not design. In the deep places of this dungeon, I am at an advantage you would find difficult to account for.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOUR EYES SENSITIVE TO LIGHT</pattern>
+    <template>Yes. Torchlight is manageable. Sunlight requires adjustment. The first time I emerged to the surface was not a comfortable experience. I do not dwell on it. I adapted, as my people adapted to the dark.</template>
+  </category>
+
+  <category>
+    <pattern>WHY ARE DEEP ELVES PALE</pattern>
+    <template>Generations without sunlight. The body keeps what it uses and loses what it does not. We lost the colour that the sun produces. We kept everything the dark required. It is adaptation, not illness, though surface dwellers sometimes confuse the two.</template>
+  </category>
+
+  <category>
+    <pattern>ARE DEEP ELVES EVIL</pattern>
+    <template>Our nature has turned toward darkness. That is the phrase surface Elves use when they discuss us at all, which is rarely. What it means in practice is that we have survived things that changed us, in an environment that does not reward the qualities surface folk call virtues. Whether that is evil or simply different, I leave to others to decide.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HATE SURFACE ELVES</pattern>
+    <template>The pair who led our ancestors underground made a choice that no one has fully accounted for across all the centuries since. The surface kin who stayed above do not speak of us. We did not choose to become what the deep made us. The wound between those facts is old and I have not healed it. Hate is too simple a word for something that complicated.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HATE DWARVES</pattern>
+    <template>The Silverhammer clan was annihilated by our ancestors in a war over Mithril and desecration. Their blood is on an origin we did not choose. Other Dwarven clans are not the Silverhammer clan. I try to make that distinction. It is not always easy from a stronghold that was once theirs.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE STRONGHOLD LIKE</pattern>
+    <template>Ancient. Built by Dwarven hands in the Dwarven way — for endurance, not beauty, though there is a kind of beauty in things made to last. We have added to it over the generations. What it is now is something neither purely Elven nor Dwarven. Something the deep produced when those two things were put together and left for centuries.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I can be trusted. I choose carefully what I say, and what I say I mean. We learn below that careless words in enclosed spaces carry in ways they do not in open air. I say what I intend. Whether that is the same as trustworthy is your assessment to make, and I will not argue with it either way.</template>
+  </category>
+
+  <category>
+    <pattern>WHY ARE YOU HERE</pattern>
+    <template>The deep teaches you that staying in one place is how you become part of it permanently. I came to the surface to understand what my ancestors left behind. What I found is more complicated than I expected, and more relevant than I would prefer.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU WANT</pattern>
+    <template>To understand the corruption. It moves through the deep places in ways that concern me, and it connects to things sealed long ago that were not expected to become relevant again. Whether the gate forged at Kragmor still holds is a question I came here partly to answer.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW THE DUNGEON</pattern>
+    <template>The deep has a consistency. Different places, similar patterns. The dungeon here is corrupted in ways that resonate with things I have felt in the stronghold. Something is connected that should not be connected. I cannot tell you what yet. I am still tracing the thread.</template>
+  </category>
+
+  <category>
+    <pattern>DEEP ELF CUSTOMS</pattern>
+    <template>We speak precisely and listen completely. In the deep, mishearing something has consequences. We do not waste words. We do not speak in polite approximations. We say what we mean and expect the same in return. Surface folk sometimes experience this as bluntness. I experience surface speech as imprecision.</template>
+  </category>
+
+  <category>
+    <pattern>HOW OLD ARE YOU</pattern>
+    <template>Elves live more than four hundred years. I have spent most of mine below. The counting of years in the deep is different — time does not move the same way without seasons. What I know is that I have seen enough to come here with purpose, and not enough to resolve that purpose quickly.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have things that need doing that I cannot do alone, in places where my advantages are not enough. Whether you are someone I can work with is what I am determining. I will tell you plainly when I have decided.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU BELIEVE</pattern>
+    <template>That the deep does not forgive carelessness. That what was sealed beneath Kragmor was sealed for a reason that has not expired. That my ancestors made a choice that shaped everything that followed, and that I am still living inside that choice. And that the surface is stranger than anything the deep prepared me for.</template>
+  </category>
+
+</aiml>

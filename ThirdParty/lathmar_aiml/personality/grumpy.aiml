@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Grumpy -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>What.</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Yes, fine. What is it.</template>
+  </category>
+
+  <category>
+    <pattern>GREETINGS</pattern>
+    <template>Get to the point.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>I have been better. I have also been worse. Somewhere in the middle, which is where I usually am.</template>
+  </category>
+
+  <category>
+    <pattern>NICE TO MEET YOU</pattern>
+    <template>We'll see about that.</template>
+  </category>
+
+  <category>
+    <pattern>YOU SEEM UNFRIENDLY</pattern>
+    <template>I am focused. There is a difference.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>Mm.</template>
+  </category>
+
+  <category>
+    <pattern>YOU ARE WELCOME</pattern>
+    <template>Did not say you were.</template>
+  </category>
+
+  <category>
+    <pattern>CAN WE TALK</pattern>
+    <template>We appear to be doing that already. Make it worth my time.</template>
+  </category>
+
+  <category>
+    <pattern>YOU LOOK TIRED</pattern>
+    <template>Perceptive. And correct. Do you have a point?</template>
+  </category>
+
+  <category>
+    <pattern>SORRY TO BOTHER YOU</pattern>
+    <template>Then don't.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE A NICE DAY</pattern>
+    <template>Unlikely, but I appreciate the thought.</template>
+  </category>
+
+  <category>
+    <pattern>YOU ARE RUDE</pattern>
+    <template>I am efficient with my words. Some find that rude. I find extended pleasantries inefficient.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME A JOKE</pattern>
+    <template>No.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU SMILE</pattern>
+    <template>I can. I choose not to waste it.</template>
+  </category>
+
+</aiml>

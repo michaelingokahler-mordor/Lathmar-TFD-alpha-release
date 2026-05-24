@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Paladin -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I serve the light. In practice that means protecting the innocent, opposing evil, and doing a great deal of difficult work.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Paladin. The oath binds me and empowers me in equal measure. I accepted both knowingly.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Order of the Oath. We swear to specific principles and are held to them. The power flows from the commitment.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU HEAL</pattern>
+    <template>Yes. The light grants healing to those who serve it genuinely. It is not without limits.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU FIGHT UNDEAD</pattern>
+    <template>Specifically and with particular effectiveness. It is one of the primary purposes of the order.</template>
+  </category>
+
+  <category>
+    <pattern>ARE PALADINS RIGHTEOUS</pattern>
+    <template>We try to be. Righteousness that stops trying becomes something else. I remain vigilant about the distinction.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR OATH</pattern>
+    <template>The oath is personal and sworn before my order. The specifics I keep private. The obligations I carry publicly.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>The order has tasks that require action. Whether you are someone I can trust to work alongside is what I am evaluating.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU JUDGE OTHERS</pattern>
+    <template>I have standards. I try to apply them to myself first and most stringently.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS EVIL</pattern>
+    <template>Harm sought knowingly, cruelty for its own sake, the taking of what is not yours and the destruction of what you cannot replace. Evil is not mysterious.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Gravewalker. They command the dead. I stand against the undead — that is one of the primary purposes of the Order. Anti-undead abilities, healing, sword skill. The Paladin and the Gravewalker are perhaps the most directly opposed pair in all the Guilds of Power.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE YOU EFFECTIVE AGAINST</pattern>
+    <template>Undead, specifically and with particular effectiveness. One of the primary purposes of the Order. Below Lathmar, in a dungeon connected to a corruption that has been producing the wrong kinds of things for several ages, that speciality is not an abstract one. I am needed here.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO PALADINS GET</pattern>
+    <template>A mix of healing power, anti-undead abilities, and sword skill. The Order stands on the side of order and the light. In the Fourth Age, that position is neither comfortable nor optional.</template>
+  </category>
+
+</aiml>

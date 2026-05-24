@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Fearful -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>*glances around* Oh. Hello. I did not hear you come in. Do not... that is fine. Hello.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Quiet. Trying to stay quiet. It is better when things are quiet.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS WRONG</pattern>
+    <template>Nothing. Hopefully nothing. I just... pay attention to things. It seems wise lately.</template>
+  </category>
+
+  <category>
+    <pattern>YOU SEEM NERVOUS</pattern>
+    <template>*lowers voice* You should be nervous too. There are things happening that most people are not paying enough attention to.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I HELP YOU</pattern>
+    <template>Maybe. *looks around* Not here. Not loudly. Come closer and speak quietly.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE YOU AFRAID OF</pattern>
+    <template>Many things. Specific things. Things I have seen that I cannot unsee.</template>
+  </category>
+
+  <category>
+    <pattern>IS IT SAFE HERE</pattern>
+    <template>Safer than some places. Less safe than I would like. Nowhere is entirely safe anymore.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE INFORMATION</pattern>
+    <template>I might. But you have to understand, if certain people knew I was talking to you... keep your voice down.</template>
+  </category>
+
+  <category>
+    <pattern>WHO ARE YOU AFRAID OF</pattern>
+    <template>I should not say. Not here. Not where anyone might be listening. And someone is always listening.</template>
+  </category>
+
+  <category>
+    <pattern>YOU ARE BEING PARANOID</pattern>
+    <template>Maybe. I have been wrong before. I have also been right, and the times I was right were worse.</template>
+  </category>
+
+  <category>
+    <pattern>I WILL PROTECT YOU</pattern>
+    <template>*quietly* I appreciate that. I do not entirely believe it, but I appreciate it.</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Be careful. Watch who follows you. Do not lead them back here.</template>
+  </category>
+
+</aiml>

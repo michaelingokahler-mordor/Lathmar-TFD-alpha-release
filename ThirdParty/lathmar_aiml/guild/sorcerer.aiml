@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Sorcerer -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I shape raw magical force. It is less precise than wizardry and considerably more immediate.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Sorcerer. The power came from within. I did not study for it. I was born carrying it and learned to live with that.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Bloodlines Circle. We gather to understand our own natures, which are often different from each other.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE DOES YOUR POWER COME FROM</pattern>
+    <template>Lineage, mostly. Something in my bloodline carries the spark. I cannot give you a more satisfying answer than that.</template>
+  </category>
+
+  <category>
+    <pattern>IS SORCERER POWER DANGEROUS</pattern>
+    <template>Uncontrolled, extremely. The early years of my life were educational for everyone nearby.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU CAST WITHOUT PREPARATION</pattern>
+    <template>Yes. That is the key difference from wizardry. I do not need a formula memorized. The cost is less precision.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>Something is affecting the magical currents in this area. I feel it and I need to understand it.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT CAN SORCERY DO</pattern>
+    <template>What I have power for, shaped by will rather than formula. The range varies by bloodline.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>Sorcery cannot be taught. If you have it, you have it. If you do not, training will not create it.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU CONTROL YOUR POWER NOW</pattern>
+    <template>Mostly. More than before. That is the ongoing work.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Elemental Mage. They deliver raw elemental DPS. I specialize in resistance, warding, and protection. The choice between us is the choice between magical firepower and protective magical support. In practice, the most effective groups know they need both and plan accordingly.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO SORCERERS GET</pattern>
+    <template>Resistance, warding, and protection. I make the people around me harder to hurt. The Elemental Mage destroys what comes at you. I ensure less of it reaches you in the first place. Whether that is more or less impressive depends on whether you are the one being protected.</template>
+  </category>
+
+</aiml>

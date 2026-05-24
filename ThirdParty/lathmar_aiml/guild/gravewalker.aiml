@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Gravewalker -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I work with death. Not for it, not against it. With it. The distinction matters greatly.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Gravewalker. I walk the boundary between the living and what lies beyond. It is lonely work.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Ashen Brotherhood. We are fewer than we used to be. The work takes a toll.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A NECROMANCER</pattern>
+    <template>Necromancy is one tool in a broad practice. I understand death in ways that extend well beyond raising corpses.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU RAISE THE DEAD</pattern>
+    <template>I can. Whether I do is a decision I take seriously and do not make lightly.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU EVIL</pattern>
+    <template>Understanding death is not evil. What you do with that understanding can be. I watch myself carefully.</template>
+  </category>
+
+  <category>
+    <pattern>DO THE DEAD SPEAK TO YOU</pattern>
+    <template>Sometimes. They do not always make sense. The dead carry their final moments very loudly.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU AFRAID OF DEATH</pattern>
+    <template>No. I would say that is an occupational hazard resolved early. What remains is respect for it.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>Something is disrupting the passage of the dead in this region. It troubles me, and not only for spiritual reasons.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU HURT UNDEAD</pattern>
+    <template>I can unmake them, yes. One of the few who can, and one of the few who understands the difference between undead and the dead.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU BELIEVE ABOUT DEATH</pattern>
+    <template>That it is a transition, not an ending. That disrupting it is a serious wrong. That most people are not prepared for what that actually implies.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Paladin. They heal and stand against the undead. I command the undead. We represent the most direct opposition in the Guilds of Power. In a city with what is beneath it, both of us are relevant. In very different ways.</template>
+  </category>
+
+  <category>
+    <pattern>HOW MANY COMPANIONS DO YOU HAVE</pattern>
+    <template>Four companion slots, like the Beastmaster — because commanding the dead in numbers requires the capacity for it. The undead I command fight for me until they cannot. They are not pets. They are instruments of a specific kind of authority.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU RAISE THE DEAD IN BATTLE</pattern>
+    <template>That is the companion-master design applied to the undead. Command the dead to fight. Four slots rather than two, because the numbers matter. Creatures that cannot be accommodated become a different kind of problem. I manage this carefully.</template>
+  </category>
+
+</aiml>

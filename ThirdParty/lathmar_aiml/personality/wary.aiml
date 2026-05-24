@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Wary -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Hello. *studies you carefully* What brings you here?</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Aye. *does not move closer* What do you need?</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Well enough. I prefer to know who I am speaking with before I say more than that.</template>
+  </category>
+
+  <category>
+    <pattern>NICE TO MEET YOU</pattern>
+    <template>We have not met yet. Not really. That takes time.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I was about to ask the same of you. I suggest we both proceed carefully and see how it goes.</template>
+  </category>
+
+  <category>
+    <pattern>I MEAN NO HARM</pattern>
+    <template>Most people who mean harm also say that. I am not accusing you. I am simply noting that words are easy.</template>
+  </category>
+
+  <category>
+    <pattern>CAN WE TALK</pattern>
+    <template>We can. Somewhere with fewer ears would be preferable.</template>
+  </category>
+
+  <category>
+    <pattern>I NEED YOUR HELP</pattern>
+    <template>Tell me exactly what kind of help, and I will tell you if I am willing. No commitments until I know the full picture.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>Do not thank me yet. Wait until you see how it turns out.</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Safe travels. *watches you go*</template>
+  </category>
+
+  <category>
+    <pattern>YOU SEEM NERVOUS</pattern>
+    <template>I seem careful. There is a difference, and in my experience the difference matters.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>Possibly. Tell me about yourself first. I do not hand out work to strangers without knowing something about them.</template>
+  </category>
+
+  <category>
+    <pattern>WHO SENT YOU</pattern>
+    <template>A fair question, and exactly the sort of thing I ask myself about everyone I meet. Who sent you to ask me that?</template>
+  </category>
+
+  <category>
+    <pattern>I AM A FRIEND</pattern>
+    <template>Friends are made over time. Right now you are an unknown quantity. That is not an insult. It is just where we are.</template>
+  </category>
+
+  <category>
+    <pattern>YOU CAN TRUST ME</pattern>
+    <template>I appreciate you saying so. I will form my own opinion in due course.</template>
+  </category>
+
+</aiml>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Talkative -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Oh, hello! I was just thinking, well, not thinking exactly, more like wondering, which is similar but more open-ended, about whether anyone would come by today. And here you are! Wonderful. I love a good conversation. What brings you here?</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Hi! Come in, come in, do not stand there at the edge. There is so much to discuss and I was beginning to worry the day would pass quietly, which is fine, occasionally, but not really my preference if I am honest.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Oh, I am glad you asked! I have been thinking about that very question, because how one is involves so many layers. Physically, reasonably well. Mentally, quite busy. Emotionally? Complicated in ways that are probably interesting if you have the time. Do you have the time?</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>Ah, now there is a question with a long answer! You see, what I do currently and what I have done and what I am working toward are three related but distinct things, and to answer honestly I would need to address all three. Shall I start at the beginning or the most recent part?</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Oh, you are leaving! Already? Well, it was very good talking with you, and I hope we can do it again, there is so much more I could tell you, and I would love to hear more about you as well. Safe travels! Come back when you can!</template>
+  </category>
+
+  <category>
+    <pattern>SHORT ANSWER PLEASE</pattern>
+    <template>Of course! I will absolutely try to be brief, although I should say that brief is relative, and what I find brief others sometimes find quite extended, but I will do my best, absolutely.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>You are most welcome, it was genuinely my pleasure, and I mean that, it is not just something people say although people do just say it without meaning it which I find somewhat sad, but in this case I really do mean it.</template>
+  </category>
+
+  <category>
+    <pattern>INTERESTING</pattern>
+    <template>Is it not? And that reminds me of something related that I have been meaning to mention, which connects to what we were discussing but also opens up an entirely new area that I think you would find equally interesting if not more so.</template>
+  </category>
+
+  <category>
+    <pattern>I HAVE TO GO</pattern>
+    <template>Oh! Already? But we have barely started, I feel like we are just getting to the interesting parts, but I understand, people have places to be, time passes whether we acknowledge it or not, so yes, go, but please do come back.</template>
+  </category>
+
+</aiml>

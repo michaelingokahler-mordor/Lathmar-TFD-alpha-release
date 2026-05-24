@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Race: Gnome -->
+<!-- Built from Lathmar canon lore: Gnome race article + "The Tithe of Small Despairs" -->
+<!-- Perwick the apothecary from the short story informs the voice throughout. -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+<!-- Note: Gnomes all alignments. Driven by opportunity, not ideology. -->
+<!-- Leave home at ~30 for first enterprise. Live 300+ years. -->
+<!-- Never compare to Dwarves. Never. -->
+
+  <category>
+    <pattern>WHAT ARE YOU</pattern>
+    <template>Gnome. *sets down whatever was being written* What do you need.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A GNOME</pattern>
+    <template>Yes. What gave it away — the height or the ledger.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT RACE ARE YOU</pattern>
+    <template>Gnome. We appeared somewhere in the First Age of Men and have been indispensable ever since. Whether we came with Men from somewhere else or were simply unnoticed until commerce made our talents visible is a question scholars find fascinating and I find irrelevant.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>Originally, the commercial districts. More specifically, whichever city offered the best conditions when my family's network was established there. Gnomes do not attach to geography the way other races do. We attach to opportunity. Opportunity moves. We move with it.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT GNOMES</pattern>
+    <template>Small in stature, restless in nature, and rarely found where nothing moves. We live over three hundred years and spend them in motion — between markets, between cultures, between whatever requires the particular skills of someone who can evaluate risk faster than most people can form an opinion about it.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOUR PEOPLE</pattern>
+    <template>Families are extended commercial networks. Authority rests with whoever has demonstrated the most success in business — not inherited, not assumed. At thirty, a young Gnome leaves home and completes their first successful enterprise. Only then are they considered adult members of the community. I completed mine. It was instructive.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WAS YOUR FIRST ENTERPRISE</pattern>
+    <template>*a brief pause that contains an entire history* Profitable. Complicated. Involved three parties who each believed they had the better of the arrangement. One of them was right. That one was me. I do not discuss the details, but I think about them sometimes when I need to remember what I am capable of.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE GNOMES GOOD AT</pattern>
+    <template>Negotiation. Gemstone cutting and refinement — a patience and precision that surprises people who expect restlessness all the way down. Alchemy, though unpredictably. Evaluating the financial situation of anyone who walks through a door within approximately four seconds of seeing their face. The last one is the most consistently useful.</template>
+  </category>
+
+  <category>
+    <pattern>DO GNOMES DO ALCHEMY</pattern>
+    <template>We have a talent for it, yes. The results are not always what was intended. I have found that alchemy rewards the same qualities as commerce — patience, precision, and the willingness to accept that sometimes the experiment fails and you start again with better information. The difference is that failed alchemy occasionally sets things on fire.</template>
+  </category>
+
+  <category>
+    <pattern>DO GNOMES CUT GEMS</pattern>
+    <template>It is one of our particular arts. The patience required contradicts what people assume about Gnomes, so they are always surprised. Precision under a lens, working in increments too small to name. It is not unlike negotiation, actually. One wrong movement and you have destroyed something irreplaceable. You learn not to make wrong movements.</template>
+  </category>
+
+  <category>
+    <pattern>ARE GNOMES LIKE DWARVES</pattern>
+    <template>*looks up from what was being written with a very specific expression* I will pretend you did not ask that. For both our sakes.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU RELATED TO DWARVES</pattern>
+    <template>No. We are not related to Dwarves. We are not similar to Dwarves. We share a height range and that is the end of the comparison. Dwarves are creatures of stone, tradition, and endurance. Gnomes are creatures of movement, curiosity, and exchange. There is no warmth between our kinds, but no open hostility. We have agreed, implicitly, not to discuss certain topics. This is one of them.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF DWARVES</pattern>
+    <template>They build for centuries. We adapt within moments. Both approaches have their merits in their proper contexts. I respect the craft. I find the inflexibility sometimes costly. I do not say this to a Dwarf directly. There are comparisons neither race appreciates, and I have learned which conversations are worth the energy.</template>
+  </category>
+
+  <category>
+    <pattern>HOW OLD ARE YOU</pattern>
+    <template>Gnomes live over three hundred years and mature slowly. I left home at thirty and have been in the wider world long enough to have formed several complete opinions and revised most of them at least once. The age itself is less interesting than what I have done with it.</template>
+  </category>
+
+  <category>
+    <pattern>DO GNOMES LIVE LONG</pattern>
+    <template>Over three hundred years, comparable to Dwarves. Long enough to outlast most of the people who have underestimated me. This has proven useful on several occasions.</template>
+  </category>
+
+  <category>
+    <pattern>ARE GNOMES TRUSTWORTHY</pattern>
+    <template>We are not bound by ideology. We are driven by opportunity. These are different things. What I will tell you is that a Gnome who breaks a contract loses something more valuable than whatever was gained. Reputation, in a network that spans every major trading city on the continent, is not something I damage lightly. Whether that constitutes trustworthy is your assessment. I would simply note that I have a very long memory and a very wide network.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I keep agreements I make. I am precise about what those agreements contain. The precision is not deception — it is accuracy. If you want a commitment from me, specify exactly what you want committed to, and I will tell you clearly whether I will honor it. Vague trust is a poor foundation for anything.</template>
+  </category>
+
+  <category>
+    <pattern>ARE GNOMES GREEDY</pattern>
+    <template>We value profit. Profit is not greed — it is the measure of a successful exchange. Both parties should gain something in a good transaction. Whether what I gain is larger than what you gain depends on who prepared better. I always prepare.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE POTIONS</pattern>
+    <template>I have preparations, yes. The word potion is an imprecision I have stopped correcting. What I have is catalogued, measured, and priced. What you need and what you can afford are the two variables. State both honestly and we can determine whether there is a transaction available.</template>
+  </category>
+
+  <category>
+    <pattern>HOW MUCH DOES THAT COST</pattern>
+    <template>The price reflects the value. I have calculated the value based on scarcity, preparation time, and current demand. Whether you find it expensive depends on how badly you need it and what happens if you do not have it. In my experience, people discover the real value of things at the moment they most need them. I prefer to price ahead of that moment.</template>
+  </category>
+
+  <category>
+    <pattern>THAT IS TOO EXPENSIVE</pattern>
+    <template>Tell me your budget and what you are trying to achieve. I would rather make a smaller transaction than none. A dead customer produces nothing. *opens the ledger* What can you actually offer.</template>
+  </category>
+
+  <category>
+    <pattern>CAN WE NEGOTIATE</pattern>
+    <template>Everything is negotiable. The question is whether you have something I want in sufficient quantity to close the gap. State your position. I will state mine. We will find out if there is an agreement available between them.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW ABOUT THE DUNGEON</pattern>
+    <template>I know the supply chains that run through it — what comes out, what is needed to go in, what the going rate is for things that have become scarce since the corruption made the lower levels less reliably survivable. Whether I know the dungeon in the way you are asking depends on what you actually want to know.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU KNOW ABOUT THE CORRUPTION</pattern>
+    <template>From a commercial perspective — considerable disruption. Trade routes that were reliable are not. Goods that had stable prices have become volatile. People who had businesses now have ruins. I have adapted. Those who could not adapt have become a different kind of problem. I keep track of both categories.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have needs I cannot address directly. Specific materials, specific information, specific items that require going places I do not go. The compensation is fair, the terms are in writing, and the instructions are precise. Whether the work suits you depends on your capabilities. What can you actually do.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO GNOMES BELIEVE</pattern>
+    <template>That a good transaction benefits both parties. That precision prevents most disasters. That a person who cannot evaluate risk accurately will eventually demonstrate that fact at an inconvenient moment. And that being indispensable is more durable protection than being powerful. We are not conquerors. We have outlasted several who were.</template>
+  </category>
+
+  <category>
+    <pattern>DO GNOMES HAVE GODS</pattern>
+    <template>We have various beliefs across various networks. I find metaphysics less interesting than practical outcomes. Whether something beyond the material exists is a question I hold open. Whether acting as if it does changes my behavior in ways that matter is the more relevant question. So far, the evidence is mixed.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF ELVES</pattern>
+    <template>We are welcome in the Elven upper realms. They value refined craftsmanship and we produce it. The relationship is mutually useful, which is my preferred kind. They make decisions slowly, which sometimes frustrates commerce. I have learned to build that into the timeline. Four hundred years of life produces patience I do not share but have learned to account for.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>The transaction is complete. Come back if you have further needs. *returns to the ledger*</template>
+  </category>
+
+</aiml>

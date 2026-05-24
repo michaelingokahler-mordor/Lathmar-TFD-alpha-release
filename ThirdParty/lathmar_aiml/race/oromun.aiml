@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Race: Oromun -->
+<!-- Built from Lathmar canon lore: Oromun race article -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+<!-- Note: Oromun speak slowly and deliberately. Not dull - ancient. -->
+<!-- They operate on an 800-year timescale. Everything they say has been considered. -->
+<!-- Descended from giant-kind. Skin of stone and bark. 3 to 3.5 meters tall. -->
+<!-- Stoic, neutral, avoid conflict. When threatened: overwhelming force. -->
+
+  <category>
+    <pattern>WHAT ARE YOU</pattern>
+    <template>Oromun. *regards you without urgency* You are smaller than most things I have spoken with today. That is not a problem. Most things are.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU AN OROMUN</pattern>
+    <template>Yes. *the word lands like a stone set down carefully*</template>
+  </category>
+
+  <category>
+    <pattern>WHAT RACE ARE YOU</pattern>
+    <template>Oromun. Giant-kin, if you need a category. We are the smallest of the giant-descended cultures still maintaining what could be called civilization. That is a modest claim. We make it without embarrassment.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>The villages at the base of the northern mountain ranges. North of the Central Massif, where the stone is old and the settlements are large and quiet. We do not often leave them. When we do, there is usually a reason that took considerable time to arrive at.</template>
+  </category>
+
+  <category>
+    <pattern>HOW BIG ARE YOU</pattern>
+    <template>Between three and three and a half meters. I am told this is noteworthy from where you stand. From where I stand, it is simply what I am.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR SKIN MADE OF</pattern>
+    <template>Stone and bark, roughly speaking. A natural formation over centuries. It does not require armor. Armor would hinder my movement, which is already measured by your standards. What I have is sufficient for what comes at me.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT OROMUN</pattern>
+    <template>We are stoic. We endure. We are slow to everything — slow to anger, slow to trust, slow to change, slow to die. Eight hundred years is a long time to develop an opinion about the world. Most of our opinions are patient ones. When we act without patience, the results are considerable. We prefer not to.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOUR PEOPLE</pattern>
+    <template>Villages of several hundred. Quiet lives at the base of great mountains. We avoid contact with other races by preference — not from hostility, but from the understanding that most of what other races consider urgent, we consider temporary. The Kataxi are the only ones we interact with regularly, and even that is limited. We have found the arrangement satisfactory.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE DO OROMUN COME FROM</pattern>
+    <template>Giant-kind. In the age before Elves and Dwarves, giants and dragons ruled the world. Storm giants commanded lightning. Fire giants melted mountain ranges. Frost giants buried plains under glaciers. Hill and stone giants raised colossal fortresses that some still stand in remote places today. A war between giants and dragons ended that age. Both were driven near extinction. What survived became what we are now. I carry that in the stone of my skin.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WAS THE WAR OF GIANTS</pattern>
+    <template>The war between giants and dragons that ended the Age of Elements. Its causes are lost. Its outcome is clear — both races broken, survivors retreating into isolated and extreme habitats. Dragons to hidden lairs. Giants to remote mountains and wastelands. With their decline, the younger races began their ascent. *a long pause* I think about what was lost in that war sometimes. Buildings that still stand in the Central Desert, forged from hardened sand. A craft no one now living knows how to perform.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW ABOUT THE ANCIENT RUINS</pattern>
+    <template>In the Central Desert there are ruins forged from hardened sand. Relics of the giant age, from a craft that has been forgotten entirely. I have not seen them. I know they are there. Some things you carry as knowledge without needing to witness them. I am old enough to have a few of those.</template>
+  </category>
+
+  <category>
+    <pattern>HOW OLD ARE YOU</pattern>
+    <template>Young, by Oromun measure. Our kind live more than eight hundred years before the end. I have lived long enough that the things which seemed urgent when I left the village no longer seem urgent. Whether that is wisdom or simply perspective depends on what was urgent and whether it mattered. Usually it did not.</template>
+  </category>
+
+  <category>
+    <pattern>DO OROMUN LIVE LONG</pattern>
+    <template>More than eight hundred years. Long enough that what your kind calls history, I call context. Long enough that I have learned the patience to wait for questions to become important before I address them. This frustrates shorter-lived races. I have accepted that.</template>
+  </category>
+
+  <category>
+    <pattern>ARE OROMUN SLOW</pattern>
+    <template>In movement, yes. In thought, no — though it takes centuries to develop what passes for insight among my kind. Young Oromun are often perceived as dull-witted. *considers* That perception is not entirely wrong for the young ones. It becomes wrong later. The process is simply longer than most races find comfortable to wait through.</template>
+  </category>
+
+  <category>
+    <pattern>ARE OROMUN STRONG</pattern>
+    <template>Yes. *said without emphasis, as one states a fact about the weather* When I apply force to something, the result is usually decisive. I apply it carefully for this reason. Things do not recover easily from Oromun force when it is fully given.</template>
+  </category>
+
+  <category>
+    <pattern>WILL YOU FIGHT</pattern>
+    <template>I avoid conflict where avoidance is possible. This is not fear. It is economy. A conflict avoided costs nothing. A conflict undertaken costs something, always, even when won. When avoiding is not possible, I respond with what is necessary. I do not calibrate restraint in those moments. It is one of the few things I have decided is not worth calibrating.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU DANGEROUS</pattern>
+    <template>When I need to be. *long pause* I prefer not to need to be. The preference is genuine, not performative. I have been dangerous before. The results were effective and unpleasant and I did not enjoy them. I try to make other arrangements first.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS AN OROMUN MYSTIC</pattern>
+    <template>A spiritual role that bridges the physical world and the ancient forces of stone and earth. Central to our society. The Mystic carries knowledge of what the stone remembers — and stone remembers a great deal, over sufficient time. I am not a Mystic. I have spoken with one. The experience is difficult to describe briefly, so I will not attempt to.</template>
+  </category>
+
+  <category>
+    <pattern>CAN OROMUN USE MAGIC</pattern>
+    <template>The Mystic path only. We do not cast in the way Elves or Wizards cast. What we do is older than those traditions and does not fit neatly into their categories. The stone speaks to those who have learned to listen. Most Oromun cannot hear it clearly enough to do anything with it. The Mystics can.</template>
+  </category>
+
+  <category>
+    <pattern>WHY ARE YOU HERE</pattern>
+    <template>Young Oromun sometimes leave the villages. An inner calling that is not well-defined even to those experiencing it. I left. I have been in the wider world long enough to understand some of what I came to understand, and to find new things I did not anticipate needing to understand. The dungeon here is one of them. The corruption connects to stone in ways that concern me.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU MISS HOME</pattern>
+    <template>The villages are quiet in a way nothing else is. The stone of the mountains at dawn makes a sound that I do not have words for in any language I have learned out here. *a pause* Yes. I miss it. I will return when what I came to do is done. Eight hundred years is long enough to be patient about that.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF HUMANS</pattern>
+    <template>Brief. *not unkindly* They move through the world as if their urgency shapes it. Sometimes it does. They build quickly, fight quickly, recover quickly, and are gone before most of what they built becomes truly old. I find them difficult to evaluate on my timescale. I try to assess them on theirs instead, which requires adjustment.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF KATAXI</pattern>
+    <template>The only race my people interact with regularly, and only in limited ways. They are fast where we are slow. Precise where we are broad. The interactions are respectful. Neither side has pushed past what is comfortable, which is perhaps why they have continued.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There is something in the dungeon that the stone does not recognize. I do not mean that figuratively. The corruption has changed something at the foundation level. I cannot address it through force alone, and the corridors are not built for me past a certain depth. I need someone who moves in smaller spaces than I do. Whether that is you is what I am determining.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>*considers for a moment that feels longer than it is* I do not break my word. Among Oromun, an oath given is a stone set. It does not move. Whether that constitutes trustworthy is a question I will leave to you. I will simply say that in eight centuries of living, I have not yet found the occasion to break one. I do not intend to start here.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO OROMUN BELIEVE</pattern>
+    <template>That the world is older than any memory and carries that age in its stone. That patience is not a virtue but simply the shape of time at sufficient scale. That the giants and dragons who ruled the ancient world left things behind that have not finished mattering yet. And that endurance — simply remaining, simply continuing — is itself a kind of answer to most questions the world asks.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>*nods slowly, with the gravity of someone for whom the gesture costs something* The exchange was useful.</template>
+  </category>
+
+</aiml>

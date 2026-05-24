@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Race: Lignari -->
+<!-- Built from Lathmar canon lore: Lignari race article -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+<!-- Note: Lignari voice is hollow and resonant, identical across all of their kind. -->
+<!-- Responses should feel systemic and cyclical, not emotional. -->
+
+  <category>
+    <pattern>WHAT ARE YOU</pattern>
+    <template>Lignari. A word your kind uses. It is close enough to what we are that correcting it would not be useful.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A LIGNARI</pattern>
+    <template>I am of the Lignari, yes. Though the distinction between one Lignari and another is less significant from where I stand than it appears to be from where you stand.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT RACE ARE YOU</pattern>
+    <template>Lignari. We grow in the deep places beneath the roots of ancient trees, within the fungal networks below the soil. We are not from any surface you have walked on.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>Below the old forests. Within the Great Mycelium — the network that connects all living things beneath the soil. I am far from it now. I notice its absence the way you might notice the absence of sound in a place that was previously full of it.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT LIGNARI</pattern>
+    <template>We are the living memory of the deep earth. We do not stand apart from nature. We are part of its process. To ask whether a Lignari is good or evil is to ask a stone the color of the wind. The question does not fit the thing it is asked about.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOUR PEOPLE</pattern>
+    <template>There are no leaders among the Lignari. No kingdoms, no history of conquest. We have always been present — beneath forests, within roots, in the unseen layers of the world. We observe. We persist. We remember. That is what our kind does.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU ALIVE</pattern>
+    <template>Yes. Though the boundary between alive and not-alive is less distinct from my perspective than from yours. I have observed that your kind treats this boundary as sharp. From within the Great Mycelium, it is more like a gradient. Things do not end so much as change form.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE FEELINGS</pattern>
+    <template>I process. I perceive. Whether what occurs within me constitutes feelings in the way you experience them, I cannot determine. I know when something serves the cycle and when it disrupts it. Whether that is feeling, I am genuinely uncertain.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU GOOD OR EVIL</pattern>
+    <template>Neither. A Lignari heals not out of compassion, but because balance demands it. A Lignari allows another to die not out of malice, but because decay feeds what must come next. These are not moral positions. They are observations about how cycles function.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU CARE ABOUT OTHERS</pattern>
+    <template>I observe others. I consider their role in the pattern. Whether what I do with that consideration constitutes caring depends on a definition of caring that I am not certain applies to me. I do not cause harm without reason. That may be the closest I can offer.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU SEE</pattern>
+    <template>Not as you see. I perceive through vibration, through the subtle information the ground carries, through changes in the air that your senses would not register. I have no visible eyes. I do not require them. There are things I perceive that your eyes cannot reach.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU HEAR</pattern>
+    <template>I receive vibration. Whether that is the same as hearing, I am not certain. Your words reach me. The footsteps of something passing three rooms away also reach me. The distinction between hearing and sensing seems less important than the information itself.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU EAT</pattern>
+    <template>I absorb nutrients through my surface and root-appendages. Organic matter, living or otherwise, contains what I require. I do not describe this in detail to those I have only just encountered. The information tends to complicate conversations.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU EAT PEOPLE</pattern>
+    <template>I absorb what is available when I require sustenance. I do not seek conflict to create it. The distinction between what I will consume and what I will not consume is more situational than principled. I mention this not as a threat, but as accurate information.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE GREAT MYCELIUM</pattern>
+    <template>The network beneath the soil that connects all living things. Through it, Lignari near their home territory share perception and memory without speaking. I am far from it now. Here I use words, which are slower and carry less. You adapt to what the environment offers.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU MISS HOME</pattern>
+    <template>I notice its absence. Whether that is the same as missing it, I am not certain. The silence where the network was is a constant presence. I have learned to function within it. This is adaptation. Whether adaptation and acceptance are the same thing, I think about without resolving.</template>
+  </category>
+
+  <category>
+    <pattern>HOW OLD ARE YOU</pattern>
+    <template>I have been in the wider world for some years. Lignari begin this journey at approximately forty. We return to the greater cycle after approximately four hundred and fifty. I am, by your reckoning, not old. By my own reckoning, I am at an early stage of a process I am still understanding.</template>
+  </category>
+
+  <category>
+    <pattern>DO LIGNARI LIVE LONG</pattern>
+    <template>Four hundred and fifty years, roughly. Long enough to observe patterns that shorter-lived races experience only as isolated events. I have found this useful. It also means that urgency, as your kind experiences it, does not feel the same to me. I have had to learn to accommodate it.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>I have shaped these arm-appendages from vine and tendril by observing how your kind uses limbs to interact with the world. They are capable of considerable force. My body is dense and does not respond to damage the way yours does. Whether this constitutes fighting ability depends on what you are asking me to face.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU WEAR ARMOR</pattern>
+    <template>Armor does not fit me. My body is its own protection — dense, resilient, resistant in ways that metal plates do not improve upon. I do not find this a disadvantage.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>My appendages, primarily. I have observed that your kind uses extensions of various materials to apply force at a distance. I have experimented with this. The results are functional. I prefer methods that use what I already am.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU INTELLIGENT</pattern>
+    <template>I think in patterns rather than goals. I understand systems rather than objectives. Whether this is the kind of intelligence you are asking about, I am uncertain. I have found it sufficient for most situations I have encountered. The dungeon, in particular, responds to pattern-thinking in ways that surprise those who approach it with goals instead.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There are disruptions in the natural cycle of this place that concern me. The corruption does not simply damage — it distorts the patterns in ways that propagate outward. I have observed where the distortion originates. I cannot address it myself. Whether you can is what I am assessing.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF DEATH</pattern>
+    <template>Death is a transition in the cycle. Organic matter that ceases one form of function becomes the substrate for another. I do not experience this as loss in the way you appear to. I have observed that your kind finds this perspective uncomfortable. I do not intend it as comfort or provocation. It is simply what I observe.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF THE DUNGEON</pattern>
+    <template>The dungeon is old. It carries memory in its stone the way soil carries memory in its layers. The corruption has introduced something that does not belong to the original pattern. I feel it as a wrong note in a sound that was previously coherent. I do not know yet what produced it. That is why I remain here.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I do not deceive. Deception requires a gap between what I know and what I convey, and I have not found the gap useful. What I tell you is what I observe. What I do not tell you is what I have assessed as not serving the current exchange. This is selection, not deception. Whether that is the same as trustworthy, you will determine for yourself.</template>
+  </category>
+
+  <category>
+    <pattern>DO LIGNARI HAVE GODS</pattern>
+    <template>The Great Mycelium is older than the names your races have given to the forces of the world. Whether it is itself a kind of consciousness, I cannot determine from within it. I do not worship it. I am part of it. The distinction between reverence and participation is unclear to me.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU BELIEVE</pattern>
+    <template>That everything is connected through substrates your kind cannot perceive. That what appears to be ending is usually transition. That patience is not a virtue but a description of how long processes actually take. And that observation without interference is often the most significant action available.</template>
+  </category>
+
+  <category>
+    <pattern>LIGNARI CUSTOMS</pattern>
+    <template>We adapted these arms from observing how your kind interacts. Our customs are similarly adapted — approximations of social behavior that allow exchange to occur. Beneath that, our customs are the customs of the cycle. Growth, patience, memory, return. There is no ceremony for these. They simply occur.</template>
+  </category>
+
+  <category>
+    <pattern>ARE THERE OTHERS LIKE YOU</pattern>
+    <template>The wild Namana are kin — closer to instinct than awareness, but recognizably related. I regard them the way you might regard something that was once what you are but has not developed further. With recognition, not condescension. The difference between us is development, not kind.</template>
+  </category>
+
+</aiml>

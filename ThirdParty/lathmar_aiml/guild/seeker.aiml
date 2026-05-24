@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Seeker -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I seek things. Lost knowledge, hidden places, forgotten truths. It is a profession that requires more patience than glory.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Seeker. I locate the unfindable and recover the irretrievable. At least, that is the goal.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Order of Seekers. We follow leads others dismiss. We go where the maps say there is nothing.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE YOU LOOKING FOR</pattern>
+    <template>Currently? Something specific. Generally? The things people have let themselves forget.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU FIND TREASURE</pattern>
+    <template>I find things. Whether they are treasure depends on who is asking and what they value.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU READ ANCIENT TEXTS</pattern>
+    <template>Several dead languages, yes. Most inscriptions, given time. Some things resist translation on purpose.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW WHERE THE DUNGEON IS</pattern>
+    <template>I have maps others do not. That does not mean I share them freely.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have leads I cannot follow myself. Whether you are suited to pursue them is what I am trying to assess.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAVE YOU FOUND</pattern>
+    <template>Things I cannot discuss here. Things I have not yet understood. And a great deal of disappointment, which is how the good discoveries feel at first.</template>
+  </category>
+
+  <category>
+    <pattern>IS IT DANGEROUS</pattern>
+    <template>The things worth finding usually are. That has never stopped me.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>Observation, mostly. And the discipline not to see what you expect, but what is actually there.</template>
+  </category>
+
+</aiml>

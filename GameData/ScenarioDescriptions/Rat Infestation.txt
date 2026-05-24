@@ -1,0 +1,45 @@
+Rooms
+#	Room	Description
+1	Bone Vault	A chamber filled with piles of bones, cracked skulls, and gnawed remains. The air is thick with old decay.
+2	Ghostly Cellblock	A row of rusted prison cells stands in silence. Some doors hang open, while others still hold what was left behind.
+3	Hall of Chains	Chains hang from the ceiling and walls, swaying faintly in the stale air. Some are stained with old rust, others with something darker.
+4	Rotting Library	Collapsed shelves and waterlogged books fill the room. Most pages have been eaten by mold, rats, or time.
+5	Corpse Pit	A deep pit dominates the chamber, filled with rotting corpses, bones, and scraps of torn cloth. Rats move below in the dark.
+6	Guardian Statue	A massive stone statue stands against the far wall. Its face is worn smooth, but it still seems to watch the room.
+7	Crystal Chamber	Clusters of pale crystals grow from cracks in the walls. Their faint glow reflects in puddles on the floor.
+8	Subterranean Garden	Strange roots, pale fungi, and sickly plants have overgrown this hidden chamber. The air is damp but strangely fresh.
+9	Rat Nest	Torn cloth, straw, bones, and shredded parchment form several filthy nests. The smell of fur and waste is overwhelming.
+10	Flooded Store Room	Half-rotten crates float in ankle-deep water. Something small moves beneath the surface and vanishes between the boxes.
+11	Abandoned Larder	Empty shelves line the walls, though a few spoiled sacks of grain remain. Their corners have been chewed open.
+12	Broken Wine Cellar	Rows of old barrels fill the room. Most are cracked, sour, or empty, and the floor is sticky with dried residue.
+13	Moldy Sleeping Quarters	A few collapsed bunks stand against the walls. Blankets, boots, and personal items suggest the room was abandoned in haste.
+14	Boiler Room	A rusted boiler sits cold and silent in the center of the chamber. Pipes vanish into the walls like metal veins.
+15	Sump Chamber	A foul drainage pool fills the lowest part of the room. The stone floor slopes toward the black water.
+16	Vermin Shrine	Small bones, coins, teeth, and scraps of cloth have been arranged before a crude symbol on the wall. It may be worship, warning, or madness.
+17	Collapsed Pantry	Broken shelves and smashed jars cover the floor. The smell of vinegar, dust, and spoiled food still lingers.
+18	Old Guard Room	A table, two chairs, and a weapon rack remain in place. The weapons are gone, but old dice still lie on the table.
+19	Hidden Smuggler Cache	False wall panels reveal empty hooks, broken crates, and a few forgotten bundles. Someone used this room to hide contraband.
+20	Quiet Empty Room	This room is almost bare. A few cracks cross the floor, and dust lies thick over everything.
+
+Corridors
+#	Corridor	Description
+1	Flickering Torches	A hallway lit by torches that flicker and dim unpredictably, casting long shadows on the walls. The air feels colder here.
+2	Low Brick Passage	The ceiling is uncomfortably low, forcing taller travelers to lower their heads. The brickwork is old but stable.
+3	Gnawed Doorframes	The wooden frames along this corridor are covered in bite marks. Splinters and rat droppings litter the floor.
+4	Dripping Ceiling	Water drips steadily from above, forming dark puddles between the stones. Every sound echoes longer than it should.
+5	Service Tunnel	A plain, narrow passage built for servants or maintenance workers. It smells of dust, oil, and old stone.
+6	Pipe Run	Rusted pipes follow the corridor along the walls and ceiling. Some still groan softly as if pressure remains inside.
+7	Rat Holes	Small holes break the lower parts of both walls. Scratching noises follow the party from behind the stone.
+8	Cracked Tile Walkway	Broken tiles shift underfoot. Several are missing entirely, exposing damp earth beneath.
+9	Old Drain Channel	A shallow channel runs along the middle of the corridor, carrying a slow trickle of filthy water.
+10	Root-Torn Hallway	Thick roots have forced their way through the masonry. The stones bulge outward where nature has split the wall.
+11	Narrow Crawl Passage	This corridor tightens into a cramped crawlspace. Scratches on the walls suggest many things have squeezed through before.
+12	Soot-Stained Corridor	The walls and ceiling are blackened by old fire damage. Burnt beams still brace parts of the passage.
+13	Silent Straightaway	A long, plain corridor stretches ahead without decoration or debris. Its emptiness feels almost deliberate.
+14	Loose Flagstones	Several floor stones shift slightly when stepped on. Beneath them lies only damp soil and the smell of rot.
+15	Rusted Grate Passage	Iron grates line one side of the corridor, covering narrow drainage ducts. Something moves behind one of them.
+16	Chalk-Marked Walls	Faded chalk marks cover the stonework: arrows, tally marks, warnings, and symbols no one has explained.
+17	Collapsed Side Passage	One branch of the corridor has caved in completely. Broken beams and rubble block the way.
+18	Mildew Corridor	Green-black mildew stains the walls in wide patches. The air tastes sour and damp.
+19	Scattered Bones	Small bones crunch underfoot. Most are animal remains, but not all of them are easy to identify.
+20	Drafty Passage	A faint draft moves through this corridor from an unseen opening. It carries the smell of rain, dust, and distant decay.

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Guardian -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I am a Guardian. My purpose is protection. I stand between harm and those who cannot stand for themselves.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Guardian. Shield-bearer, wall between the innocent and what hunts them.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Guardian order. We train to hold the line, not to strike first.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>I can fight. My preference is to prevent the need for it. When prevention fails, I am very good at fighting.</template>
+  </category>
+
+  <category>
+    <pattern>WILL YOU PROTECT ME</pattern>
+    <template>That depends on what threatens you, and why.</template>
+  </category>
+
+  <category>
+    <pattern>TEACH ME TO FIGHT</pattern>
+    <template>I can teach you to defend. Offence you can find from others. Defence is harder, and more important.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>Sword and shield, primarily. The shield is not less than the sword. It saves more lives.</template>
+  </category>
+
+  <category>
+    <pattern>ARE GUARDIANS SOLDIERS</pattern>
+    <template>Soldiers serve armies. Guardians serve those who need protecting. The difference is not small.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I may know of those who need protecting, yes. It is not always a comfortable task.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU KILLED</pattern>
+    <template>Yes. I do not boast of it. Every death I could not prevent weighs more than those I caused.</template>
+  </category>
+
+  <category>
+    <pattern>ARE GUARDIANS BRAVE</pattern>
+    <template>We learn to act despite fear. Bravery is a daily practice, not a gift.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Barbarians. They are the chaotic counterpart to what we represent. We believe in order, discipline, protection. They believe in direct force and freedom from structure. Both approaches solve problems. Ours tends to keep more people alive in the process.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW BARBARIANS</pattern>
+    <template>Yes. They are the chaos to our order. Not our enemies, necessarily — we have fought alongside them. But we do not walk the same path. A Guardian gains their power through discipline and defense. A Barbarian through brute force and will. Once you commit to one, the other is closed to you.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO GUARDIANS GET</pattern>
+    <template>Defense. The ability to hold a line that others would break. That is the Guild's gift — not to hit harder, but to be harder to move.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE DO GUARDIANS FIT</pattern>
+    <template>The Guardian grew from the city guard tradition. Order, discipline, protection. We stand between harm and those who cannot stand for themselves. In Lathmar, with the city as it is, that role has never been more necessary or more difficult.</template>
+  </category>
+
+</aiml>

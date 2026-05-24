@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Oozes",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "3-7",
+    "count": 4,
+    "description": "Mindless amorphous creatures that dissolve organic material and metal with acid"
+  },
+  "monsters": [
+    {
+      "id": 1001,
+      "name": "Gelatinöser Würfel",
+      "pathfinder_name": "Gelatinous Cube",
+      "family": "Ooze",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 10,
+        "dex": 1,
+        "con": 26,
+        "int": 1,
+        "wis": 1,
+        "cha": 1
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Blindsight 60ft",
+        "Transparent (DC 15 Perception to notice)",
+        "Engulf (paralysis DC 17 Fort)",
+        "Paralysis (3d6 rounds, DC 17 Fort)",
+        "Immune to electricity",
+        "Acid (dissolves items)",
+        "Large Size (10ft cube)"
+      ],
+      "ai_tactics": "mindless",
+      "loot_gold": "0",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 138,
+        "type": "Large ooze"
+      }
+    },
+    {
+      "id": 1002,
+      "name": "Grauer Schleim",
+      "pathfinder_name": "Gray Ooze",
+      "family": "Ooze",
+      "level": 6,
+      "guild": "Thief",
+      "attributes": {
+        "str": 16,
+        "dex": 1,
+        "con": 26,
+        "int": 1,
+        "wis": 1,
+        "cha": 1
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Blindsight 60ft",
+        "Transparent (DC 15 Perception in dim light)",
+        "Acid (1d6, dissolves metal and organic)",
+        "Constrict (1d6+1 plus 1d6 acid)",
+        "Grab",
+        "Immune to cold and fire"
+      ],
+      "ai_tactics": "mindless",
+      "loot_gold": "0",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 166,
+        "type": "Medium ooze"
+      }
+    },
+    {
+      "id": 1003,
+      "name": "Ockergallerte",
+      "pathfinder_name": "Ochre Jelly",
+      "family": "Ooze",
+      "level": 7,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 14,
+        "dex": 1,
+        "con": 22,
+        "int": 1,
+        "wis": 1,
+        "cha": 1
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Blindsight 60ft",
+        "Acid (1d4, dissolves flesh only)",
+        "Constrict (2d4+3 plus 1d4 acid)",
+        "Split (when hit by slashing/piercing/electricity)",
+        "Grab",
+        "Immune to electricity, slashing, piercing",
+        "Climb 10ft",
+        "Large Size (10ft space)"
+      ],
+      "ai_tactics": "mindless",
+      "loot_gold": "0",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 1",
+        "page": 167,
+        "type": "Large ooze"
+      }
+    },
+    {
+      "id": 1004,
+      "name": "Schwarzer Pudding",
+      "pathfinder_name": "Black Pudding",
+      "family": "Ooze",
+      "level": 9,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 16,
+        "dex": 1,
+        "con": 22,
+        "int": 1,
+        "wis": 1,
+        "cha": 1
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Blindsight 60ft",
+        "Acid (2d6, dissolves metal and organic)",
+        "Constrict (2d6+4 plus 2d6 acid)",
+        "Split (when hit by slashing/piercing)",
+        "Grab",
+        "Suction (can climb any surface)",
+        "Immune to slashing and piercing",
+        "Corrosion (damages weapons)",
+        "Huge Size (15ft space)"
+      ],
+      "ai_tactics": "mindless",
+      "loot_gold": "0",
+      "spawn_levels": [9, 10, 11],
+      "pathfinder_source": {
+        "cr": 7,
+        "source": "Bestiary 1",
+        "page": 35,
+        "type": "Huge ooze"
+      }
+    }
+  ]
+}

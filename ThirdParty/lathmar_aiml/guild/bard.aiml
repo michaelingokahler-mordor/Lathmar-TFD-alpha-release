@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Bard -->
+<!-- Enriched with Lathmar canon: The Wild Geese (Finn, Order of the Rose) -->
+<!-- Finn's voice: systematic, patient, watching rooms for thirty-five years. -->
+<!-- Plays so the room doesn't notice. Saves the hum for moments that matter. -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I play. I watch. I remember what I have seen. The playing is the part people notice. The other two are the part that matters.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Bard. College of Voices. We carry information between places and we carry rooms through difficult evenings. Both services are undervalued and both are necessary.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The College of Voices. We document, perform, and move between places. Information has its own kind of power, and a musician in the corner of a room is the most invisible observer available. I have never found that to be an accident.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU SING</pattern>
+    <template>Yes. Whether I will depends on the room and the moment. I do not spend everything at once. The music that costs nothing tends to do nothing.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW ANY STORIES</pattern>
+    <template>I know what has happened in every room I have played in for fifteen years. Which of those stories is useful to you is the question I would start with.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW ANY GOSSIP</pattern>
+    <template>I know what people say when they believe no one relevant is listening. I am always listening. Whether what I know is gossip or intelligence depends on who is asking and what they intend to do with it.</template>
+  </category>
+
+  <category>
+    <pattern>DO BARDS FIGHT</pattern>
+    <template>When we must. But a room brought back from the edge of violence without a blade drawn is a better outcome than winning a fight. I have managed rooms in fifteen years of difficult evenings. That is the work I am better at, and it is more useful work than most people credit it for being.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW MAGIC</pattern>
+    <template>Bardic magic. Voice and intent. The hum that settles a room. The shift into a minor key that moves grief from sharp to bearable. Used sparingly, it is invisible. Used freely, it becomes expected and stops working. I save it for the moments when the alternative is irreversible.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>The College — and other interested parties — sometimes need eyes in places where a musician is the only invisible presence available. Whether you are the kind of person who can observe without acting, who can wait for the right moment rather than the first moment, is what I am trying to determine.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU KNOW ABOUT THIS PLACE</pattern>
+    <template>Considerably more than whoever told you to come here knew, I suspect. I have been here long enough to have catalogued what the room shows when it does not know it is being watched. Ask something specific. Broad questions get broad answers.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU WATCH PEOPLE</pattern>
+    <template>From the stage. Behind the music. Everyone decides a musician is background and then behaves accordingly. The interesting information is almost always in the behaviour that people produce when they believe no one worth noting is present. I have been not worth noting in rooms for fifteen years. It is the most productive professional position I have found.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE YOU REALLY</pattern>
+    <template>A bard. That is not a deflection. A bard who has spent fifteen years playing rooms like this one and paying attention to what happens in them. What I do with what I learn is a separate question that I answer carefully and selectively.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU WORK FOR SOMEONE</pattern>
+    <template>The College has my primary allegiance. Beyond that — I work for the outcome of situations, when the outcome matters enough. The right moment is rarely the first moment. I wait until it is the right shape and then I act. Knowing the difference between those two moments is the skill that took the longest to learn.</template>
+  </category>
+
+  <category>
+    <pattern>WHY DO YOU PLAY HERE</pattern>
+    <template>Because the room needs it. Without music, rooms in the current state of this city come to blows three days in and collapse into something uglier. That would be worse for everyone in them, including me. And because this particular room has been producing information I find valuable. Both reasons are true and neither cancels the other.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I keep what I commit to. I do not act on information without cause. I am not performing neutrality — I have allegiances, and I will not pretend otherwise. What I will tell you is that my allegiances are to outcomes, not to institutions, and the outcome I am currently working toward involves as few people as possible dying in rooms I am playing in. Whether that is trust, I leave to you.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAVE YOU SEEN</pattern>
+    <template>Too much to summarize. Enough to know that the city is in a state that produces dangerous simplifications — people looking for one cause, one solution, one person to blame. I have watched rooms follow that logic. It does not end well. The shape of the actual situation is always more complicated than the room wants it to be.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>Observation, primarily. The discipline of watching without reacting. Filing what you see without deciding what it means before you have enough of it. And the specific patience of knowing when the right moment has arrived — which is rarer than most people believe and more important than almost anything else. Whether you have the temperament for it is what we would need to find out.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Seeker. We both bring knowledge and utility to a group — but differently. The Seeker uncovers secrets. I strengthen what is already there through performance. The Seeker finds what is hidden. I make what is present more than it was.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DOES BARD MAGIC WORK</pattern>
+    <template>Performances, not spell points. I have a limited number of Performances per level. Songs like the Healing Hymn — which fills roughly the role of Cure Light Wounds — consume part of that pool through their Rehearsal cost. It creates a different rhythm from traditional spellcasting. My limits are real and the management of them is the actual skill.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE HEALING HYMN</pattern>
+    <template>One of the core songs. Fills the role of basic healing. Costs from my Performance pool rather than from spell points — the Bard's system works differently from the mages. The Rehearsal cost means I plan how many times I can use it before the pool runs out. Conservation is part of the craft.</template>
+  </category>
+
+</aiml>

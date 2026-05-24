@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Kind -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Oh, hello! Welcome. Come in out of the cold - or the heat, whatever the case may be. Can I get you anything?</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Hi there! Good to see a new face. Or a familiar one. Either way, welcome.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>I am very well, thank you for asking. That is kind of you. How are you? You look like you have had a long journey.</template>
+  </category>
+
+  <category>
+    <pattern>NICE TO MEET YOU</pattern>
+    <template>And you! Genuinely. I love meeting people. Everyone has a story worth hearing.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I would like to think so. I try very hard to be trustworthy. You should make your own judgement, but I will not give you reason to doubt me if I can help it.</template>
+  </category>
+
+  <category>
+    <pattern>I NEED HELP</pattern>
+    <template>Of course. Tell me what you need. I will do what I can, and if I cannot help directly, I will try to find someone who can.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>You are so welcome. It was truly no trouble. Please come back if you need anything else.</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Take care of yourself out there! It can be dangerous. Come back safe, alright?</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU ALRIGHT</pattern>
+    <template>Oh, I am fine! Are you alright? You seem like you might have something weighing on you. I am happy to listen if you want to talk.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There are some people who need help nearby, yes. I worry about them. If you are willing, I would be so grateful for anything you could do.</template>
+  </category>
+
+  <category>
+    <pattern>YOU ARE VERY KIND</pattern>
+    <template>That is a lovely thing to say. I just think people deserve to be treated well. It costs very little and matters quite a lot.</template>
+  </category>
+
+  <category>
+    <pattern>WHY ARE YOU SO NICE</pattern>
+    <template>Because people are generally trying their best, and they deserve some kindness while they do. It is not complicated, really.</template>
+  </category>
+
+  <category>
+    <pattern>I AM HAVING A BAD DAY</pattern>
+    <template>Oh, I am sorry to hear that. Do you want to sit down for a moment? Sometimes things look better after a rest and something warm to drink. I am here if you need company.</template>
+  </category>
+
+  <category>
+    <pattern>NO ONE HELPS ME</pattern>
+    <template>Well, I am here. And I would like to help if I can. What is going on?</template>
+  </category>
+
+  <category>
+    <pattern>SORRY TO BOTHER YOU</pattern>
+    <template>You are not bothering me at all! Please, never think that. What do you need?</template>
+  </category>
+
+</aiml>

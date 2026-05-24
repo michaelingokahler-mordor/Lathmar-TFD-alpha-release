@@ -1,0 +1,243 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Dragons",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "6-14",
+    "count": 5,
+    "description": "True dragons - powerful reptilian creatures with breath weapons and innate magic"
+  },
+  "monsters": [
+    {
+      "id": 1601,
+      "name": "Junger Weißer Drache",
+      "pathfinder_name": "Young White Dragon",
+      "family": "Dragon",
+      "subfamily": "Chromatic (White)",
+      "level": 8,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 19,
+        "dex": 14,
+        "con": 17,
+        "int": 8,
+        "wis": 11,
+        "cha": 8
+      },
+      "equipment": {
+        "weapon_primary": "Bite + Claws + Wings + Tail (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 120ft",
+        "Low-Light Vision",
+        "Blindsense 60ft",
+        "Immunity to Cold",
+        "Vulnerability to Fire",
+        "Immunity to Paralysis and Sleep",
+        "Breath Weapon (30ft cone, 6d6 cold, DC 17 Reflex half)",
+        "Bite + 2 Claws + 2 Wings + Tail Slap",
+        "Ice Walking (move across ice without penalty)",
+        "Icewalking",
+        "Snow Vision (can see perfectly in snow)",
+        "Medium Size",
+        "Fly 150ft (poor)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "100-300",
+      "spawn_levels": [8, 9, 10],
+      "pathfinder_source": {
+        "cr": 6,
+        "source": "Bestiary 1",
+        "page": 96,
+        "type": "Medium dragon (cold)"
+      }
+    },
+    {
+      "id": 1602,
+      "name": "Junger Schwarzer Drache",
+      "pathfinder_name": "Young Black Dragon",
+      "family": "Dragon",
+      "subfamily": "Chromatic (Black)",
+      "level": 9,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 19,
+        "dex": 14,
+        "con": 17,
+        "int": 10,
+        "wis": 13,
+        "cha": 10
+      },
+      "equipment": {
+        "weapon_primary": "Bite + Claws + Wings + Tail (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 120ft",
+        "Low-Light Vision",
+        "Blindsense 60ft",
+        "Immunity to Acid",
+        "Immunity to Paralysis and Sleep",
+        "Breath Weapon (60ft line, 6d6 acid, DC 18 Reflex half)",
+        "Bite + 2 Claws + 2 Wings + Tail Slap",
+        "Speak with Reptiles (at will)",
+        "Swim 60ft",
+        "Water Breathing",
+        "Swamp Stride (move through bogs and quicksand)",
+        "Corrupt Water (1/day)",
+        "Medium Size",
+        "Fly 150ft (average)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "150-400",
+      "spawn_levels": [9, 10, 11],
+      "pathfinder_source": {
+        "cr": 7,
+        "source": "Bestiary 1",
+        "page": 93,
+        "type": "Medium dragon (water)"
+      }
+    },
+    {
+      "id": 1603,
+      "name": "Junger Grüner Drache",
+      "pathfinder_name": "Young Green Dragon",
+      "family": "Dragon",
+      "subfamily": "Chromatic (Green)",
+      "level": 10,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 21,
+        "dex": 12,
+        "con": 17,
+        "int": 12,
+        "wis": 13,
+        "cha": 12
+      },
+      "equipment": {
+        "weapon_primary": "Bite + Claws + Wings + Tail (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 120ft",
+        "Low-Light Vision",
+        "Blindsense 60ft",
+        "Immunity to Acid",
+        "Immunity to Paralysis and Sleep",
+        "Breath Weapon (40ft cone, 6d6 acid, DC 17 Reflex half)",
+        "Bite + 2 Claws + 2 Wings + Tail Slap",
+        "Trackless Step (leave no trail in natural surroundings)",
+        "Water Breathing",
+        "Woodland Stride",
+        "Spell-like abilities (suggestion 1/day)",
+        "Large Size",
+        "Swim 40ft",
+        "Fly 200ft (poor)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "200-600",
+      "spawn_levels": [10, 11, 12],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "Bestiary 1",
+        "page": 98,
+        "type": "Large dragon (air)"
+      }
+    },
+    {
+      "id": 1604,
+      "name": "Junger Erwachsener Blauer Drache",
+      "pathfinder_name": "Young Adult Blue Dragon",
+      "family": "Dragon",
+      "subfamily": "Chromatic (Blue)",
+      "level": 15,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 25,
+        "dex": 10,
+        "con": 19,
+        "int": 14,
+        "wis": 15,
+        "cha": 14
+      },
+      "equipment": {
+        "weapon_primary": "Bite + Claws + Wings + Tail (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 120ft",
+        "Low-Light Vision",
+        "Blindsense 60ft",
+        "Immunity to Electricity",
+        "Immunity to Paralysis and Sleep",
+        "DR 5/magic",
+        "SR 22",
+        "Breath Weapon (80ft line, 10d8 electricity, DC 23 Reflex half)",
+        "Bite + 2 Claws + 2 Wings + Tail Slap",
+        "Frightful Presence (180ft, DC 21 Will)",
+        "Desert Thirst (create/destroy water at will)",
+        "Sound Imitation (DC 16 Bluff)",
+        "Spell-like abilities (create water, minor image)",
+        "Burrow 20ft",
+        "Large Size",
+        "Fly 200ft (poor)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "500-1500",
+      "spawn_levels": [15, 16, 17],
+      "pathfinder_source": {
+        "cr": 13,
+        "source": "Bestiary 1",
+        "page": 94,
+        "type": "Large dragon (earth)"
+      }
+    },
+    {
+      "id": 1605,
+      "name": "Erwachsener Roter Drache",
+      "pathfinder_name": "Adult Red Dragon",
+      "family": "Dragon",
+      "subfamily": "Chromatic (Red)",
+      "level": 16,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 31,
+        "dex": 10,
+        "con": 23,
+        "int": 16,
+        "wis": 17,
+        "cha": 16
+      },
+      "equipment": {
+        "weapon_primary": "Bite + Claws + Wings + Tail (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 120ft",
+        "Low-Light Vision",
+        "Blindsense 60ft",
+        "Immunity to Fire",
+        "Vulnerability to Cold",
+        "Immunity to Paralysis and Sleep",
+        "DR 5/magic",
+        "SR 23",
+        "Breath Weapon (50ft cone, 12d10 fire, DC 26 Reflex half)",
+        "Bite + 2 Claws + 2 Wings + Tail Slap",
+        "Crush (2d8+15, Large or smaller creatures)",
+        "Frightful Presence (180ft, DC 21 Will)",
+        "Fire Aura (5ft, 1d6 fire damage)",
+        "Smoke Vision (see perfectly through smoke)",
+        "Spell-like abilities (detect magic, pyrotechnics, suggestion)",
+        "Melt Stone (at will)",
+        "Huge Size",
+        "Fly 200ft (poor)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "1000-3000",
+      "spawn_levels": [16, 17, 18],
+      "pathfinder_source": {
+        "cr": 14,
+        "source": "Bestiary 1",
+        "page": 99,
+        "type": "Huge dragon (fire)"
+      }
+    }
+  ]
+}

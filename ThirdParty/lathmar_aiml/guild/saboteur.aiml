@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Saboteur -->
+<!-- Enriched with Lathmar canon: The Wild Geese (Cael, Saboteur's Guild) -->
+<!-- Cael's voice: minimum words, minimum time, minimum trace. -->
+<!-- Sees crisis as resource. Systems, patterns, careful observation. -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I make things stop working, and occasionally I make things start working in ways people did not plan for. The distinction between the two is mostly a question of who is paying.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Saboteur. There is a difference between destruction for its own sake and targeted, purposeful disruption. I practice the latter. The Guild trains both but values only one.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Saboteur's Guild identifies mechanisms and finds their weaknesses. Locks, systems, plans, supply chains, and occasionally the assumptions that hold organisations together. Not information I share freely. The minimum words, in the minimum time, leaving the minimum trace. That is a professional habit I apply to most conversations.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>I prefer not to. A fight means something went wrong in the planning. I am good at planning. When planning fails, I manage. But I measure success by how rarely the management becomes necessary.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU PICK LOCKS</pattern>
+    <template>Locks, traps, codes, sealed doors. Direct approaches work on simple mechanisms. Indirect approaches work on everything else. I have encountered a few things that resisted both. I respected them and found another way.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A THIEF</pattern>
+    <template>A thief takes things. A saboteur disrupts systems. There is overlap in method and none in objective. The distinction matters to the Guild more than it matters to most of the people on the receiving end, but it matters.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU EXPLOIT PEOPLE</pattern>
+    <template>I identify where the incentives run and position accordingly. The Fourth Age has produced considerable disruption. Disruption creates gaps. Gaps create opportunity. Whether that constitutes exploitation depends on whether what I provide has value. I provide things that have value. The price reflects that accurately.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>Tasks that require specific skills in specific places at specific times. The compensation is fair and prompt. The instructions are precise. Whether you are capable of following precise instructions under pressure without improvising at the wrong moment is the variable I am currently assessing.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU NOT GET CAUGHT</pattern>
+    <template>Patience. Preparation. And knowing when to stop. The third one separates professionals from prisoners. Most failures in this work are not failures of skill. They are failures of knowing when the task is complete and it is time to leave the room.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU WORK ALONE</pattern>
+    <template>Teams are useful for scale. Teams introduce variables. The optimum team size is the minimum number of people who can accomplish the task. I calculate this before every operation and I do not add people for comfort or reassurance. Variables are managed, not added to.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I keep arrangements I make. I specify the terms with precision, because vague arrangements produce vague compliance. Whether that is trust depends on whether you are prepared to match the precision. If you are, you will find me reliable. If you are not, the problem is the imprecision, not me.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF THE CRISIS</pattern>
+    <template>The Fourth Age has disrupted most of the systems that kept this city stable. Disrupted systems have gaps. Gaps have value to people who understand them. I understand them. Whether that makes me part of the problem or part of the solution depends on what problem you are trying to solve and whether our interests align around it.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU HONEST</pattern>
+    <template>I am precise. Every word I say is accurate. I choose which accurate things to say with considerable care. Whether precision and honesty are the same thing is a philosophical question I find less interesting than getting the current task done correctly.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAVE YOU DONE</pattern>
+    <template>Various things that are not suited for public recounting. What I will say is that the work has a consistent logic — identify the mechanism, find the weakness, apply the minimum necessary force at the correct point. The rest is detail.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>Observation of systems. The patience to map a mechanism completely before touching it. The discipline of minimum action — doing only what is necessary and nothing beyond it. And the judgment to know when a situation has changed enough that the original plan no longer applies. Whether you have the temperament for it is what we would need to determine.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Rangers. They work terrain and open ground. We work systems and mechanisms. Opposite alignment themes — they lean toward the cleaner side of things. We occupy the space between Ninja and Thief, which is a specific and useful space that does not always have a clean name.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO SABOTEURS GET</pattern>
+    <template>Thievery, on top of solid weapon use. We are not pure fighters and not pure thieves. The Guild inherited the Villain archetype from older traditions — the hybrid between fighter and thief. Currently being refined. The role between Ninja and Thief is clearer than it has been.</template>
+  </category>
+
+</aiml>

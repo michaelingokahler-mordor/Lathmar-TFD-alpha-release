@@ -1,0 +1,327 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Slaves",
+    "source": "Pathfinder 1E NPC Codex",
+    "conversion_date": "2024-12-27",
+    "cr_range": "0.25-8",
+    "count": 8,
+    "description": "Slavery hierarchy from enslaved workers to brutal masters and gladiators - for slavery quest storylines"
+  },
+  "monsters": [
+    {
+      "id": 1801,
+      "name": "Sklave",
+      "pathfinder_name": "Slave",
+      "family": "Slaves",
+      "subfamily": "Enslaved",
+      "level": 1,
+      "guild": "Commoner",
+      "attributes": {
+        "str": 11,
+        "dex": 10,
+        "con": 12,
+        "int": 10,
+        "wis": 8,
+        "cha": 9
+      },
+      "equipment": {
+        "weapon_primary": "Club or improvised weapon"
+      },
+      "special_abilities": [
+        "Unskilled Labor",
+        "Broken Spirit (shaken condition common)",
+        "No armor proficiency",
+        "Minimal combat training"
+      ],
+      "ai_tactics": "coward",
+      "loot_gold": "0",
+      "spawn_levels": [1, 2],
+      "pathfinder_source": {
+        "cr": 0.25,
+        "source": "NPC Codex",
+        "page": 256,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1802,
+      "name": "Gefesselter Leibeigener",
+      "pathfinder_name": "Collared Thrall",
+      "family": "Slaves",
+      "subfamily": "Enslaved",
+      "level": 2,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 14,
+        "dex": 11,
+        "con": 13,
+        "int": 10,
+        "wis": 9,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Leather scraps",
+        "weapon_primary": "Club or Spear"
+      },
+      "special_abilities": [
+        "Basic combat training",
+        "Slave collar (prevents escape)",
+        "Demoralized (-2 on saves vs fear)",
+        "Forced Labor (Profession slave)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "0-5",
+      "spawn_levels": [2, 3],
+      "pathfinder_source": {
+        "cr": 0.5,
+        "source": "NPC Codex",
+        "page": 267,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1803,
+      "name": "Sklaventreiber-Schläger",
+      "pathfinder_name": "Slave Masher",
+      "family": "Slaves",
+      "subfamily": "Overseer",
+      "level": 3,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 14,
+        "dex": 11,
+        "con": 13,
+        "int": 9,
+        "wis": 10,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Studded Leather",
+        "weapon_primary": "Club or Whip",
+        "shield": "Light Wooden Shield"
+      },
+      "special_abilities": [
+        "Bully (Intimidate trained)",
+        "Slave discipline (+2 to intimidate slaves)",
+        "Club Expertise",
+        "Brutal Enforcer"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "NPC Codex",
+        "page": 268,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1804,
+      "name": "Gladiator",
+      "pathfinder_name": "Gladiator",
+      "family": "Slaves",
+      "subfamily": "Arena Fighter",
+      "level": 4,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 16,
+        "dex": 13,
+        "con": 14,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Chainmail",
+        "weapon_primary": "Gladius (Short Sword)",
+        "shield": "Heavy Shield"
+      },
+      "special_abilities": [
+        "Arena Training (combat in enclosed spaces)",
+        "Crowd Favorite (+2 morale when observed)",
+        "Power Attack",
+        "Shield Bash",
+        "Weapon Focus (short sword)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "20-60",
+      "spawn_levels": [4, 5],
+      "pathfinder_source": {
+        "cr": 1.5,
+        "source": "NPC Codex",
+        "page": 268,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1805,
+      "name": "Aufseher",
+      "pathfinder_name": "Taskmaster",
+      "family": "Slaves",
+      "subfamily": "Overseer",
+      "level": 4,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 15,
+        "dex": 14,
+        "con": 15,
+        "int": 8,
+        "wis": 12,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Chain Shirt",
+        "weapon_primary": "Scimitar",
+        "weapon_ranged": "Net"
+      },
+      "special_abilities": [
+        "Sneak Attack +1d6",
+        "Deceitful (+2 Bluff, Disguise)",
+        "Weapon Focus (net, scimitar)",
+        "Net Specialist (capture alive)",
+        "Intimidating Presence",
+        "Trapfinding"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "30-90",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "NPC Codex",
+        "page": 265,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1806,
+      "name": "Oberaufseher",
+      "pathfinder_name": "Overseer",
+      "family": "Slaves",
+      "subfamily": "Overseer",
+      "level": 6,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 18,
+        "dex": 13,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Full Plate",
+        "shield": "Heavy Steel Shield",
+        "weapon_primary": "Masterwork Bastard Sword",
+        "weapon_ranged": "Masterwork Light Crossbow"
+      },
+      "special_abilities": [
+        "Weapon Specialization (bastard sword)",
+        "Weapon Focus (bastard sword)",
+        "Exotic Weapon Proficiency (bastard sword)",
+        "Power Attack",
+        "Shield Focus",
+        "Leadership (commands slave crews)",
+        "Intimidate +8"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "100-300",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "NPC Codex",
+        "page": 57,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1807,
+      "name": "Sklavenmeister",
+      "pathfinder_name": "Slave Driver",
+      "family": "Slaves",
+      "subfamily": "Master",
+      "level": 7,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 20,
+        "dex": 16,
+        "con": 17,
+        "int": 8,
+        "wis": 12,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Breastplate",
+        "shield": "Heavy Shield with shield spike",
+        "weapon_primary": "Masterwork Trident",
+        "weapon_secondary": "Shield Spike"
+      },
+      "special_abilities": [
+        "Rage (9 rounds/day, +4 Str, +4 Con, +2 Will, -2 AC)",
+        "Rage Power (Knockback)",
+        "Two-Weapon Fighting",
+        "Improved Shield Bash",
+        "Double Slice",
+        "Weapon Focus (trident)",
+        "Dodge",
+        "Uncanny Dodge",
+        "Trap Sense +1"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "200-600",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "NPC Codex",
+        "page": 10,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1808,
+      "name": "Kriegsherr der Peitsche",
+      "pathfinder_name": "Warlord of the Lash",
+      "family": "Slaves",
+      "subfamily": "Master",
+      "level": 10,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 18,
+        "dex": 10,
+        "con": 8,
+        "int": 14,
+        "wis": 10,
+        "cha": 12
+      },
+      "equipment": {
+        "armor": "Masterwork Full Plate",
+        "weapon_primary": "+1 Whip",
+        "weapon_secondary": "Masterwork Greatsword",
+        "weapon_ranged": "Composite Longbow +4"
+      },
+      "special_abilities": [
+        "Weapon Specialization (whip, greatsword)",
+        "Weapon Focus (whip, greatsword)",
+        "Greater Weapon Focus (whip)",
+        "Whip Mastery (no penalty for lethal damage, 15ft reach)",
+        "Improved Critical (whip)",
+        "Critical Focus",
+        "Combat Expertise",
+        "Power Attack",
+        "Leadership (cohort + followers)",
+        "Commanding Presence (Intimidate +15)",
+        "Armor Training 2 (+2 max Dex, -2 ACP)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "500-1500",
+      "spawn_levels": [10, 11, 12],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "NPC Codex",
+        "page": 44,
+        "type": "Medium humanoid (human)"
+      }
+    }
+  ]
+}

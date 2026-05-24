@@ -1,0 +1,209 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Fey",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "1-7",
+    "count": 5,
+    "description": "Magical creatures from nature and the First World with spell-like abilities"
+  },
+  "monsters": [
+    {
+      "id": 1101,
+      "name": "Grig",
+      "pathfinder_name": "Grig",
+      "family": "Fey",
+      "subfamily": "Sprite",
+      "level": 3,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 5,
+        "dex": 18,
+        "con": 13,
+        "int": 10,
+        "wis": 13,
+        "cha": 14
+      },
+      "equipment": {
+        "weapon_primary": "Shortbow",
+        "weapon_melee": "Dagger"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "DR 5/cold iron",
+        "SR 16",
+        "Fly 40ft (average)",
+        "Fiddle (spell-like abilities: charm person, entangle, invisibility)",
+        "Tiny Size (cricket-like lower body)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "5-15",
+      "spawn_levels": [2, 3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 271,
+        "type": "Tiny fey"
+      }
+    },
+    {
+      "id": 1102,
+      "name": "Dryade",
+      "pathfinder_name": "Dryad",
+      "family": "Fey",
+      "subfamily": "Nature Spirit",
+      "level": 5,
+      "guild": "Druid",
+      "attributes": {
+        "str": 10,
+        "dex": 19,
+        "con": 13,
+        "int": 14,
+        "wis": 15,
+        "cha": 18
+      },
+      "equipment": {
+        "weapon_primary": "Dagger"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "DR 5/cold iron",
+        "Tree Dependent (bonded to one oak tree)",
+        "Tree Meld (can merge into bonded tree)",
+        "Woodcraft (wood shaping)",
+        "Spell-like abilities (charm person, deep slumber, etc.)",
+        "Entangle (at will)",
+        "Tree Stride (within 1 mile of bonded tree)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "10-30",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 117,
+        "type": "Medium fey"
+      }
+    },
+    {
+      "id": 1103,
+      "name": "Pixie",
+      "pathfinder_name": "Pixie",
+      "family": "Fey",
+      "subfamily": "Sprite",
+      "level": 6,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 7,
+        "dex": 21,
+        "con": 12,
+        "int": 16,
+        "wis": 15,
+        "cha": 16
+      },
+      "equipment": {
+        "weapon_primary": "Longbow",
+        "weapon_melee": "Dagger"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "DR 10/cold iron",
+        "SR 15",
+        "Invisibility (permanent, even when attacking)",
+        "Pixie Dust (sleep, memory loss)",
+        "Spell-like abilities (detect chaos/evil/good/law)",
+        "Fly 60ft (good)",
+        "Small Size (2 feet tall)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "20-60",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 219,
+        "type": "Small fey"
+      }
+    },
+    {
+      "id": 1104,
+      "name": "Satyr",
+      "pathfinder_name": "Satyr",
+      "family": "Fey",
+      "subfamily": "Nature Spirit",
+      "level": 6,
+      "guild": "Bard",
+      "attributes": {
+        "str": 14,
+        "dex": 15,
+        "con": 15,
+        "int": 12,
+        "wis": 14,
+        "cha": 19
+      },
+      "equipment": {
+        "weapon_primary": "Dagger",
+        "weapon_ranged": "Shortbow",
+        "instrument": "Panpipes"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "DR 5/cold iron",
+        "Pipes (charm person, fear, sleep, suggestion - DC 18 Will)",
+        "Spell-like abilities (charm person, sleep, suggestion at will)",
+        "Summon Nature's Ally III (1/day)",
+        "Natural musician and dancer"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "20-60",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 241,
+        "type": "Medium fey"
+      }
+    },
+    {
+      "id": 1105,
+      "name": "Nymphe",
+      "pathfinder_name": "Nymph",
+      "family": "Fey",
+      "subfamily": "Nature Spirit",
+      "level": 9,
+      "guild": "Druid",
+      "attributes": {
+        "str": 10,
+        "dex": 21,
+        "con": 18,
+        "int": 16,
+        "wis": 17,
+        "cha": 25
+      },
+      "equipment": {
+        "weapon_primary": "Dagger"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "DR 10/cold iron",
+        "Blinding Beauty (permanent blindness, DC 23 Fort)",
+        "Stunning Glance (stunned 2d4 rounds, DC 23 Fort)",
+        "Unearthly Grace (Cha to AC and saves)",
+        "Spellcasting (as 7th-level druid)",
+        "Spell-like abilities (dimension door at will)",
+        "Wild Empathy +19",
+        "Inspire (allies gain +4 morale bonus)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "50-150",
+      "spawn_levels": [9, 10, 11],
+      "pathfinder_source": {
+        "cr": 7,
+        "source": "Bestiary 1",
+        "page": 217,
+        "type": "Medium fey"
+      }
+    }
+  ]
+}

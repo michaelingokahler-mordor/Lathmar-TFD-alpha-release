@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Constructs",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "7-13",
+    "count": 4,
+    "description": "Animated constructs created through magic, primarily golems"
+  },
+  "monsters": [
+    {
+      "id": 701,
+      "name": "Fleischgolem",
+      "pathfinder_name": "Flesh Golem",
+      "family": "Construct",
+      "subfamily": "Golem",
+      "level": 9,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 20,
+        "dex": 9,
+        "con": 10,
+        "int": 10,
+        "wis": 11,
+        "cha": 1
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Construct Traits (no Con, immune to mind-affecting)",
+        "DR 5/adamantine",
+        "Immunity to Magic (except cold, fire, electricity)",
+        "Berserk (1% cumulative chance per round)",
+        "2 Slam Attacks (2d8+5 each)",
+        "Large Size (8 feet tall)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0",
+      "spawn_levels": [8, 9, 10],
+      "pathfinder_source": {
+        "cr": 7,
+        "source": "Bestiary 1",
+        "page": 160,
+        "type": "Large construct"
+      }
+    },
+    {
+      "id": 702,
+      "name": "Lehmgolem",
+      "pathfinder_name": "Clay Golem",
+      "family": "Construct",
+      "subfamily": "Golem",
+      "level": 12,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 24,
+        "dex": 9,
+        "con": 10,
+        "int": 10,
+        "wis": 11,
+        "cha": 1
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Construct Traits (no Con, immune to mind-affecting)",
+        "DR 10/adamantine and bludgeoning",
+        "Immunity to Magic (except dispel, earthquake, etc.)",
+        "Berserk (1% cumulative chance per round)",
+        "Cursed Wound (wounds don't heal naturally)",
+        "Haste (once per day for 3 rounds)",
+        "2 Slam Attacks (2d10+7 each)",
+        "Large Size (10 feet tall)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0",
+      "spawn_levels": [11, 12, 13],
+      "pathfinder_source": {
+        "cr": 10,
+        "source": "Bestiary 1",
+        "page": 159,
+        "type": "Large construct"
+      }
+    },
+    {
+      "id": 703,
+      "name": "Steingolem",
+      "pathfinder_name": "Stone Golem",
+      "family": "Construct",
+      "subfamily": "Golem",
+      "level": 13,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 28,
+        "dex": 9,
+        "con": 10,
+        "int": 10,
+        "wis": 11,
+        "cha": 1
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Construct Traits (no Con, immune to mind-affecting)",
+        "DR 10/adamantine",
+        "Immunity to Magic (except specific spells)",
+        "Slow (ranged touch attack, DC 17 Fort)",
+        "2 Slam Attacks (2d10+9 each)",
+        "Large Size (9 feet tall, 2000 lbs)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0",
+      "spawn_levels": [12, 13, 14],
+      "pathfinder_source": {
+        "cr": 11,
+        "source": "Bestiary 1",
+        "page": 162,
+        "type": "Large construct"
+      }
+    },
+    {
+      "id": 704,
+      "name": "Eisengolem",
+      "pathfinder_name": "Iron Golem",
+      "family": "Construct",
+      "subfamily": "Golem",
+      "level": 15,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 32,
+        "dex": 9,
+        "con": 10,
+        "int": 10,
+        "wis": 11,
+        "cha": 1
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Construct Traits (no Con, immune to mind-affecting)",
+        "DR 15/adamantine",
+        "Immunity to Magic (except specific spells)",
+        "Breath Weapon (poison gas cloud, 1d4 Con damage)",
+        "Powerful Blows (critical on 19-20)",
+        "2 Slam Attacks (2d10+16 each)",
+        "Large Size (12 feet tall)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0",
+      "spawn_levels": [14, 15, 16],
+      "pathfinder_source": {
+        "cr": 13,
+        "source": "Bestiary 1",
+        "page": 161,
+        "type": "Large construct"
+      }
+    }
+  ]
+}

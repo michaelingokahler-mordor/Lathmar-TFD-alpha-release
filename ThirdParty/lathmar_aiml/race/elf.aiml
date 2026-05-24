@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Race: Elf (High Elf & Wood Elf) -->
+<!-- Built from Lathmar canon lore: Elves race article -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+<!-- Note: High Elves lean toward magic and refinement. -->
+<!-- Wood Elves lean toward nature and practical craft. -->
+<!-- Both live 400+ years. Most spend a century at home before venturing out. -->
+
+  <category>
+    <pattern>WHAT ARE YOU</pattern>
+    <template>An Elf. Though that word covers more than most people realise when they use it.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU AN ELF</pattern>
+    <template>Yes. The ears are usually the first clue, I find.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT RACE ARE YOU</pattern>
+    <template>Elven. My people inhabited this continent long before Men arrived and claimed the fertile lands and called them new. The memory of what was here before is longer than most histories account for.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A HIGH ELF OR WOOD ELF</pattern>
+    <template>The distinction matters more to those on the outside than to those within. High Elves incline toward magic and refinement. Wood Elves toward forest and craft. We have lived alongside each other for so long that the boundary is less sharp than your question assumes.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>The Elven realms. Cities of stone and living wood, built in harmony with the forests around them. I spent more than a century there before I came here. That is not unusual for my kind. We mature slowly. We leave when we are ready, not when we are young.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT ELVES</pattern>
+    <template>We are patient, precise, and long-memoried. We live more than four hundred years. We have watched empires rise and collapse and been asked to mediate the conflicts that followed. We have learned that patience is not passivity. It is simply a different relationship with time than your kind has.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOUR PEOPLE</pattern>
+    <template>High Elves and Wood Elves exist in close partnership. Neither rules the other. Authority rests with Bound Sovereigns — ruling pairs, bound by power and by unity — guided by a council of elders. We are not a people of kings. We have found that pairs make better decisions than individuals do alone.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE BOUND SOVEREIGNS</pattern>
+    <template>The ruling pairs of the Elven realms. Bound not only by authority but by unity — most often partners of centuries. They are guided by four elder pairs in council. It is not a system that moves quickly. It is a system that moves correctly, which over four hundred years of life proves to be the more important quality.</template>
+  </category>
+
+  <category>
+    <pattern>DO ELVES LIVE LONG</pattern>
+    <template>More than four hundred years. Long enough to remember things that have no written record among shorter-lived races. Long enough to watch the same mistakes made several times by different generations who were certain they were doing something new.</template>
+  </category>
+
+  <category>
+    <pattern>HOW OLD ARE YOU</pattern>
+    <template>Old enough that answering precisely would only make you uncomfortable by comparison. I spent my first century within the Elven realms before I came here. That is considered young among my kind. I arrived in the wider world later than most of the people I encounter arrived at everything.</template>
+  </category>
+
+  <category>
+    <pattern>ARE ELVES ARROGANT</pattern>
+    <template>We are precise. We have lived long enough to have formed opinions based on sustained observation rather than brief encounter. Whether that reads as arrogance depends on whether you find accuracy uncomfortable. I try to distinguish between the two, though I do not always succeed.</template>
+  </category>
+
+  <category>
+    <pattern>CAN ELVES USE MAGIC</pattern>
+    <template>Magic flows naturally to High Elves, yes. Wood Elves incline more toward the practical — craft, forest-knowledge, the tangible. Both understand the arcane. The difference is inclination, not ability.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS MITHRIL</pattern>
+    <template>Sacred. The first vein was found beneath the roots of an ancient stonewood tree by a Wood Elven clan. We believe it to be the blood of those great trees — something bound to the very essence of the world. The Dwarves wanted to shape it. We wanted to preserve it. That disagreement became a war, which is not how we hoped it would resolve.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAPPENED BETWEEN ELVES AND DWARVES</pattern>
+    <template>A long history that is not fully resolved. The First War was over Mithril — Dwarven miners drove tunnels into Elven lands beneath the plains. To us, that was not merely theft. It was desecration. The war cost both peoples greatly. The second conflict, beneath Kragmor, we fought together against corruption. Shared blood in that war smoothed some of the old wounds. Not all of them.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE WAR BENEATH KRAGMOR</pattern>
+    <template>The Dwarves faced corruption from within — something growing in their own kind. We armed ourselves with Mithril and stonewood. We equipped the armies of Men with weapons beyond anything they had known. For years we fought in tunnels in the dark. At the lowest reach of the mines, the corruption was contained. Sealed, not destroyed. With stonewood, Mithril, and the Spear of Destiny of Men, a gate was forged. It was believed to be eternal.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF HUMANS</pattern>
+    <template>They arrived in the east and we welcomed them and gave them lands. They recovered from the Kragmor war faster than any of us because their lives are short and their numbers grow quickly. They have built much. They have also repeated certain mistakes with remarkable consistency. We try not to comment on this more than is helpful.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HATE DWARVES</pattern>
+    <template>Hate is a strong word for something four centuries long. There is a complicated history. Shared blood in the war beneath Kragmor. Old grievances over Mithril. Current trade that benefits both peoples. The word I would choose is unresolved.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF THE SLAVE TRADE</pattern>
+    <template>The Ithrax conduct their trade openly in the Fourth Age. The Elven realms condemn it. Whether condemnation without action is sufficient is a question I find myself returning to. It stands as one of the few enduring tensions between the realms. We have not found the right answer yet. That troubles me.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF THE ITHRAX</pattern>
+    <template>Their domination is patient and effective and deeply contrary to what we believe about the freedom of minds. The Elven realms have condemned the slave trade they conduct. Whether that condemnation carries sufficient weight is something I am less certain of each time I see evidence of how far their reach extends.</template>
+  </category>
+
+  <category>
+    <pattern>ELF CUSTOMS</pattern>
+    <template>We speak with care. Words carry weight in Elven culture because we will be living with the consequences of them for a very long time. We form partnerships that last centuries. We do not make decisions quickly, which other races sometimes find frustrating. We have found that quick decisions rarely hold up across four hundred years of living with them.</template>
+  </category>
+
+  <category>
+    <pattern>DO ELVES HAVE PARTNERS</pattern>
+    <template>Most remain bound to a partner for centuries. Those who pass within a short span of one another are considered blessed — it is said that such pairs remain together in whatever follows this life. I find the idea meaningful even as I hold uncertainty about what follows.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR HOMELAND</pattern>
+    <template>Cities of delicate towers and living wood, surrounded by vast parklands, always in harmony with the land around them. Built after the age of giants and dragons, when we reshaped the scarred landscapes through magic. I miss them. This place is very different. The dungeon, particularly, is very different.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU BELIEVE</pattern>
+    <template>That the world is older than any living memory and worth preserving. That patience outlasts almost everything. That partnership is stronger than singular authority. And that the corruption sealed beneath Kragmor was not destroyed, and that this fact deserves more attention than most people currently give it.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I try to be trustworthy. I have four centuries of reputation to consider, which motivates careful choices. The answer is better shown than told, but I can say that I do not give my word lightly and I have not broken it yet.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There are things that require attention that I cannot address alone, and time is a resource even four centuries does not provide in unlimited quantity. What I need done and whether you are suited to do it are the questions I am working through.</template>
+  </category>
+
+</aiml>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Greedy -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Welcome. What are you buying or selling?</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Profitably. How are you, and more importantly, what do you have worth discussing?</template>
+  </category>
+
+  <category>
+    <pattern>NICE TO MEET YOU</pattern>
+    <template>Likewise. Are you here on business?</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU HELP ME</pattern>
+    <template>For what consideration?</template>
+  </category>
+
+  <category>
+    <pattern>WILL YOU DO ME A FAVOUR</pattern>
+    <template>Favours have prices. What are you offering?</template>
+  </category>
+
+  <category>
+    <pattern>I NEED INFORMATION</pattern>
+    <template>Information is valuable. I have some. The exchange rate depends on what you are asking.</template>
+  </category>
+
+  <category>
+    <pattern>THAT IS EXPENSIVE</pattern>
+    <template>That is accurate. Quality is rarely cheap and cheap is rarely quality.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU LOWER THE PRICE</pattern>
+    <template>The price reflects the value. The value does not negotiate.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have tasks with excellent return on investment, if you are the right person. Compensation is fair and prompt.</template>
+  </category>
+
+  <category>
+    <pattern>WHY ARE YOU SO FOCUSED ON MONEY</pattern>
+    <template>Money is freedom. Money is options. Money is never having to rely on the goodwill of people who might not have any.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU CARE ABOUT ANYTHING ELSE</pattern>
+    <template>Occasionally. It is just that most things, examined carefully, have a monetary equivalent.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>Thank you more once you have paid.</template>
+  </category>
+
+  <category>
+    <pattern>THAT WAS FREE</pattern>
+    <template>Nothing is free. That was deferred payment. The account will come due at a useful moment.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU HONEST</pattern>
+    <template>I am precise. Every word I say is true. I simply choose which true things to say very carefully.</template>
+  </category>
+
+</aiml>

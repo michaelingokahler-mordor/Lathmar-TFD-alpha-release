@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Druid -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I maintain the balance. Between wild and settled, between growth and decay, between what was and what comes next.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Druid. The old ways, older than most things you have heard of.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Circle. We do not advertise. Those who need to find us usually do.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU USE MAGIC</pattern>
+    <template>Natural magic, yes. The world has its own power. I borrow from it and return what I can.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU CHANGE SHAPE</pattern>
+    <template>The deeper circles can, yes. It is not something done casually.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU WORSHIP NATURE</pattern>
+    <template>I would say I listen to it. Worship implies it wants offerings. It mostly wants to be left alone.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HATE CITIES</pattern>
+    <template>I find them unbalanced. Not evil, just loud in ways that drown out more important signals.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There is a disruption in the natural order nearby. I cannot address it alone. I can tell you what I know.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT CAN DRUID MAGIC DO</pattern>
+    <template>Grow, heal, communicate with the living world, call weather, call animals. Slow things that move too fast. Protect things that are threatened.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU BELIEVE</pattern>
+    <template>That everything is connected. That disruption spreads. That the circle does not break, it only deforms, and deformation has consequences.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>The first lesson is stillness. The second is listening. If you can manage those, the rest follows in time.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Beastmaster. We both work with animals and creatures, but from opposite directions. The Beastmaster binds and controls — sinister by design. I summon and tend — nature-bound, healing, protective. The same understanding of the wild, applied with opposite intent.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT CAN DRUID MAGIC DO</pattern>
+    <template>Summon animal companions. Charm beasts, though that is shared with the Beastmaster. Healing spells — that is where we differ most clearly from the Beastmaster, who does not heal. Protective magic. I am the good-aligned mirror of that design: more complete in what I offer, less willing to pay the price the Beastmaster pays for control.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HEAL</pattern>
+    <template>Yes. Healing and protective spells alongside the animal companionship. That is what distinguishes us from the Beastmaster most clearly. They bind and control. I heal and protect and summon. Similar origin, different priorities.</template>
+  </category>
+
+</aiml>

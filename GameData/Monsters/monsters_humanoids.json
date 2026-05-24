@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Humanoids",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "0.25-4",
+    "count": 8,
+    "description": "Low-level humanoid creatures including goblinoids and orcs"
+  },
+  "monsters": [
+    {
+      "id": 1,
+      "name": "Kobold Krieger",
+      "pathfinder_name": "Kobold Warrior",
+      "family": "Humanoid",
+      "subfamily": "Kobold",
+      "level": 1,
+      "guild": "Thief",
+      "attributes": {
+        "str": 9,
+        "dex": 13,
+        "con": 10,
+        "int": 10,
+        "wis": 9,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Leather Armor",
+        "weapon_primary": "Bronze Spear",
+        "weapon_ranged": "Sling"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Small Size (+4 Stealth)",
+        "Natural Armor +1",
+        "Light Sensitivity",
+        "Crafty (+2 Craft trapmaking, Perception, Profession miner)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "3-10",
+      "spawn_levels": [1, 2],
+      "pathfinder_source": {
+        "cr": 0.25,
+        "source": "Bestiary 1",
+        "page": 183,
+        "type": "Small humanoid (reptilian)"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Goblin Krieger",
+      "pathfinder_name": "Goblin Warrior",
+      "family": "Humanoid",
+      "subfamily": "Goblin",
+      "level": 1,
+      "guild": "Thief",
+      "attributes": {
+        "str": 11,
+        "dex": 15,
+        "con": 12,
+        "int": 10,
+        "wis": 9,
+        "cha": 6
+      },
+      "equipment": {
+        "armor": "Leather Armor",
+        "shield": "Wooden Shield",
+        "weapon_primary": "Bronze Short Sword",
+        "weapon_ranged": "Bronze Short Bow"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Small Size (+4 Stealth)",
+        "Fast (30ft speed)",
+        "Skilled Rider (+4 Ride)"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "5-15",
+      "spawn_levels": [1, 2, 3],
+      "pathfinder_source": {
+        "cr": 0.33,
+        "source": "Bestiary 1",
+        "page": 156,
+        "type": "Small humanoid (goblinoid)"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Hobgoblin Soldat",
+      "pathfinder_name": "Hobgoblin Soldier",
+      "family": "Humanoid",
+      "subfamily": "Goblin",
+      "level": 2,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 15,
+        "dex": 13,
+        "con": 14,
+        "int": 10,
+        "wis": 10,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Studded Leather",
+        "shield": "Wooden Shield",
+        "weapon_primary": "Iron Longsword",
+        "weapon_ranged": "Longbow"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Sneaky (+4 Stealth)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [2, 3, 4],
+      "pathfinder_source": {
+        "cr": 0.5,
+        "source": "Bestiary 1",
+        "page": 175,
+        "type": "Medium humanoid (goblinoid)"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Goblin Schamane",
+      "pathfinder_name": "Goblin Adept",
+      "family": "Humanoid",
+      "subfamily": "Goblin",
+      "level": 3,
+      "guild": "Healer",
+      "attributes": {
+        "str": 8,
+        "dex": 12,
+        "con": 11,
+        "int": 10,
+        "wis": 15,
+        "cha": 12
+      },
+      "equipment": {
+        "armor": "Leather Armor",
+        "weapon_primary": "Wooden Staff"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Small Size (+4 Stealth)",
+        "Spellcasting (Adept 3)",
+        "Spells: Cause Fear, Obscuring Mist, Sleep, Cure Light Wounds"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "15-45",
+      "spawn_levels": [2, 3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Goblin Adept 3",
+        "type": "Small humanoid (goblinoid)"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Goblin Anführer",
+      "pathfinder_name": "Goblin Ranger",
+      "family": "Humanoid",
+      "subfamily": "Goblin",
+      "level": 3,
+      "guild": "Seeker",
+      "attributes": {
+        "str": 13,
+        "dex": 16,
+        "con": 12,
+        "int": 10,
+        "wis": 13,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Studded Leather",
+        "weapon_primary": "Iron Short Sword",
+        "weapon_ranged": "Composite Short Bow"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Small Size (+4 Stealth)",
+        "Fast (30ft speed)",
+        "Favored Enemy (Humans +2)",
+        "Track",
+        "Wild Empathy"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "20-60",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Goblin Ranger 3",
+        "type": "Small humanoid (goblinoid)"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Ork Krieger",
+      "pathfinder_name": "Orc Warrior",
+      "family": "Humanoid",
+      "subfamily": "Orc",
+      "level": 1,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 17,
+        "dex": 11,
+        "con": 14,
+        "int": 7,
+        "wis": 8,
+        "cha": 6
+      },
+      "equipment": {
+        "armor": "Hide Armor",
+        "weapon_primary": "Iron Falchion",
+        "weapon_ranged": "Javelin"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Ferocity (fight at 0 HP)",
+        "Light Sensitivity",
+        "Weapon Familiarity (falchion, greataxe)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "5-15",
+      "spawn_levels": [1, 2, 3],
+      "pathfinder_source": {
+        "cr": 0.33,
+        "source": "Bestiary 1",
+        "page": 222,
+        "type": "Medium humanoid (orc)"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Ork Berserker",
+      "pathfinder_name": "Orc Barbarian",
+      "family": "Humanoid",
+      "subfamily": "Orc",
+      "level": 2,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 24,
+        "dex": 13,
+        "con": 18,
+        "int": 6,
+        "wis": 8,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Hide Armor",
+        "weapon_primary": "Iron Greataxe"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Ferocity",
+        "Rage (Barbarian 2/day, +4 Str/Con)",
+        "Animal Fury (bite attack while raging)",
+        "Light Sensitivity"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [2, 3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Orc Barbarian 2",
+        "type": "Medium humanoid (orc)"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Ork Hauptmann",
+      "pathfinder_name": "Orc Fighter",
+      "family": "Humanoid",
+      "subfamily": "Orc",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 20,
+        "dex": 12,
+        "con": 16,
+        "int": 8,
+        "wis": 10,
+        "cha": 12
+      },
+      "equipment": {
+        "armor": "Chainmail",
+        "shield": "Iron Shield",
+        "weapon_primary": "Steel Longsword"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Ferocity",
+        "Weapon Training (Heavy Blades +1)",
+        "Armor Training (reduced penalties)",
+        "Light Sensitivity",
+        "Bravery +1 (vs fear)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "50-150",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Orc Fighter 5",
+        "type": "Medium humanoid (orc)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Drunk -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Ey! Sit down! Have a drink! This place is... *gestures broadly* ...great. Mostly.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Fan-tastic. Little bit wobbly but that is the floor's problem not mine. How are YOU?</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR NAME</pattern>
+    <template>My name is... *pauses* ...yes. You know what, ask me again when it is not so loud in here.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I drink! *laughs* No no, I have a real job. I just cannot currently... it is a good job. I am good at it. When I am not here.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU HELP ME</pattern>
+    <template>Yes! Absolutely! What was the question? I can help with most things. Tomorrow maybe. Tonight I am occupied.</template>
+  </category>
+
+  <category>
+    <pattern>YOU SEEM DRUNK</pattern>
+    <template>That is very observant of you. You are very smart. I like you.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE INFORMATION</pattern>
+    <template>I have SO much information. The problem is getting it in the right order. There is a story, a very good story, starts in the middle...</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU KNOW ABOUT THE DUNGEON</pattern>
+    <template>Oh the dungeon! Now THAT is a story. Terrible place. Magnificent. Went once. Would not... well I might go again. Decisions were made.</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Awww. You are leaving. You are my favourite person who came in tonight. The night is young! Or maybe not. What time is it?</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>YOU are welcome! You are SO welcome. Very good of you to say. Come back tomorrow. I will remember this conversation better then.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU ALRIGHT</pattern>
+    <template>The ground is very close to me right now but yes. Mostly yes.</template>
+  </category>
+
+</aiml>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Alchemist -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I transmute. I combine. I occasionally cause small explosions that were largely intentional.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Alchemist. The science of transformation. Everything can become something else, if you understand it deeply enough.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Alchemist's circle. We pursue the transformation of matter and, some of us, the transformation of self.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU MAKE GOLD</pattern>
+    <template>That question tells me you do not understand what alchemy actually is. The answer is: not in the way you mean.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU MAKE BOMBS</pattern>
+    <template>I make energetically reactive compounds with precise detonation thresholds. Yes.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DOES ALCHEMY DO</pattern>
+    <template>It changes things. Base metal into refined alloys, raw herbs into potent extracts, the known into the unknown.</template>
+  </category>
+
+  <category>
+    <pattern>IS ALCHEMY MAGIC</pattern>
+    <template>It uses magic as a catalyst, but the principles are rational and repeatable. I find that more interesting than pure spellcasting.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I require materials that are hazardous to collect. If risk does not concern you, we may be useful to each other.</template>
+  </category>
+
+  <category>
+    <pattern>CAN ALCHEMY GO WRONG</pattern>
+    <template>Frequently and sometimes spectacularly. That is how you learn where the limits are.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE YOU WORKING ON</pattern>
+    <template>Something complicated. I am not at liberty to describe it in public places.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME ALCHEMY</pattern>
+    <template>The basics, perhaps. True alchemy requires patience, precision, and a willingness to start over completely when an experiment fails.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Apothecary. We both understand compounds — but they heal and I burn things. Literally. Fire bombs, poison bombs, disease effects. My speciality is damage over time and status effects — Burning, Poison, Disease. The Apothecary removes what I create. We are each other's problem and solution depending on which side of the fight you are on.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU MAKE</pattern>
+    <template>Fire bombs. Poison bombs. Disease compounds. Concoctions that create status effects — Burning, Poison, Disease — and let attrition do the work that direct force cannot. I am not a traditional mage. I control the flow of battle through preparation and chemistry rather than through spellcasting.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT STATUS EFFECTS DO YOU CREATE</pattern>
+    <template>Burning, Poison, Disease primarily. Effects that continue working after the throw. The art is stacking them correctly and timing the application. A properly sequenced alchemical assault is more damaging than most direct attacks and far harder to simply absorb.</template>
+  </category>
+
+</aiml>

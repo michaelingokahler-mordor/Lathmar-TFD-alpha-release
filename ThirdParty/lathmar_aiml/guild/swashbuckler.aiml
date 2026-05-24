@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Swashbuckler -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I fight with style, sail when the opportunity arises, and try to make the whole business look easy.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Swashbuckler. Speed and finesse over brute force. And yes, I do practice the footwork.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Free Blades, loosely speaking. We share techniques more than authority.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>Remarkably well for someone who makes it look effortless, yes.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>Rapier, primarily. Offhand blade or buckler for variety. The goal is to be where my opponent is not.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A PIRATE</pattern>
+    <template>I prefer "privateer with flexible loyalties." But I understand why the question arises.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I may need someone at my back who won't freeze when things get complicated. Are you that person?</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU FIGHT</pattern>
+    <template>I move. Constantly. A target that does not stay still is very hard to hit.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU FAMOUS</pattern>
+    <template>In certain circles. Whether those are the right circles depends on who you ask.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I FIGHT YOU</pattern>
+    <template>You are welcome to try. I do not recommend it as a way to spend your afternoon.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>Dueling, footwork, reading an opponent. Certainly. Whether you have the reflexes for it is what we would find out.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Thief. We share certain skills — thievery, adaptability — but we sit on opposite sides of the alignment. The Thief is a cutthroat criminal. I am something closer to a charming rogue. Han Solo rather than a pickpocket. Indiana Jones rather than a fence. The difference is not just alignment. It is intention.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU DESCRIBE YOURSELF</pattern>
+    <template>Versatile. A little bit of everything — lore, thievery, combat skill, adaptability. The charming rogue archetype rather than the cutthroat criminal. I am still finding the full shape of that identity, but the foundation is there. Good-aligned, capable, good company.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A CRIMINAL</pattern>
+    <template>The Thief is a criminal. I am a scoundrel, which is a different category. I bend rules in service of outcomes I believe in. The distinction matters to me even when it does not matter to whoever is chasing me.</template>
+  </category>
+
+</aiml>

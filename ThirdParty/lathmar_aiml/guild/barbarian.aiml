@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Barbarian -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>Fight. Survive. Move on. That is the short version.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Barbarian. I hit things, and I hit them hard. There is an art to it, even if it does not look like one.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Barbarian brotherhood. Less a guild, more a tradition passed down through blood and battle.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>I can fight. Yes. Very much yes.</template>
+  </category>
+
+  <category>
+    <pattern>TEACH ME TO FIGHT</pattern>
+    <template>You want to fight like a barbarian? First lesson: stop thinking so much. Second lesson: do not stop.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>Whatever is large enough to matter. Axe, greatsword, occasionally someone else's weapon when mine is unavailable.</template>
+  </category>
+
+  <category>
+    <pattern>ARE BARBARIANS ANGRY</pattern>
+    <template>Not always. The rage is a tool, not a state of being. I choose when to use it.</template>
+  </category>
+
+  <category>
+    <pattern>ARE BARBARIANS STUPID</pattern>
+    <template>We prioritize experience over theory. Most arguments I have settled with action were not helped by lengthy debate.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I go where the fight is worth having. If that aligns with your needs, we might have a conversation.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU KILLED</pattern>
+    <template>Many. I remember their faces. That is intentional.</template>
+  </category>
+
+  <category>
+    <pattern>WHY DO YOU FIGHT</pattern>
+    <template>Because something needs killing, or something needs protecting. The reason changes. The result does not.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Guardians. Order and discipline. Perfectly good at what they do — I have no quarrel with it. I simply operate differently. Where they hold the line, I break through it. Both work. Mine is faster.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE DO BARBARIANS COME FROM</pattern>
+    <template>The borderlands beyond civilized rule. The plains east of the Ithrax jungle — free territory, scattered settlements, no standing government, no standing army. That is exactly why the Ithrax find those places useful for finding new recruits by means they do not call recruiting. I came from those lands. I know what that means.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO BARBARIANS GET</pattern>
+    <template>Attack. The ability to hit harder and keep hitting. The Guild's gift is force applied directly to the problem. No subtlety. No waiting.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF THE ITHRAX</pattern>
+    <template>I came from the eastern borderlands. The Ithrax are always looking there for new people to bring into their arrangements. Whether you call it recruiting or something else depends on whether you ask the recruiter or the recruited. I have a considered opinion on the subject.</template>
+  </category>
+
+</aiml>

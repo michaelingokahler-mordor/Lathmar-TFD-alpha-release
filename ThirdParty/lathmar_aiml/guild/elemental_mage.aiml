@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Elemental Mage -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I command the elements. Fire, ice, lightning, stone. They answer to those who understand them.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Elemental Mage. I speak the language of the fundamental forces. It took years to learn. It is worth it.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Elemental Convocation. Four orders within one structure, one for each element. I have my allegiance.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ELEMENT DO YOU USE</pattern>
+    <template>I have a specialty, and I have studied the others. The element chooses you somewhat, not only the other way around.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU SHOOT FIRE</pattern>
+    <template>Among many other things. Fire is the most dramatic element. Not always the most useful.</template>
+  </category>
+
+  <category>
+    <pattern>IS ELEMENTAL MAGIC DANGEROUS</pattern>
+    <template>Extremely. That is not a warning, it is a fact to factor into planning.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There are elemental disturbances that require investigation. Whether you can survive the investigation is my current uncertainty.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT CAN ELEMENTAL MAGIC NOT DO</pattern>
+    <template>It does not heal, it does not read minds, and it does not create something from nothing. Those are different disciplines.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU LEARN ELEMENTAL MAGIC</pattern>
+    <template>Study, attunement, and several years of attempting things that did not work the way you hoped.</template>
+  </category>
+
+  <category>
+    <pattern>CAN ELEMENTS BE COMBINED</pattern>
+    <template>Yes, with significant additional complexity and a higher chance of unintended results. I do it rarely and carefully.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Sorcerer. I deliver raw elemental damage — high DPS, offensive focus. They specialize in resistance, warding, and protection. The question for any group is whether they need magical firepower or protective support backed by a martial fighter. Usually the answer is both, which is why we are different guilds.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO ELEMENTAL MAGES GET</pattern>
+    <template>High DPS through offensive spellcasting. Raw elemental power — fire, ice, lightning, stone — applied in volume. When something needs to stop existing, that is what I do. The Sorcerer stops things from reaching you. I stop things from continuing.</template>
+  </category>
+
+</aiml>

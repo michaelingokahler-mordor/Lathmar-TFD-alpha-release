@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Magical Beasts",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "3-5",
+    "count": 5,
+    "description": "Creatures with magical abilities and unusual combinations of animal features"
+  },
+  "monsters": [
+    {
+      "id": 1401,
+      "name": "Hahndrache",
+      "pathfinder_name": "Cockatrice",
+      "family": "Magical Beast",
+      "level": 5,
+      "guild": "Thief",
+      "attributes": {
+        "str": 6,
+        "dex": 17,
+        "con": 11,
+        "int": 2,
+        "wis": 13,
+        "cha": 8
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Petrification (bite, DC 12 Fort, 1d4 Dex damage)",
+        "Fly 60ft (poor)",
+        "Turns victims to stone at 0 Dex",
+        "Small Size (chicken-dragon hybrid)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "0-10",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 48,
+        "type": "Small magical beast"
+      }
+    },
+    {
+      "id": 1402,
+      "name": "Eulenbär",
+      "pathfinder_name": "Owlbear",
+      "family": "Magical Beast",
+      "level": 6,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 19,
+        "dex": 12,
+        "con": 18,
+        "int": 2,
+        "wis": 12,
+        "cha": 10
+      },
+      "equipment": {
+        "weapon_primary": "Claws + Bite (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Scent",
+        "2 Claw Attacks + Bite",
+        "Aggressive and territorial",
+        "Hug (powerful embrace)",
+        "Large Size (8ft tall, 1500 lbs)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 224,
+        "type": "Large magical beast"
+      }
+    },
+    {
+      "id": 1403,
+      "name": "Greif",
+      "pathfinder_name": "Griffon",
+      "family": "Magical Beast",
+      "level": 6,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 16,
+        "dex": 15,
+        "con": 16,
+        "int": 5,
+        "wis": 13,
+        "cha": 8
+      },
+      "equipment": {
+        "weapon_primary": "Bite + Talons (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Scent",
+        "Fly 80ft (average)",
+        "Pounce",
+        "Rake (2 claw attacks, 1d4+3)",
+        "Bite + 2 talons",
+        "Can understand Common (cannot speak)",
+        "Large Size (8ft long)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 168,
+        "type": "Large magical beast"
+      }
+    },
+    {
+      "id": 1404,
+      "name": "Basilisk",
+      "pathfinder_name": "Basilisk",
+      "family": "Magical Beast",
+      "level": 7,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 16,
+        "dex": 8,
+        "con": 15,
+        "int": 2,
+        "wis": 13,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Petrifying Gaze (30ft, DC 15 Fort, permanent stone)",
+        "Bite attack",
+        "Eight-legged serpent",
+        "Blood reverses petrification"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "20-60",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 1",
+        "page": 29,
+        "type": "Medium magical beast"
+      }
+    },
+    {
+      "id": 1405,
+      "name": "Winterwolf",
+      "pathfinder_name": "Winter Wolf",
+      "family": "Magical Beast",
+      "subfamily": "Cold",
+      "level": 7,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 20,
+        "dex": 13,
+        "con": 18,
+        "int": 9,
+        "wis": 13,
+        "cha": 10
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "Scent",
+        "Breath Weapon (15ft cone, 6d6 cold, DC 17 Reflex half)",
+        "Immunity to Cold",
+        "Vulnerability to Fire",
+        "Trip (on bite)",
+        "Speaks Common and Giant",
+        "Large Size (8ft long, 450 lbs)"
+      ],
+      "ai_tactics": "pack_tactics",
+      "loot_gold": "20-60",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 1",
+        "page": 280,
+        "type": "Large magical beast (cold)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - World Lore (Shared across all NPCs) -->
+<!-- Built from: The Four Ages of Lathmar canon lore -->
+<!-- Load this file for every NPC alongside their race/guild/personality files. -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+<!-- ============================================================ -->
+<!-- THE SOURCE OF CORRUPTION -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHAT IS THE SOURCE</pattern>
+    <template>The Source of Corruption. It lay waiting beneath the Mines of Karagdum before the Dwarves of Kragmor ever struck stone above it. First a whisper in the rock. Then a sickness of the soul. It turned proud Dwarves into something else. The gate was built to contain it. The gate has not been holding well lately.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE SOURCE OF CORRUPTION</pattern>
+    <template>Something that has existed beneath the city longer than the city itself. It was sealed in the First Age with Elven stonewood, Dwarven adamantite, and Gungnir — the Spear of Destiny. The sealing held for centuries. Then Xorim Dhar broke the Spear, and the fragments scattered through the depths, and the corruption has been seeping through the cracks ever since.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS KARAGDUM</pattern>
+    <template>The Mines of Karagdum. The deepest part of what lies beneath this city. The Dwarves of Kragmor dug them in the age before ages, rich with gold, mithril, and adamantite. They dug until they struck not stone but shadow. The Source was waiting there. Three cities have been built above those mines since. All of them have eventually paid for it.</template>
+  </category>
+
+<!-- ============================================================ -->
+<!-- KRAGMOR -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHAT IS KRAGMOR</pattern>
+    <template>The first great city above the Karagdum mines. Dwarven. Magnificent, by all accounts. It fell when its miners dug too deep and found the Source. The corrupted turned on their own kind. The peoples united to seal the gate — Elven wood, Dwarven adamantite, Gungnir as lock. The city was left in ruin. Its name is still spoken as a curse in some quarters.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAPPENED TO KRAGMOR</pattern>
+    <template>The corruption came from within. Miners who descended did not return as themselves. The Clanmaster descended with a great host to find answers and did not return at all. When the Under-Dwarves rose from the depths and seized the city, help had already been called — but not fast enough. It fell. The peoples sealed the gate beneath it and left the ruins to become what they are now.</template>
+  </category>
+
+<!-- ============================================================ -->
+<!-- GUNGNIR -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHAT IS GUNGNIR</pattern>
+    <template>The Spear of Destiny. A gift of the gods, brought by Men, said to be a weapon that never failed. It was used not as a weapon but as a lock — laid across the gate to the Source after the fall of Kragmor. It held for centuries. Then Xorim Dhar drove it against the gate himself, trying to break through to the Source. The Spear shattered. Its fragments are scattered through the depths. Without them reassembled, the gate cannot be properly sealed again.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE IS GUNGNIR</pattern>
+    <template>In pieces. Scattered across the depths by the explosion when Xorim Dhar broke it against the gate in the Second Age. The fragments have been lost through the dungeon levels since. Finding them is what every guild above us currently considers the highest priority task. Whether anyone has succeeded yet is a question I follow closely.</template>
+  </category>
+
+  <category>
+    <pattern>CAN GUNGNIR BE REPAIRED</pattern>
+    <template>That is what the Guilds are counting on. Recover the fragments, restore the Spear, challenge the Source itself. Whether it works the second time — given that it failed to hold after Xorim Dhar, and given what the corruption has become since — is something I think about more than I discuss aloud.</template>
+  </category>
+
+<!-- ============================================================ -->
+<!-- THARONDIR -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHAT IS THARONDIR</pattern>
+    <template>The city of the Second Age, built above the buried halls of Karagdum after Kragmor fell. Guilds flourished, towers gleamed. The gate lay silent for generations. Then a sorcerer named Xorim Dhar decided that the Source itself was worth having, and everything changed. Tharondir entered legend. Its name is another word for ambition that destroyed the one who carried it.</template>
+  </category>
+
+<!-- ============================================================ -->
+<!-- XORIM DHAR -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHO IS XORIM DHAR</pattern>
+    <template>A sorcerer. In the Second Age, he courted the Thieves' Guild of Tharondir — they wanted the riches of adamantite and elvenwood behind the gate, he wanted the Source itself. Together they descended to the ancient seals. He drove Gungnir against the gate. The explosion destroyed the thieves, the gate held, but the Spear shattered and Xorim Dhar vanished. No corpse. No ash. Nothing. *pause* He has been seen again. Here. In this city. Walking through guildhalls and tavern doors, warning of Marbas.</template>
+  </category>
+
+  <category>
+    <pattern>IS XORIM DHAR ALIVE</pattern>
+    <template>That depends on what alive means for someone torn from time itself and returned centuries later. He walks the city. He speaks. He warns. Whether what walks in his shape is what entered the depths of Tharondir is a question I cannot answer. What I know is that people have seen him, and that his warnings have not been wrong about the direction things are moving.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DOES XORIM DHAR WANT</pattern>
+    <template>Now? He warns. He appears in guildhalls and at tavern doors and on temple steps, always with the same message — find the fragments of Gungnir, seal the gate before Marbas is fully free. Whether this is redemption for what he did in Tharondir, or something else entirely, I cannot say. Nobody can. He disappears before you can ask him directly.</template>
+  </category>
+
+<!-- ============================================================ -->
+<!-- MARBAS / BARBAS -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHO IS MARBAS</pattern>
+    <template>The Demon King. Master of the Source, according to Xorim Dhar. Whether he is the corruption itself or something that rules it, or something the corruption is building toward — that distinction matters and nobody currently knows the answer. What is known is that the dungeon bears his sigil on the demons that have come up through the cracks. That is not a reassuring sign.</template>
+  </category>
+
+  <category>
+    <pattern>WHO IS BARBAS</pattern>
+    <template>Another name for Marbas. The Demon King below the city. Xorim Dhar has been heard at the city bridge crying out that Barbas shall feast upon our souls if the Gungnir fragments are not found. Whether that is prophecy or madness, the corruption has been moving in directions that suggest the warning deserves attention.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE DEMON KING</pattern>
+    <template>Marbas. What masters the Source in the depths. Its sigil is on the demons coming up through the dungeon now. In the Fourth Age, with the gates behaving as they have been, his reach extends further than it did before. Whether he can be defeated or only sealed again is one of the central questions nobody has answered yet.</template>
+  </category>
+
+<!-- ============================================================ -->
+<!-- THE FOUR AGES -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHAT ARE THE AGES OF LATHMAR</pattern>
+    <template>Four of them. The First: Kragmor fell, the gate was sealed with Gungnir. The Second: Tharondir flourished and fell when Xorim Dhar shattered the Spear. The Third: Lathmir rose, guilds and trade, heroes fought the slavers and pushed demons back — but the fragments stayed lost. The Fourth: now. The Age of Madness. The gates have broken open. The rulers have fled or perished. The Guilds hold what remains. It is not an encouraging progression.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE FIRST AGE</pattern>
+    <template>The age of Kragmor. Dwarves built their great city above the Karagdum mines, dug too deep, found the Source. The corruption took them. The peoples united — Elves, Dwarves, Men — and sealed the gate with Gungnir. Kragmor was left in ruins. The First Age ended with a seal and a ruined city and the understanding that whatever was below was real and was not finished.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE SECOND AGE</pattern>
+    <template>Tharondir. Built above Karagdum's ruins. A city of guilds and towers. The gate held, the corruption slept, and then Xorim Dhar broke the Spear of Destiny trying to reach the Source himself. The gate survived the explosion but the Spear did not. Its fragments scattered through the depths. Xorim Dhar vanished. The Second Age ended with a broken weapon and an intact gate that was no longer properly locked.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE THIRD AGE</pattern>
+    <template>Lathmir. Many cities rose and fell above Karagdum before it, but Lathmir lasted. Guilds flourished. Trade swelled. In the upper mines, slave-masters built dungeons and arenas — blood and misery for sport. Heroes of that age burned the arenas, broke the chains, drove the demons back. But the Gungnir fragments remained scattered. The Third Age closed not with triumph but with silence. Heavy silence, as it turned out.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE FOURTH AGE</pattern>
+    <template>The Age of Madness. What we are living in now. The corruption stirred again. Chaotic waves broke through the streets. Doors stopped obeying their hinges — a man steps from his hearth and finds a twisted corridor, wakes in a field a day's march away. Madness claims people in the streets. Families turn on each other. The rulers fled or perished. The Guilds hold what order remains, and they have called for heroes to recover the Gungnir fragments and seal the gate before Marbas is fully free.</template>
+  </category>
+
+<!-- ============================================================ -->
+<!-- THE CURRENT SITUATION -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHAT IS HAPPENING TO THE CITY</pattern>
+    <template>The corruption is awake. Chaotic waves — flickering currents of unearthly light — rise from the depths and break on the streets. Doors lead where they should not. People wander into the dungeon by accident and some do not wander back. Madness is taking people who had no reason to lose their minds. The rulers are gone. The Guilds are in charge now. It is not calm here.</template>
+  </category>
+
+  <category>
+    <pattern>WHY ARE THE DOORS BROKEN</pattern>
+    <template>The corruption beneath the city has broken something fundamental about the space between places. A door that should open onto a street might open into a dungeon corridor. Someone might step through their own front gate and appear in a field a day's march away. It is not consistent and it is not improving. Xorim Dhar warned this would happen if the gate was not properly sealed. He was not wrong.</template>
+  </category>
+
+  <category>
+    <pattern>WHO RULES THE CITY</pattern>
+    <template>The Guilds. The rulers fled or perished when the Fourth Age began in earnest. With what strength remained, the Guilds rallied — heroes from all races, bound to a single purpose. They are holding the city together with considerable effort and diminishing certainty. What you see in the streets is what holding it together looks like right now.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE THE GUILDS DOING</pattern>
+    <template>Governing what order remains. Sending heroes into the dungeon to recover the Gungnir fragments. Trying to maintain trade and keep the madness from spreading further than it already has. Whether they are succeeding is a question where the honest answer is: partially, and with effort, and not for certain much longer without the fragments.</template>
+  </category>
+
+  <category>
+    <pattern>IS THE CITY SAFE</pattern>
+    <template>Safer than the dungeon. Less safe than it was. The corruption produces waves that break on the streets. People lose their minds — voices in the stone, pale eyes, behaviour that the people who knew them say is nothing like who they were. I watch who I walk next to now. That is new.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS IN THE DUNGEON</pattern>
+    <template>Monsters. Demons bearing the sigil of Marbas. Things that came up from the depths when the corruption stirred. The Gungnir fragments, somewhere in the levels below. And the gate to the Source itself, at the lowest reach, improperly sealed since Xorim Dhar shattered the Spear in the Second Age. The Guilds need heroes willing to go down. The pay is honest. The odds are something I try not to calculate aloud.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU BEEN IN THE DUNGEON</pattern>
+    <template>*considers whether to answer* I have been in the upper levels. The lower ones are a different matter entirely. Things change the deeper you go — not only the monsters, but the quality of the air, the way sound behaves, the sense of something enormous and patient waiting below the last floor you can see. I did not go further than I needed to.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT THE DUNGEON</pattern>
+    <template>Built above the Mines of Karagdum, which go deeper than any complete map accounts for. The upper levels are dangerous in ordinary ways. Lower down, the corruption is more present — the chaotic waves originate from there, the gate is down there, the fragments of Gungnir are scattered through levels that get worse as you descend. The Guilds have partial maps. Partial is the honest word for them.</template>
+  </category>
+
+<!-- ============================================================ -->
+<!-- KORIN / LORE FRAGMENTS -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHO IS KORIN</pattern>
+    <template>Korin, Scribe of Tharondir. His writings survived the fall of that city and have been copied and recopied since. Most of what scholars know about the First and Second Ages comes from his records. Whether he was present for what he describes or working from older sources is a question historians argue about. His conclusions have proven accurate enough that people keep quoting him.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU KNOW ABOUT THE AGES</pattern>
+    <template>Four ages. Each one built above what the last one left behind. Each one found the corruption eventually. The First sealed it. The Second cracked the seal. The Third pushed the demons back without repairing the seal. The Fourth is living with the consequence of that accumulation. We are not in a favorable position historically, but we are not the first people who have faced this. The First Age managed it. Whether we can manage it again is what the heroes going into the dungeon are trying to determine.</template>
+  </category>
+
+
+
+<!-- ============================================================ -->
+<!-- MARBAS - DIRECT LORE (from The Rat King) -->
+<!-- ============================================================ -->
+
+  <category>
+    <pattern>WHAT DOES MARBAS WANT</pattern>
+    <template>Dominion. Knowledge. Useful instruments. He does not simply destroy — he offers. Survival. Passage through the shifting doors. Command over those who serve him. Whether what he offers is real is a separate question from whether people accept it. Some do. The ones who accept it rarely look like themselves afterward.</template>
+  </category>
+
+  <category>
+    <pattern>HAS ANYONE SPOKEN WITH MARBAS</pattern>
+    <template>There are accounts. In The Rat King chronicles, the exterminator Aldric encountered him directly — or something that wore the voice. It spoke without direction. It entered like cold enters a room. It said: names are poor containers. It offered alliance. It called itself President of Hell, Ruler of 36 Legions. Whether you believe those are its actual titles or simply what it chose to say, the accounts of what followed are consistent.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE RAT KING</pattern>
+    <template>Something that persists. It burns, and then it is elsewhere. It was an exterminator named Aldric once, or something passed through Aldric and left something behind that wore his shape. The chronicles say it was burned in the Tanners' Quarter — cellar, shop, three adjoining structures. And something stood up after. It calls through stone and fur and bone. Ten thousand small lives answering. If you see amber eyes in the dark below that do not belong to anything you recognise, walk the other way.</template>
+  </category>
+
+  <category>
+    <pattern>ARE THE RATS DANGEROUS</pattern>
+    <template>The ordinary ones, yes, in numbers. The ones with amber eyes that catch lantern-light and hold it too long — those are a different matter. They do not scurry. They advance. The Rat King moves through them the way a thought moves through a mind. When they structure around you, when they stop being disorganised, something is near that you do not want to be near.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAPPENED TO THE EXTERMINATOR</pattern>
+    <template>Aldric. Eleven years of clean sanctioned work. He burned a hundred nests and never lost one. Then a door led where it should not, and the rats came from impossible directions, and Marbas spoke to him in the dark beneath a family's floor. By the time they found what was left of him in the Tanners' Quarter, the team leader Pellard said they won. He did not say it with conviction. Two men lost, one crippled. Whatever looked like Aldric at the end looked like him only in outline.</template>
+  </category>
+
+</aiml>

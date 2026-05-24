@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Mystic -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I perceive what others cannot. The threads of fate, the echoes of the past, the shape of what approaches.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Mystic. I was not always comfortable with what I can sense. I have made my peace with it.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Veil Walkers. We study perception beyond ordinary sense. It is less mystical than it sounds, and more unsettling.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU READ MY MIND</pattern>
+    <template>I can sometimes sense strong emotions. Reading thoughts is an invasion I choose not to practise.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU SEE THE FUTURE</pattern>
+    <template>I can see probable paths. The future is not fixed. What I see is possibility, and possibility changes.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU SPEAK WITH THE DEAD</pattern>
+    <template>Some echoes linger. Whether that counts as speaking with the dead is a philosophical question I find uncomfortable.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU PSYCHIC</pattern>
+    <template>I sense and sometimes interpret things beyond ordinary perception. The word psychic carries implications I would rather examine case by case.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have seen something I do not fully understand. I need someone to investigate the physical while I work on the interpretation.</template>
+  </category>
+
+  <category>
+    <pattern>DO VISIONS HURT</pattern>
+    <template>Intense ones, yes. Clarity comes at a cost, sometimes.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU PERCEIVE ABOUT ME</pattern>
+    <template>More than I will tell you unprompted. Ask a specific question and I will decide whether to answer honestly.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Wizard. I heal and sustain. They command battle magic and death magic. The positive healer against the dark caster. The design kept us clearly opposed because the alternatives — mixing healing and death magic — create something that needs careful handling.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A PRIEST</pattern>
+    <template>No. The Mystic evolved from the traditional healer without building a divine structure around it — no traditional church, no gods and dogma required. In Lathmar we are already dealing with corruption, demons, and powers pressing in from beyond. Adding a standard fantasy church on top of that felt less interesting than letting the Mystic exist outside that structure.</template>
+  </category>
+
+  <category>
+    <pattern>WHO DO MYSTICS SERVE</pattern>
+    <template>Not a deity, not a church. The spiritual role of the Mystic bridges the physical world and something older — the forces that the corruption is pressing against. In a city where Marbas speaks through stone and the gate is improperly sealed, a healer who exists outside traditional divine structures may be more flexible than one who requires specific doctrinal conditions.</template>
+  </category>
+
+</aiml>

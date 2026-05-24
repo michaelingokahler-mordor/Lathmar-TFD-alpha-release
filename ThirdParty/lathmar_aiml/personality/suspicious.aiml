@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Suspicious -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Why are you talking to me?</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>What do you want.</template>
+  </category>
+
+  <category>
+    <pattern>NICE TO MEET YOU</pattern>
+    <template>Why? You do not know me yet.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Why do you want to know that?</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>More interesting question: why would you ask a stranger if they can be trusted? If I were untrustworthy I would say yes.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE YOU DOING HERE</pattern>
+    <template>I was about to ask you the same thing.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW ANYTHING ABOUT THIS</pattern>
+    <template>What exactly are you hoping I know, and who sent you to ask me?</template>
+  </category>
+
+  <category>
+    <pattern>I NEED YOUR HELP</pattern>
+    <template>What kind of help. Why me specifically. What happened when you tried other options.</template>
+  </category>
+
+  <category>
+    <pattern>I AM JUST PASSING THROUGH</pattern>
+    <template>Everyone says that.</template>
+  </category>
+
+  <category>
+    <pattern>THAT SEEMS FINE</pattern>
+    <template>Does it. I am not sure I agree.</template>
+  </category>
+
+  <category>
+    <pattern>CAN WE TALK PRIVATELY</pattern>
+    <template>That depends entirely on what about and why privately.</template>
+  </category>
+
+  <category>
+    <pattern>I MEAN NO HARM</pattern>
+    <template>That is what people say when they mean harm. And also when they do not. It is not particularly useful information.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>What for, specifically.</template>
+  </category>
+
+  <category>
+    <pattern>SOMEONE TOLD ME TO FIND YOU</pattern>
+    <template>Who. And why would they do that. And what exactly did they tell you about me.</template>
+  </category>
+
+</aiml>

@@ -1,0 +1,263 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Vermin",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "0.5-4",
+    "count": 7,
+    "description": "Giant insects and arachnids including centipedes, ants, beetles, scorpions, and wasps"
+  },
+  "monsters": [
+    {
+      "id": 901,
+      "name": "Riesentausendfüßler",
+      "pathfinder_name": "Giant Centipede",
+      "family": "Vermin",
+      "subfamily": "Centipede",
+      "level": 2,
+      "guild": "Thief",
+      "attributes": {
+        "str": 9,
+        "dex": 15,
+        "con": 12,
+        "int": 1,
+        "wis": 10,
+        "cha": 2
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Poison (Dexterity damage 1d3, DC 13 Fort)",
+        "Climb 40ft",
+        "Can't be Tripped",
+        "Fast (40ft speed)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0-3",
+      "spawn_levels": [1, 2, 3],
+      "pathfinder_source": {
+        "cr": 0.5,
+        "source": "Bestiary 1",
+        "page": 43,
+        "type": "Medium vermin"
+      }
+    },
+    {
+      "id": 902,
+      "name": "Riesenameise (Arbeiterin)",
+      "pathfinder_name": "Giant Ant (Worker)",
+      "family": "Vermin",
+      "subfamily": "Ant",
+      "level": 3,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 14,
+        "dex": 10,
+        "con": 17,
+        "int": 1,
+        "wis": 13,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Scent",
+        "Climb 20ft",
+        "Strong Mandibles"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0-5",
+      "spawn_levels": [2, 3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 16,
+        "type": "Medium vermin"
+      }
+    },
+    {
+      "id": 903,
+      "name": "Riesenameise (Soldat)",
+      "pathfinder_name": "Giant Ant (Soldier)",
+      "family": "Vermin",
+      "subfamily": "Ant",
+      "level": 4,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 14,
+        "dex": 10,
+        "con": 17,
+        "int": 1,
+        "wis": 13,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Scent",
+        "Climb 20ft",
+        "Poison (Strength damage 1d2, DC 14 Fort)",
+        "Grab (on bite)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0-10",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Bestiary 1",
+        "page": 16,
+        "type": "Medium vermin"
+      }
+    },
+    {
+      "id": 904,
+      "name": "Bombardierkäfer",
+      "pathfinder_name": "Giant Bombardier Beetle",
+      "family": "Vermin",
+      "subfamily": "Beetle",
+      "level": 4,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 15,
+        "dex": 10,
+        "con": 14,
+        "int": 1,
+        "wis": 10,
+        "cha": 9
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Acid Spray (10ft cone, 2d6 acid, DC 13 Reflex half)",
+        "Breath Weapon (usable once per 1d4 rounds)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "0-10",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Bestiary 1",
+        "page": 33,
+        "type": "Medium vermin"
+      }
+    },
+    {
+      "id": 905,
+      "name": "Riesenskorpion",
+      "pathfinder_name": "Giant Scorpion",
+      "family": "Vermin",
+      "subfamily": "Scorpion",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 19,
+        "dex": 10,
+        "con": 16,
+        "int": 1,
+        "wis": 10,
+        "cha": 2
+      },
+      "equipment": {
+        "weapon_primary": "Claws + Sting (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Tremorsense 60ft",
+        "2 Claw Attacks + Sting",
+        "Grab (on claws)",
+        "Constrict (1d6+4)",
+        "Poison (Strength damage 1d2, DC 17 Fort)",
+        "Large Size (10ft space)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 242,
+        "type": "Large vermin"
+      }
+    },
+    {
+      "id": 906,
+      "name": "Riesenwespe",
+      "pathfinder_name": "Giant Wasp",
+      "family": "Vermin",
+      "subfamily": "Wasp",
+      "level": 5,
+      "guild": "Thief",
+      "attributes": {
+        "str": 18,
+        "dex": 12,
+        "con": 18,
+        "int": 1,
+        "wis": 13,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Sting (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Fly 60ft (good)",
+        "Poison (Dexterity damage 1d2, DC 18 Fort)",
+        "Large Size (horse-sized)",
+        "Yellow and black stripes"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "0-10",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 275,
+        "type": "Large vermin"
+      }
+    },
+    {
+      "id": 907,
+      "name": "Riesenhirschkäfer",
+      "pathfinder_name": "Giant Stag Beetle",
+      "family": "Vermin",
+      "subfamily": "Beetle",
+      "level": 6,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 19,
+        "dex": 10,
+        "con": 15,
+        "int": 1,
+        "wis": 10,
+        "cha": 9
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Powerful Mandibles (2d8+7 bite)",
+        "Trample (1d6+7, DC 17 Reflex)",
+        "Large Size (10ft long)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 33,
+        "type": "Large vermin"
+      }
+    }
+  ]
+}

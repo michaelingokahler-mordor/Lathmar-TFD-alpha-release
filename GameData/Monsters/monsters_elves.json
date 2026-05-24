@@ -1,0 +1,222 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Elves",
+    "source": "Pathfinder 1E Bestiary & NPC Codex",
+    "conversion_date": "2024-12-27",
+    "cr_range": "1-4",
+    "count": 5,
+    "description": "Graceful humanoids with keen senses and natural magic, including dark elves from the Underdark"
+  },
+  "monsters": [
+    {
+      "id": 1701,
+      "name": "Elfenkrieger",
+      "pathfinder_name": "Elf Ranger",
+      "family": "Elf",
+      "subfamily": "Surface Elf",
+      "level": 3,
+      "guild": "Ranger",
+      "attributes": {
+        "str": 12,
+        "dex": 17,
+        "con": 12,
+        "int": 12,
+        "wis": 14,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Studded Leather Armor",
+        "weapon_primary": "Longsword",
+        "weapon_ranged": "Longbow"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Keen Senses (+2 Perception)",
+        "Elven Immunities (immune to sleep, +2 vs enchantment)",
+        "Elven Magic (+2 to overcome spell resistance)",
+        "Weapon Familiarity (proficient with longbow, longsword, rapier)",
+        "Track (+1)",
+        "Favored Enemy (+2 vs one type)"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "10-30",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "NPC Codex",
+        "page": 139,
+        "type": "Medium humanoid (elf)"
+      }
+    },
+    {
+      "id": 1702,
+      "name": "Waldelf",
+      "pathfinder_name": "Wood Elf Ranger",
+      "family": "Elf",
+      "subfamily": "Wood Elf",
+      "level": 4,
+      "guild": "Ranger",
+      "attributes": {
+        "str": 13,
+        "dex": 18,
+        "con": 12,
+        "int": 12,
+        "wis": 15,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Leather Armor",
+        "weapon_primary": "Scimitar",
+        "weapon_ranged": "Composite Longbow"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Keen Senses (+2 Perception)",
+        "Elven Immunities (immune to sleep, +2 vs enchantment)",
+        "Woodland Stride (move through undergrowth)",
+        "Track (+2)",
+        "Favored Terrain (forest +2)",
+        "Favored Enemy (+4 vs humanoids or animals)",
+        "Camouflage (Stealth in natural terrain)",
+        "Swift Tracker"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "20-60",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "NPC Codex",
+        "page": 141,
+        "type": "Medium humanoid (elf)"
+      }
+    },
+    {
+      "id": 1703,
+      "name": "Dunkelelfe",
+      "pathfinder_name": "Drow",
+      "family": "Elf",
+      "subfamily": "Dark Elf (Drow)",
+      "level": 3,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 11,
+        "dex": 15,
+        "con": 10,
+        "int": 10,
+        "wis": 9,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Chain Shirt",
+        "shield": "Buckler",
+        "weapon_primary": "Rapier",
+        "weapon_ranged": "Hand Crossbow (poisoned bolts)"
+      },
+      "special_abilities": [
+        "Darkvision 120ft",
+        "Keen Senses (+2 Perception)",
+        "Drow Immunities (immune to sleep, +2 vs enchantment)",
+        "SR 7 (Spell Resistance)",
+        "Light Blindness (blinded in bright light)",
+        "Spell-like abilities (dancing lights, darkness, faerie fire 1/day each)",
+        "Poison Use (drow poison on weapons)",
+        "Weapon Familiarity (rapier, hand crossbow)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 114,
+        "type": "Medium humanoid (elf)"
+      }
+    },
+    {
+      "id": 1704,
+      "name": "Drow-Priesterin",
+      "pathfinder_name": "Drow Priestess",
+      "family": "Elf",
+      "subfamily": "Dark Elf (Drow)",
+      "level": 5,
+      "guild": "Cleric",
+      "attributes": {
+        "str": 10,
+        "dex": 17,
+        "con": 12,
+        "int": 10,
+        "wis": 16,
+        "cha": 14
+      },
+      "equipment": {
+        "armor": "Chainmail",
+        "shield": "Heavy Steel Shield",
+        "weapon_primary": "Masterwork Rapier",
+        "weapon_ranged": "Hand Crossbow"
+      },
+      "special_abilities": [
+        "Darkvision 120ft",
+        "Keen Senses (+2 Perception)",
+        "Drow Immunities (immune to sleep, +2 vs enchantment)",
+        "SR 14 (Spell Resistance)",
+        "Light Blindness (blinded in bright light)",
+        "Spell-like abilities (dancing lights, deeper darkness, faerie fire, feather fall, levitate)",
+        "Divine spells (as 3rd-level cleric)",
+        "Channel Negative Energy (4/day, 2d6)",
+        "Domain powers (varies by deity)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "50-150",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Monster Codex",
+        "page": 38,
+        "type": "Medium humanoid (elf)"
+      }
+    },
+    {
+      "id": 1705,
+      "name": "Elfenlord",
+      "pathfinder_name": "Elven Noble",
+      "family": "Elf",
+      "subfamily": "Surface Elf",
+      "level": 6,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 14,
+        "dex": 10,
+        "con": 10,
+        "int": 11,
+        "wis": 10,
+        "cha": 11
+      },
+      "equipment": {
+        "armor": "Masterwork Breastplate",
+        "weapon_primary": "Masterwork Greatsword",
+        "weapon_secondary": "Masterwork Warhammer",
+        "weapon_ranged": "Masterwork Composite Longbow"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Keen Senses (+2 Perception)",
+        "Elven Immunities (immune to sleep, +2 vs enchantment)",
+        "Weapon Familiarity (all elf weapons)",
+        "Leadership (commands troops)",
+        "Noble Presence (Diplomacy +9, Intimidate +5)",
+        "Tactical Training (Knowledge nobility +5)",
+        "Skilled Commander (Profession soldier +9)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "100-300",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "NPC Codex",
+        "page": 250,
+        "type": "Medium humanoid (elf)"
+      }
+    }
+  ]
+}

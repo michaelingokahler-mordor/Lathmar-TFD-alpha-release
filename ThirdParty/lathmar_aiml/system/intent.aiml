@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+  <!-- Lathmar AIML action router. Templates intentionally return only action tags. -->
+
+  <category><pattern>HELLO</pattern><template>[[ACTION:GREET]]</template></category>
+  <category><pattern>HI</pattern><template>[[ACTION:GREET]]</template></category>
+  <category><pattern>HI *</pattern><template>[[ACTION:GREET]]</template></category>
+  <category><pattern>HELLO *</pattern><template>[[ACTION:GREET]]</template></category>
+  <category><pattern>GREETINGS</pattern><template>[[ACTION:GREET]]</template></category>
+  <category><pattern>GOOD DAY</pattern><template>[[ACTION:GREET]]</template></category>
+  <category><pattern>GOOD DAY *</pattern><template>[[ACTION:GREET]]</template></category>
+  <category><pattern>GOOD EVENING</pattern><template>[[ACTION:GREET]]</template></category>
+
+  <category><pattern>DO YOU HAVE WORK</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>DO YOU HAVE WORK *</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>I NEED WORK</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>I SEEK WORK</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>GOT WORK</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>ANY JOBS</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>ANY QUESTS</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>I SEEK A QUEST</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>* WORK *</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>* JOB *</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>* QUEST *</pattern><template>[[ACTION:JOB]]</template></category>
+  <category><pattern>* CONTRACT *</pattern><template>[[ACTION:JOB]]</template></category>
+
+  <category><pattern>WANT A DRINK</pattern><template>[[ACTION:DRINK]]</template></category>
+  <category><pattern>WANT A DRINK *</pattern><template>[[ACTION:DRINK]]</template></category>
+  <category><pattern>HAVE A DRINK</pattern><template>[[ACTION:DRINK]]</template></category>
+  <category><pattern>LET ME BUY YOU A DRINK</pattern><template>[[ACTION:DRINK]]</template></category>
+  <category><pattern>LET US DRINK</pattern><template>[[ACTION:DRINK]]</template></category>
+  <category><pattern>* DRINK *</pattern><template>[[ACTION:DRINK]]</template></category>
+  <category><pattern>* BEER *</pattern><template>[[ACTION:DRINK]]</template></category>
+  <category><pattern>* ALE *</pattern><template>[[ACTION:DRINK]]</template></category>
+
+  <category><pattern>PLAY DICE</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>PLAY DICE *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>PLAY A GAME</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>PLAY A GAME *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>DO YOU WANT TO PLAY</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>DO YOU WANT TO PLAY *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>WANT TO PLAY</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>WANT TO PLAY *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>LET US PLAY DICE</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>LET'S PLAY DICE</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>LETS PLAY DICE</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>* PLAY DICE *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>* PLAY A GAME *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>WANT TO GAMBLE</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>* GAME *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>* DICE *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>* GAMBLE *</pattern><template>[[ACTION:GAME]]</template></category>
+  <category><pattern>* WAGER *</pattern><template>[[ACTION:GAME]]</template></category>
+
+  <category><pattern>COME WITH ME</pattern><template>[[ACTION:HIRE]]</template></category>
+  <category><pattern>JOIN ME</pattern><template>[[ACTION:HIRE]]</template></category>
+  <category><pattern>I WANT TO HIRE YOU</pattern><template>[[ACTION:HIRE]]</template></category>
+  <category><pattern>CAN I HIRE YOU</pattern><template>[[ACTION:HIRE]]</template></category>
+  <category><pattern>* HIRE *</pattern><template>[[ACTION:HIRE]]</template></category>
+  <category><pattern>* JOIN ME *</pattern><template>[[ACTION:HIRE]]</template></category>
+
+  <category><pattern>BYE</pattern><template>[[ACTION:LEAVE]]</template></category>
+  <category><pattern>GOODBYE</pattern><template>[[ACTION:LEAVE]]</template></category>
+  <category><pattern>FAREWELL</pattern><template>[[ACTION:LEAVE]]</template></category>
+  <category><pattern>I MUST GO</pattern><template>[[ACTION:LEAVE]]</template></category>
+</aiml>

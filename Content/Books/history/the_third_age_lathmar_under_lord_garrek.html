@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Third Age - Lathmar under Lord Garrek</title>
+    <style>
+        body {
+            font-family: 'Garamond', 'Georgia', serif;
+            background: #F4E8D8;
+            color: #2C1810;
+            padding: 40px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+            background-image: 
+                linear-gradient(rgba(244, 232, 216, 0.95), rgba(244, 232, 216, 0.95)),
+                url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="%23E8DCC8" width="100" height="100"/><path d="M0 0 L100 100 M100 0 L0 100" stroke="%23D4C4B0" stroke-width="0.5" opacity="0.3"/></svg>');
+        }
+
+        .book-container {
+            background: #FFFEF8;
+            padding: 60px 50px;
+            box-shadow: 
+                0 0 20px rgba(0,0,0,0.2),
+                inset 0 0 80px rgba(139, 69, 19, 0.05);
+            border: 2px solid #8B4513;
+            border-radius: 4px;
+        }
+
+        .book-header {
+            text-align: center;
+            border-bottom: 3px double #8B4513;
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .book-title {
+            font-size: 32px;
+            font-weight: bold;
+            color: #6B2C14;
+            margin: 0 0 15px 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .book-subtitle {
+            font-size: 14px;
+            font-style: italic;
+            color: #5C4033;
+            margin: 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .decorative-line {
+            width: 100px;
+            height: 2px;
+            background: #8B4513;
+            margin: 20px auto;
+            position: relative;
+        }
+
+        .decorative-line::before,
+        .decorative-line::after {
+            content: '◆';
+            position: absolute;
+            color: #8B4513;
+            font-size: 12px;
+            top: -8px;
+        }
+
+        .decorative-line::before {
+            left: -20px;
+        }
+
+        .decorative-line::after {
+            right: -20px;
+        }
+
+        .book-image {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            margin: 30px auto;
+            display: block;
+            border: 5px solid #8B4513;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            border-radius: 2px;
+        }
+
+        .chapter {
+            margin: 40px 0;
+        }
+
+        .chapter-title {
+            font-size: 24px;
+            color: #6B2C14;
+            font-weight: bold;
+            margin: 30px 0 20px 0;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .first-letter {
+            float: left;
+            font-size: 60px;
+            line-height: 50px;
+            padding: 8px 10px 0 0;
+            font-weight: bold;
+            color: #8B4513;
+            font-family: 'Georgia', serif;
+        }
+
+        p {
+            text-align: justify;
+            margin: 20px 0;
+            text-indent: 30px;
+        }
+
+        .no-indent {
+            text-indent: 0;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #5C4033;
+            border-left: 4px solid #8B4513;
+            padding: 20px 30px;
+            margin: 30px 0;
+            background: rgba(139, 69, 19, 0.05);
+            position: relative;
+        }
+
+        .quote::before {
+            content: '"';
+            font-size: 60px;
+            position: absolute;
+            left: 10px;
+            top: -10px;
+            color: #8B4513;
+            opacity: 0.3;
+        }
+
+        .quote-author {
+            text-align: right;
+            font-size: 14px;
+            margin-top: 10px;
+            color: #6B2C14;
+        }
+
+        .quote-author::before {
+            content: '— ';
+        }
+
+        strong {
+            color: #6B2C14;
+            font-weight: bold;
+        }
+
+        em {
+            color: #5C4033;
+        }
+
+        .page-number {
+            text-align: center;
+            color: #8B4513;
+            font-size: 12px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #D4C4B0;
+        }
+    </style>
+</head>
+<body>
+    <div class="book-container">
+        <div class="book-header">
+            <div class="book-title">📜 Lathmar Under Lord Garrek</div>
+            <div class="decorative-line"></div>
+            <div class="book-subtitle">in the Third Age</div>
+            <div class="book-subtitle">as recorded by Maribus the Thinker, Personal Chronicler to Lord Garrek</div>
+        </div>
+
+        <img src="../images/3rd_Age.png" alt="The City of Lathmar" class="book-image">
+
+        <div class="chapter">
+            <p class="no-indent">
+                <span class="first-letter">A</span>fter the betrayal of <strong>Xorim Dhar</strong> and the shattering of <strong>Gungnir</strong>, the corruption spread anew through the mines of <strong>Karagdum</strong>. The gate wrought of Elvenoak and Adamantite held fast against the darkness beyond, yet the blight sought new paths"through cracks in ancient stone, through forgotten shafts, through tunnels that men had thought long sealed.
+            </p>
+
+            <p>
+                Above the ruins of the old cities, new settlements arose. Yet they were plundered, cast down, or driven to madness. Again and again did Men and Dwarves dare to make a new beginning, and again and again did they sink into the shadow of the depths below.
+            </p>
+
+            <p>
+                At last, however, under the rule of <strong>Lord Garrek the Brave</strong>, there rose the city of <strong>Lathmar</strong>. Mighty walls protected her citizens, trade and guilds flourished in abundance, and for a brief time hope blazed forth that the dark past had been overcome at last. Yet beneath the cobblestones of Lathmar's streets, evil crept ever onward.
+            </p>
+
+            <div class="quote">
+                The surface gleams with torch and festival, yet below us the darkness breathes. We build our towers high to forget what festers in the deep.
+                <div class="quote-author">Maribus the Thinker, Year 847 of the Third Age</div>
+            </div>
+
+            <p>
+                <strong>Slavemasters</strong> conquered the upper levels of the mines and erected dungeons and arenas wherein captives were forced to fight for their very lives. Deeper still gathered <em>demons</em> and fell cults who worshipped the Source of Corruption itself. The darkness lurked in every crevice of the rock, and with each passing year it crept closer to the city above.
+            </p>
+
+            <p>
+                It was the heroes of this age who prevented the worst from coming to pass. They cast down the slave traders, destroyed their arenas of blood, and drove the demons back into the shadows from whence they came. Yet great though their deeds were "the fragments of Gungnir remained lost, scattered across all levels of the dungeons, and the Source of Corruption remained unbroken.
+            </p>
+
+            <p>
+                Thus ended the Third Age of <strong>Lathmar</strong> a city that endured for an entire epoch, rising proud above the earth, yet whose very foundations rested upon the <em>whispering of the darkness</em>.
+            </p>
+
+            <p class="no-indent" style="text-align: center; font-style: italic; font-size: 18px; color: #6B2C14; margin: 30px 0;">
+                <strong>"It is not dead which can eternal lie,</strong><br>
+                <strong>And in strange aeons the Evil may die."</strong>
+            </p>
+
+            <p>
+                The chronicles tell us that Lathmar stands still, her banners flying high, her guildhalls filled with song and coin. But those who walk her streets at night sometimes hear it: a faint sound rising from the grates and wells, from the forgotten places beneath the city. A whisper. A promise. A hunger that has waited through the ages and will wait still longer.
+            </p>
+
+            <p>
+                For the fragments of the Staff of Destiny lie scattered in the darkness. And what was broken by fate cannot be mended by mortal hands "unless those hands are willing to descend into the very depths where madness dwells, where the Source still pulses with ancient malice, where the seal yet holds but grows weaker with each passing year.
+            </p>
+
+            <p>
+                The heroes came. The heroes went. And the darkness remains.
+            </p>
+        </div>
+
+        <div class="page-number">⸎ Page 3 ⸎</div>
+    </div>
+</body>
+</html>

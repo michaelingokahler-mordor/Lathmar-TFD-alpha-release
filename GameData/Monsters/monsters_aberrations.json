@@ -1,0 +1,235 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Aberrations",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "3-7",
+    "count": 6,
+    "description": "Bizarre and unnatural creatures with strange anatomy and abilities"
+  },
+  "monsters": [
+    {
+      "id": 801,
+      "name": "Schleimkriecher",
+      "pathfinder_name": "Slime Crawler",
+      "family": "Aberration",
+      "level": 5,
+      "guild": "Thief",
+      "attributes": {
+        "str": 14,
+        "dex": 15,
+        "con": 14,
+        "int": 1,
+        "wis": 15,
+        "cha": 6
+      },
+      "equipment": {
+        "weapon_primary": "Tentacles (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "4 Tentacle Attacks + Bite",
+        "Paralysis (2d4 rounds, DC 13)",
+        "Climb 15ft",
+        "Can't be Tripped",
+        "Combat Reflexes"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Tome of Horrors Complete",
+        "page": 0,
+        "type": "Large aberration"
+      }
+    },
+    {
+      "id": 802,
+      "name": "Rostmonster",
+      "pathfinder_name": "Rust Monster",
+      "family": "Aberration",
+      "level": 5,
+      "guild": "Thief",
+      "attributes": {
+        "str": 10,
+        "dex": 17,
+        "con": 13,
+        "int": 2,
+        "wis": 13,
+        "cha": 8
+      },
+      "equipment": {
+        "weapon_primary": "Antennae (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Scent",
+        "Rust (3d6+5 damage to metal, DC 15 Reflex)",
+        "Antennae Touch Attack",
+        "Can dissolve metal weapons and armor"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "0-10",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 238,
+        "type": "Medium aberration"
+      }
+    },
+    {
+      "id": 803,
+      "name": "Otyugh",
+      "pathfinder_name": "Otyugh",
+      "family": "Aberration",
+      "level": 6,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 18,
+        "dex": 10,
+        "con": 13,
+        "int": 5,
+        "wis": 13,
+        "cha": 6
+      },
+      "equipment": {
+        "weapon_primary": "Tentacles + Bite (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Scent",
+        "Disease (Filth Fever - DC 14 Fort)",
+        "Constrict (tentacles)",
+        "2 Tentacles + Bite",
+        "Grab with tentacles",
+        "Lives in sewers and filth"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 223,
+        "type": "Large aberration"
+      }
+    },
+    {
+      "id": 804,
+      "name": "Verhüller",
+      "pathfinder_name": "Cloaker",
+      "family": "Aberration",
+      "level": 7,
+      "guild": "Thief",
+      "attributes": {
+        "str": 21,
+        "dex": 16,
+        "con": 19,
+        "int": 14,
+        "wis": 15,
+        "cha": 14
+      },
+      "equipment": {
+        "weapon_primary": "Tail Slap (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Fly 40ft (average)",
+        "Shadow Shift (in dim light)",
+        "Moan (sonic attack, various effects)",
+        "Engulf (grapple and damage)",
+        "Can disguise as cloak or tapestry",
+        "Combat Reflexes"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "20-60",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 1",
+        "page": 45,
+        "type": "Large aberration"
+      }
+    },
+    {
+      "id": 805,
+      "name": "Plapperschlund",
+      "pathfinder_name": "Gibbering Mouther",
+      "family": "Aberration",
+      "level": 7,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 10,
+        "dex": 17,
+        "con": 24,
+        "int": 4,
+        "wis": 13,
+        "cha": 12
+      },
+      "equipment": {
+        "weapon_primary": "Bites (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "All-Around Vision",
+        "Amorphous (immune to precision damage)",
+        "DR 5/bludgeoning",
+        "Gibbering (confusion, DC 13 Will, 60ft)",
+        "6 Bite Attacks + Grab",
+        "Ground Manipulation",
+        "Can't be Tripped"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "10-30",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 1",
+        "page": 153,
+        "type": "Medium aberration"
+      }
+    },
+    {
+      "id": 806,
+      "name": "Aboleth",
+      "pathfinder_name": "Aboleth",
+      "family": "Aberration",
+      "subfamily": "Aquatic",
+      "level": 9,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 20,
+        "dex": 12,
+        "con": 22,
+        "int": 15,
+        "wis": 17,
+        "cha": 17
+      },
+      "equipment": {
+        "weapon_primary": "Tentacles (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Aquatic (can't survive on land long)",
+        "Mucus Cloud (DC 20 Fort, transforms to water-breathing)",
+        "Slime (DC 20 Fort, lose air-breathing)",
+        "Psionic Powers (dominate person, etc.)",
+        "4 Tentacle Attacks",
+        "Swim 60ft",
+        "Huge Size (15ft space)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "50-150",
+      "spawn_levels": [9, 10, 11],
+      "pathfinder_source": {
+        "cr": 7,
+        "source": "Bestiary 1",
+        "page": 8,
+        "type": "Huge aberration (aquatic)"
+      }
+    }
+  ]
+}

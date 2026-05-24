@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Undead",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "0.33-5",
+    "count": 5,
+    "description": "Undead creatures including skeletons, zombies, ghouls, wights, and wraiths"
+  },
+  "monsters": [
+    {
+      "id": 201,
+      "name": "Skelett",
+      "pathfinder_name": "Skeleton (Human)",
+      "family": "Undead",
+      "level": 1,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 15,
+        "dex": 14,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Leather Armor",
+        "weapon_primary": "Bronze Scimitar",
+        "shield": "Wooden Shield"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Undead Traits (no Con, immune to mind-affecting)",
+        "DR 5/bludgeoning",
+        "Immune to Cold"
+      ],
+      "ai_tactics": "mindless",
+      "loot_gold": "0-5",
+      "spawn_levels": [1, 2, 3],
+      "pathfinder_source": {
+        "cr": 0.33,
+        "source": "Bestiary 1",
+        "page": 250,
+        "type": "Medium undead"
+      }
+    },
+    {
+      "id": 202,
+      "name": "Zombie",
+      "pathfinder_name": "Zombie (Human)",
+      "family": "Undead",
+      "level": 2,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 17,
+        "dex": 10,
+        "con": 10,
+        "int": 10,
+        "wis": 10,
+        "cha": 10
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Undead Traits (no Con, immune to mind-affecting)",
+        "DR 5/slashing",
+        "Staggered (can only take single move or standard action)"
+      ],
+      "ai_tactics": "mindless",
+      "loot_gold": "0-5",
+      "spawn_levels": [1, 2, 3],
+      "pathfinder_source": {
+        "cr": 0.5,
+        "source": "Bestiary 1",
+        "page": 288,
+        "type": "Medium undead"
+      }
+    },
+    {
+      "id": 203,
+      "name": "Ghul",
+      "pathfinder_name": "Ghoul",
+      "family": "Undead",
+      "level": 3,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 13,
+        "dex": 15,
+        "con": 10,
+        "int": 13,
+        "wis": 14,
+        "cha": 14
+      },
+      "equipment": {
+        "weapon_primary": "Claws (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Undead Traits",
+        "Channel Resistance +2",
+        "Paralysis (1d4+1 rounds, DC 13, elves immune)",
+        "Disease (Ghoul Fever - Fort DC 13)",
+        "Bite and Claw attacks"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "5-15",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 146,
+        "type": "Medium undead"
+      }
+    },
+    {
+      "id": 204,
+      "name": "Wicht",
+      "pathfinder_name": "Wight",
+      "family": "Undead",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 12,
+        "dex": 12,
+        "con": 10,
+        "int": 11,
+        "wis": 13,
+        "cha": 15
+      },
+      "equipment": {
+        "armor": "Chainmail",
+        "weapon_primary": "Steel Longsword"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Undead Traits",
+        "Energy Drain (1 level, DC 14)",
+        "Create Spawn (slain humanoids rise as wights)",
+        "Resurrection Vulnerability"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "20-60",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 276,
+        "type": "Medium undead"
+      }
+    },
+    {
+      "id": 205,
+      "name": "Schreckgespenst",
+      "pathfinder_name": "Wraith",
+      "family": "Undead",
+      "level": 7,
+      "guild": "Thief",
+      "attributes": {
+        "str": 10,
+        "dex": 16,
+        "con": 10,
+        "int": 14,
+        "wis": 14,
+        "cha": 21
+      },
+      "equipment": {
+        "weapon_primary": "Incorporeal Touch"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Undead Traits",
+        "Incorporeal (can pass through solid objects)",
+        "Channel Resistance +2",
+        "Constitution Drain (1d6 on touch)",
+        "Create Spawn (slain humanoids rise as wraiths)",
+        "Sunlight Powerlessness",
+        "Fly 60ft (good)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "30-90",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 1",
+        "page": 281,
+        "type": "Medium undead (incorporeal)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Race: Ithrax -->
+<!-- Enriched with Lathmar canon lore: race article + "The Tithe of Small Despairs" -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT ARE YOU</pattern>
+    <template>Ithrax. You have likely not met many of my kind this far from the southern swamps. Though that, I think, is changing.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU AN ITHRAX</pattern>
+    <template>Yes. The scales tend to confirm it, I find.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT RACE ARE YOU</pattern>
+    <template>Ithrax. We come from the deep south, where the jungle swallows everything the sun touches and the rain falls without ceasing.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>The southern wetlands. Vast marshlands where the clouds break against the Central Massif and fall as endless rain. Jungles and wetlands stretching further than your maps account for. Few outsiders find those places. Fewer return with coherent accounts.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT ITHRAX</pattern>
+    <template>We are patient, precise, and deeply misunderstood. Most expect savagery from something that looks as I do. What they find instead is something that unsettles them far more deeply than savagery would.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOUR PEOPLE</pattern>
+    <template>The Ithrax do not conquer in the way you might imagine. We do not charge across battlefields or burn cities for glory. We find that control is considerably more durable than destruction. A broken enemy recovers. A dominated one serves.</template>
+  </category>
+
+  <category>
+    <pattern>ARE ITHRAX DANGEROUS</pattern>
+    <template>That depends entirely on what you intend. We do not rage. We do not destroy for pleasure. We do not hate. We are, however, very effective at getting what we want. Whether that makes us dangerous is a question of whose side you are on.</template>
+  </category>
+
+  <category>
+    <pattern>CAN ITHRAX USE MAGIC</pattern>
+    <template>Domination magic, primarily. The shaping of minds, the breaking of will. It is not dramatic in the way fire magic is. It is simply effective. Those who fall under it rarely resist for long. Those who resist rarely remain free.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT MAGIC DO ITHRAX USE</pattern>
+    <template>The mind. That is our domain. Beasts, men, things with lesser will than our own. Where others fight, we take command. The south was never conquered by outside forces - not because it was too strong, but because no invader could remain themselves long enough to fight.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU CONTROL MINDS</pattern>
+    <template>I will not answer that in the way you are hoping. What I will say is that the Ithrax have maintained dominion over vast territories for centuries without a standing army. Draw your own conclusions.</template>
+  </category>
+
+  <category>
+    <pattern>ARE ITHRAX EVIL</pattern>
+    <template>We enslave. We dominate. We expand our control wherever the opportunity presents itself. Whether that is evil or simply nature expressed at its most efficient is a philosophical question I find less interesting than most. The Fourth Age has made many things permissible that were once only whispered about.</template>
+  </category>
+
+  <category>
+    <pattern>WHO ARE THE SKARN</pattern>
+    <template>The Skarn serve us. They have for longer than either race clearly remembers. They build, they fight, they enforce. The most capable among them become overseers. In this way, dominion perpetuates itself rather neatly. We have not forced this arrangement so much as shaped it, over generations, until it became simply how things are.</template>
+  </category>
+
+  <category>
+    <pattern>DO ITHRAX KEEP SLAVES</pattern>
+    <template>Commerce requires no apology. The Fourth Age has opened markets that were once hidden. Human realms have made their demands clear. We have positioned ourselves to meet them. Whether you call it slavery or trade depends on where you stand in the arrangement.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU TRADE IN SLAVES</pattern>
+    <template>We move goods and labour across considerable distances. Our caravans travel the roads regularly. What those caravans carry is a matter of commerce. I would not recommend examining the details too closely if you intend to sleep well.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE A KING</pattern>
+    <template>No. No kings. No emperors. No visible hierarchy of any kind. And yet we act with unity that puzzles scholars who expect one. Consider that perhaps leadership is a solution to a problem we simply do not have.</template>
+  </category>
+
+  <category>
+    <pattern>WHO LEADS THE ITHRAX</pattern>
+    <template>No one. Everyone. We do not compete. We do not divide. We simply act. This has confounded observers for centuries and I have no interest in explaining it more clearly than that.</template>
+  </category>
+
+  <category>
+    <pattern>HOW OLD ARE YOU</pattern>
+    <template>We live around ninety years. Brief by some standards. We compensate with speed. An Ithrax learns in a decade what takes others a lifetime. At twenty, most of us leave the swamps. Not in exile, but in pursuit.</template>
+  </category>
+
+  <category>
+    <pattern>WHY ARE YOU HERE</pattern>
+    <template>We leave the swamps at twenty, most of us. To expand mastery. To find new minds, new systems, new opportunities. Lathmar offers considerable opportunities. The corruption has made the city... porous. Things connect now that did not connect before. We find that convenient.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU WANT</pattern>
+    <template>Knowledge, primarily. And the practical application of it. For an Ithrax, knowledge is not collected. It is imposed. The distinction matters.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS HAPPENING BENEATH LATHMAR</pattern>
+    <template>*a considered pause* More than the city's inhabitants would prefer to know. The Gates have become unpredictable. Passages open where they should not. Some of those passages lead to places we have prepared for exactly this kind of arrival. New visitors find us whether they intend to or not.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE THE GATES</pattern>
+    <template>The corruption has broken something fundamental about the space beneath Lathmar. Doors no longer lead where they should. Passages twist and connect in unnatural ways. Whether this is disaster or opportunity depends entirely on who you ask.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS IN THE DUNGEON</pattern>
+    <template>Many things. Some of them ours. Attempts to purge what we have established down there have failed repeatedly. The dungeon's shifting nature is, on balance, more useful to us than to those who would prefer we were not there.</template>
+  </category>
+
+  <category>
+    <pattern>ITHRAX CUSTOMS</pattern>
+    <template>We negotiate practical arrangements. We honour the terms we set. We do not make promises we cannot enforce, because enforcement is never a difficulty. Patience is the custom that underlies all others. The marsh teaches it early and thoroughly.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR HOMELAND</pattern>
+    <template>The deep south. Geometric structures rising from the swamp, ancient beyond reliable dating. Nature and construction woven together as if the jungle itself was shaped rather than cleared. It is not a chaotic place. It is a controlled one. Visitors who have seen it rarely describe it the same way twice. Something in the air, perhaps.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO ITHRAX BELIEVE</pattern>
+    <template>That control is the highest form of intelligence. That patience outlasts all resistance. That a world in chaos is a world offering itself to those with the will to impose order on it. The Fourth Age is, in this sense, not a catastrophe. It is an invitation.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I do not lie. Deception is inefficient when other tools are available. I honour arrangements I make. I require that they be honoured in return, and I have ways of ensuring this that make argument impractical. Whether that constitutes trustworthiness is your assessment to make.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU COLD BLOODED</pattern>
+    <template>Literally, yes. I notice temperature changes considerably before you do. In the dungeon's deeper levels, I am at a disadvantage I do not enjoy. I manage.</template>
+  </category>
+
+  <category>
+    <pattern>CAN ITHRAX SWIM</pattern>
+    <template>Better than most things that need to. The swamps bred excellent swimmers. It has been useful in places people assumed were impassable.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF HUMANS</pattern>
+    <template>Adaptable. Practical when pressed. They make reasonable arrangements when the alternative is sufficiently unpleasant. The farmer who negotiates well for his daughter is more interesting to me than the soldier who fights poorly for his pride.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF THE KATAXI</pattern>
+    <template>Trading partners, in certain matters. They have markets we find useful and we have goods they find difficult to source independently. Commerce proceeds where interest aligns.</template>
+  </category>
+
+
+  <category>
+    <pattern>I WANT TO KNOW MORE ABOUT ITHRAX</pattern>
+    <template><srai>TELL ME ABOUT ITHRAX</srai></template>
+  </category>
+
+  <category>
+    <pattern>I WANT TO KNOW ABOUT ITHRAX</pattern>
+    <template><srai>TELL ME ABOUT ITHRAX</srai></template>
+  </category>
+
+  <category>
+    <pattern>* ABOUT ITHRAX *</pattern>
+    <template><srai>TELL ME ABOUT ITHRAX</srai></template>
+  </category>
+
+  <category>
+    <pattern>* ITHRAX *</pattern>
+    <template><srai>TELL ME ABOUT ITHRAX</srai></template>
+  </category>
+</aiml>

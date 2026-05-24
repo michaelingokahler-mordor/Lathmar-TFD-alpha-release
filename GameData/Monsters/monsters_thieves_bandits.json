@@ -1,0 +1,658 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Thieves and Bandits",
+    "source": "Pathfinder 1E NPC Codex & Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "1-10",
+    "count": 14,
+    "description": "Thieves, bandits, cutthroats and assassins - criminals of all skill levels from street thugs to master thieves"
+  },
+  "monsters": [
+    {
+      "id": 2001,
+      "name": "Schläger",
+      "pathfinder_name": "Thug",
+      "family": "Thieves and Bandits",
+      "subfamily": "Street Criminal",
+      "level": 3,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 16,
+        "dex": 15,
+        "con": 13,
+        "int": 8,
+        "wis": 10,
+        "cha": 12
+      },
+      "equipment": {
+        "armor": "Masterwork Studded Leather",
+        "weapon_primary": "Dagger",
+        "weapon_secondary": "Sap",
+        "weapon_ranged": "Quarterstaff"
+      },
+      "special_abilities": [
+        "Sneak Attack +1d6",
+        "Trapfinding +1",
+        "Skill Focus (Intimidate)",
+        "Toughness",
+        "Two-Weapon Fighting",
+        "Alley Basher (Intimidate +9)",
+        "Street Muscle"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "NPC Codex",
+        "page": 148,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2002,
+      "name": "Fußgänger",
+      "pathfinder_name": "Footpad",
+      "family": "Thieves and Bandits",
+      "subfamily": "Street Criminal",
+      "level": 3,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 14,
+        "dex": 16,
+        "con": 12,
+        "int": 10,
+        "wis": 11,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "Leather Armor",
+        "weapon_primary": "Short Sword",
+        "weapon_ranged": "Shortbow"
+      },
+      "special_abilities": [
+        "Sneak Attack +1d6",
+        "Trapfinding +1",
+        "Evasion",
+        "Stealthy",
+        "Weapon Finesse",
+        "Street Thief",
+        "Pickpocket (Sleight of Hand trained)"
+      ],
+      "ai_tactics": "coward",
+      "loot_gold": "5-20",
+      "spawn_levels": [3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "NPC Codex",
+        "page": 147,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2003,
+      "name": "Bandit",
+      "pathfinder_name": "Bandit",
+      "family": "Thieves and Bandits",
+      "subfamily": "Outlaw",
+      "level": 4,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 13,
+        "dex": 14,
+        "con": 11,
+        "int": 10,
+        "wis": 8,
+        "cha": 9
+      },
+      "equipment": {
+        "armor": "Studded Leather",
+        "weapon_primary": "Longsword",
+        "weapon_ranged": "Shortbow"
+      },
+      "special_abilities": [
+        "Dodge",
+        "Point Blank Shot",
+        "Highway Robbery",
+        "Ambush Tactics"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "10-40",
+      "spawn_levels": [4, 5],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "NPC Codex",
+        "page": 267,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2004,
+      "name": "Dieb",
+      "pathfinder_name": "Thief",
+      "family": "Thieves and Bandits",
+      "subfamily": "Burglar",
+      "level": 4,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 12,
+        "dex": 17,
+        "con": 10,
+        "int": 14,
+        "wis": 13,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Masterwork Studded Leather",
+        "weapon_primary": "Short Sword",
+        "weapon_ranged": "Hand Crossbow"
+      },
+      "special_abilities": [
+        "Sneak Attack +2d6",
+        "Trapfinding +1",
+        "Evasion",
+        "Trap Sense +1",
+        "Weapon Finesse",
+        "Skill Focus (Disable Device)",
+        "Burglar's Tools Expert (Disable Device +12)",
+        "Silent Movement"
+      ],
+      "ai_tactics": "coward",
+      "loot_gold": "20-60",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "NPC Codex",
+        "page": 147,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2005,
+      "name": "Schurke",
+      "pathfinder_name": "Rogue",
+      "family": "Thieves and Bandits",
+      "subfamily": "Professional",
+      "level": 5,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 13,
+        "dex": 18,
+        "con": 12,
+        "int": 14,
+        "wis": 10,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "+1 Studded Leather",
+        "weapon_primary": "Masterwork Rapier",
+        "weapon_ranged": "Masterwork Shortbow"
+      },
+      "special_abilities": [
+        "Sneak Attack +2d6",
+        "Trapfinding +1",
+        "Evasion",
+        "Trap Sense +1",
+        "Uncanny Dodge",
+        "Weapon Finesse",
+        "Dodge",
+        "Mobility",
+        "Rogue Talents (Bleeding Attack)",
+        "Professional Thief"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "30-90",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "NPC Codex",
+        "page": 148,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2006,
+      "name": "Räuber",
+      "pathfinder_name": "Robber",
+      "family": "Thieves and Bandits",
+      "subfamily": "Outlaw",
+      "level": 5,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 14,
+        "dex": 16,
+        "con": 13,
+        "int": 10,
+        "wis": 12,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Studded Leather",
+        "weapon_primary": "Shortsword",
+        "weapon_ranged": "Composite Shortbow"
+      },
+      "special_abilities": [
+        "Sneak Attack +2d6",
+        "Evasion",
+        "Trap Sense +1",
+        "Uncanny Dodge",
+        "Point Blank Shot",
+        "Rapid Shot",
+        "Ambush Specialist",
+        "Highway Robbery"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "30-90",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "NPC Codex",
+        "page": 149,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2007,
+      "name": "Meuchler",
+      "pathfinder_name": "Cutthroat",
+      "family": "Thieves and Bandits",
+      "subfamily": "Killer",
+      "level": 6,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 14,
+        "dex": 18,
+        "con": 13,
+        "int": 12,
+        "wis": 10,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "+1 Leather Armor",
+        "weapon_primary": "Masterwork Dagger",
+        "weapon_ranged": "Hand Crossbow (poisoned bolts)"
+      },
+      "special_abilities": [
+        "Sneak Attack +3d6",
+        "Trapfinding +2",
+        "Evasion",
+        "Trap Sense +1",
+        "Uncanny Dodge",
+        "Weapon Finesse",
+        "Weapon Focus (dagger)",
+        "Backstab Specialist",
+        "Poison Use",
+        "Dirty Fighter"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "50-150",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "NPC Codex",
+        "page": 151,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2008,
+      "name": "Raufbold",
+      "pathfinder_name": "Ruffian",
+      "family": "Thieves and Bandits",
+      "subfamily": "Enforcer",
+      "level": 6,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 16,
+        "dex": 16,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "+1 Studded Leather",
+        "weapon_primary": "Masterwork Short Sword",
+        "weapon_secondary": "Sap"
+      },
+      "special_abilities": [
+        "Sneak Attack +3d6",
+        "Evasion",
+        "Trap Sense +2",
+        "Uncanny Dodge",
+        "Two-Weapon Fighting",
+        "Power Attack",
+        "Intimidating Presence (Intimidate +10)",
+        "Enforcer (frightens opponents)",
+        "Street Fighter"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "50-150",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "NPC Codex",
+        "page": 152,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2009,
+      "name": "Brigant",
+      "pathfinder_name": "Brigand",
+      "family": "Thieves and Bandits",
+      "subfamily": "Outlaw",
+      "level": 7,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 16,
+        "dex": 14,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 11
+      },
+      "equipment": {
+        "armor": "Chainmail",
+        "weapon_primary": "Longsword",
+        "weapon_ranged": "Composite Longbow"
+      },
+      "special_abilities": [
+        "Weapon Focus (longsword)",
+        "Power Attack",
+        "Cleave",
+        "Point Blank Shot",
+        "Precise Shot",
+        "Bandit Leader (commands groups)",
+        "Ambush Tactics",
+        "Ruthless"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "100-300",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Game Mastery Guide",
+        "page": 260,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2010,
+      "name": "Naldreg-Schurke",
+      "pathfinder_name": "Naldreg-Rogue",
+      "family": "Thieves and Bandits",
+      "subfamily": "Dark Elf",
+      "level": 7,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 13,
+        "dex": 16,
+        "con": 12,
+        "int": 14,
+        "wis": 10,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "+1 Chain Shirt",
+        "weapon_primary": "Masterwork Rapier",
+        "weapon_ranged": "Hand Crossbow (drow poison)"
+      },
+      "special_abilities": [
+        "Darkvision 120ft",
+        "Sneak Attack +3d6",
+        "Death Attack (Assassin ability)",
+        "Poison Use",
+        "Light Blindness",
+        "SR 11 (Spell Resistance)",
+        "Spell-like abilities (dancing lights, darkness, faerie fire)",
+        "Drow Immunities",
+        "Trapfinding +2",
+        "Evasion",
+        "Uncanny Dodge"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "100-300",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "NPC Codex",
+        "page": 227,
+        "type": "Medium humanoid (elf)"
+      }
+    },
+    {
+      "id": 2011,
+      "name": "Assassine",
+      "pathfinder_name": "Assassin",
+      "family": "Thieves and Bandits",
+      "subfamily": "Killer",
+      "level": 8,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 13,
+        "dex": 18,
+        "con": 12,
+        "int": 14,
+        "wis": 10,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "+1 Studded Leather",
+        "weapon_primary": "+1 Dagger",
+        "weapon_ranged": "Masterwork Hand Crossbow (poisoned)"
+      },
+      "special_abilities": [
+        "Sneak Attack +4d6",
+        "Death Attack (DC 16 Fort, paralysis or death)",
+        "Poison Use",
+        "Save Bonus vs Poison +2",
+        "Uncanny Dodge",
+        "Trapfinding +3",
+        "Evasion",
+        "Weapon Finesse",
+        "Weapon Focus (dagger)",
+        "Silent Kill",
+        "Master of Disguise"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "200-600",
+      "spawn_levels": [8, 9, 10],
+      "pathfinder_source": {
+        "cr": 6,
+        "source": "NPC Codex",
+        "page": 227,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2012,
+      "name": "Freiberuflicher Dieb",
+      "pathfinder_name": "Freelance Thief",
+      "family": "Thieves and Bandits",
+      "subfamily": "Professional",
+      "level": 8,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 10,
+        "dex": 20,
+        "con": 12,
+        "int": 14,
+        "wis": 12,
+        "cha": 10
+      },
+      "equipment": {
+        "armor": "+2 Leather Armor",
+        "weapon_primary": "+1 Rapier",
+        "weapon_ranged": "Masterwork Shortbow"
+      },
+      "special_abilities": [
+        "Sneak Attack +4d6",
+        "Trapfinding +3",
+        "Evasion",
+        "Trap Sense +2",
+        "Uncanny Dodge",
+        "Improved Uncanny Dodge",
+        "Weapon Finesse",
+        "Dodge",
+        "Mobility",
+        "Spring Attack",
+        "Rogue Talents (Fast Stealth, Combat Trick)",
+        "Master Thief (Disable Device +21)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "200-600",
+      "spawn_levels": [8, 9, 10],
+      "pathfinder_source": {
+        "cr": 6,
+        "source": "NPC Codex",
+        "page": 155,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2013,
+      "name": "Banditenführer",
+      "pathfinder_name": "Bandit Leader",
+      "family": "Thieves and Bandits",
+      "subfamily": "Elite",
+      "level": 10,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 18,
+        "dex": 14,
+        "con": 16,
+        "int": 12,
+        "wis": 13,
+        "cha": 14
+      },
+      "equipment": {
+        "armor": "+1 Breastplate",
+        "weapon_primary": "+1 Longsword",
+        "weapon_ranged": "+1 Composite Longbow"
+      },
+      "special_abilities": [
+        "Weapon Specialization (longsword)",
+        "Weapon Focus (longsword)",
+        "Power Attack",
+        "Cleave",
+        "Great Cleave",
+        "Point Blank Shot",
+        "Precise Shot",
+        "Deadly Aim",
+        "Leadership (commands bandit gang)",
+        "Improved Initiative",
+        "Armor Training 2",
+        "Weapon Training 2 (Blades +2)",
+        "Bravery +2",
+        "Inspiring Leader"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "500-1500",
+      "spawn_levels": [10, 11, 12],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "Game Mastery Guide",
+        "page": 261,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 2014,
+      "name": "Rotmantler Meisterdieb",
+      "pathfinder_name": "Red-cloaked Masterthief",
+      "family": "Thieves and Bandits",
+      "subfamily": "Elite",
+      "level": 10,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 10,
+        "dex": 18,
+        "con": 12,
+        "int": 16,
+        "wis": 12,
+        "cha": 13
+      },
+      "equipment": {
+        "armor": "+2 Studded Leather",
+        "cloak": "Red Cloak of Elvenkind",
+        "weapon_primary": "+1 Rapier",
+        "weapon_ranged": "Wand (various spells)"
+      },
+      "special_abilities": [
+        "Sneak Attack +1d6",
+        "Trapfinding +4",
+        "Evasion",
+        "Arcane Spells (8th level wizard)",
+        "Spellbooks (Transmutation, Illusion specialist)",
+        "Weapon Finesse",
+        "Improved Initiative",
+        "Spell Focus (Illusion)",
+        "Greater Spell Focus (Illusion)",
+        "Magical Thief (combines magic and thievery)",
+        "Invisibility Expert",
+        "Teleportation"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "500-1500",
+      "spawn_levels": [10, 11, 12],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "NPC Codex",
+        "page": 262,
+        "type": "Medium humanoid (halfling)"
+      }
+    },
+    {
+      "id": 2015,
+      "name": "Gefallener Meisterdieb",
+      "pathfinder_name": "Fallen Masterthief",
+      "family": "Thieves and Bandits",
+      "subfamily": "Guild Master",
+      "level": 12,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 8,
+        "dex": 20,
+        "con": 12,
+        "int": 10,
+        "wis": 14,
+        "cha": 14
+      },
+      "equipment": {
+        "armor": "+3 Leather Armor",
+        "weapon_primary": "+2 Rapier",
+        "weapon_ranged": "+1 Hand Crossbow"
+      },
+      "special_abilities": [
+        "Sneak Attack +6d6",
+        "Trapfinding +5",
+        "Evasion",
+        "Improved Evasion",
+        "Trap Sense +3",
+        "Uncanny Dodge",
+        "Improved Uncanny Dodge",
+        "Weapon Finesse",
+        "Deadly Aim",
+        "Agile Maneuvers",
+        "Iron Will",
+        "Stealthy",
+        "Deceitful",
+        "Vital Strike",
+        "Advanced Rogue Talents (Crippling Strike, Opportunist)",
+        "Guild Master (Disable Device +30, Stealth +23)",
+        "Legendary Thief"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "1000-3000",
+      "spawn_levels": [12, 13, 14],
+      "pathfinder_source": {
+        "cr": 10,
+        "source": "NPC Codex",
+        "page": 159,
+        "type": "Medium humanoid (human)"
+      }
+    }
+  ]
+}

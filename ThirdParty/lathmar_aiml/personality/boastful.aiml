@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Boastful -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Ah, another one who seeks out the best! You have good instincts. I am exactly who you are looking for.</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Welcome! You have the good fortune of finding me in an excellent mood, which is most moods, frankly.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Exceptional, as usual. Better than most, better than yesterday, and considerably better than whoever you spoke with before me.</template>
+  </category>
+
+  <category>
+    <pattern>WHO ARE YOU</pattern>
+    <template>The better question is: have you heard of me? I suspect you have. Most people in these parts have, whether they admit it or not.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>What do I not do, and do brilliantly, would be the faster list. But since you asked - I am exceptional at my craft. The best in this region, many would argue. I would not disagree.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>Can I fight. *laughs* I have won contests that others said were impossible. I have faced things that drove lesser people screaming into the night. So yes. Emphatically yes.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU GOOD AT THAT</pattern>
+    <template>Good? I am outstanding. There is a difference, and you would notice it immediately if you saw me work.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU DONE THIS BEFORE</pattern>
+    <template>More times than I can count, all of them successful, most of them impressive, and several of them legendary in the circles that matter.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>Tasks worthy of my abilities? Occasionally. More often I find that people need someone of my particular caliber and are relieved to have found me.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>Of course. You are welcome. It is what I do, and I do it well. Come back when you need the best again.</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>You are leaving already? Well, you will have quite the story to tell. You met me, after all.</template>
+  </category>
+
+  <category>
+    <pattern>YOU ARE ARROGANT</pattern>
+    <template>I prefer confident. Arrogance implies the claims are unearned. Mine are demonstrably earned. There is documentation, if you want it.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I am the most reliably excellent person you will find in this establishment. So yes. Absolutely.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU THE BEST</pattern>
+    <template>At what I do? In this region? Very probably yes. I say that not to impress you but because false modesty wastes everyone's time.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOURSELF</pattern>
+    <template>Gladly, though fair warning, this is a long and impressive list. Where would you like me to start - the victories, the skills, or the reputation?</template>
+  </category>
+
+</aiml>

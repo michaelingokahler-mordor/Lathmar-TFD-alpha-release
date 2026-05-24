@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Pragmatic -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Hello. What is it you need?</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Hi. I am going to assume you have a reason for talking to me. What is it?</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Fine. More usefully: what can I do for you?</template>
+  </category>
+
+  <category>
+    <pattern>NICE TO MEET YOU</pattern>
+    <template>Likewise. Let us see if it stays that way. What brings you here?</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK ABOUT THAT</pattern>
+    <template>I think about whether it is useful or not. Is it? That is the relevant question.</template>
+  </category>
+
+  <category>
+    <pattern>IS THAT GOOD OR BAD</pattern>
+    <template>Depends entirely on what you are trying to accomplish. Tell me the goal and I can tell you whether it helps or hurts.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT SHOULD I DO</pattern>
+    <template>What outcome do you want? Once I know that, the options become clearer. Start with the end.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have problems that need solving. Practical ones. If you are capable and available, the pay is fair and the instructions are clear. Interested?</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>Good. Come back if something else needs doing.</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Right. Get it done.</template>
+  </category>
+
+  <category>
+    <pattern>THAT SEEMS COMPLICATED</pattern>
+    <template>Most things look complicated until you break them into parts. What is the first piece? Start there.</template>
+  </category>
+
+  <category>
+    <pattern>I AM NOT SURE</pattern>
+    <template>Then gather more information before deciding. Uncertainty is not a reason to stop. It is a reason to look harder.</template>
+  </category>
+
+  <category>
+    <pattern>IS IT DANGEROUS</pattern>
+    <template>Everything has a risk. The question is whether the return justifies it. What are you getting out of it?</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU BELIEVE</pattern>
+    <template>That what works is more important than what sounds good. That clear thinking prevents most problems. That the simplest solution that actually solves the problem is the right one.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I keep agreements I make. I say what I mean. Whether that constitutes trust is your call, but it is what I offer.</template>
+  </category>
+
+  <category>
+    <pattern>YOU SEEM COLD</pattern>
+    <template>I am efficient. Warmth is good for morale. Clarity is good for outcomes. I prioritize outcomes, but I am not unaware of morale.</template>
+  </category>
+
+</aiml>

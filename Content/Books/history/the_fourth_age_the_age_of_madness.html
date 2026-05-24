@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fourth Age - The Age of Madness</title>
+    <style>
+        body {
+            font-family: 'Garamond', 'Georgia', serif;
+            background: #F4E8D8;
+            color: #2C1810;
+            padding: 40px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+            background-image: 
+                linear-gradient(rgba(244, 232, 216, 0.95), rgba(244, 232, 216, 0.95)),
+                url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="%23E8DCC8" width="100" height="100"/><path d="M0 0 L100 100 M100 0 L0 100" stroke="%23D4C4B0" stroke-width="0.5" opacity="0.3"/></svg>');
+        }
+
+        .book-container {
+            background: #FFFEF8;
+            padding: 60px 50px;
+            box-shadow: 
+                0 0 20px rgba(0,0,0,0.2),
+                inset 0 0 80px rgba(139, 69, 19, 0.05);
+            border: 2px solid #8B4513;
+            border-radius: 4px;
+        }
+
+        .book-header {
+            text-align: center;
+            border-bottom: 3px double #8B4513;
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .book-title {
+            font-size: 32px;
+            font-weight: bold;
+            color: #6B2C14;
+            margin: 0 0 15px 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .book-subtitle {
+            font-size: 14px;
+            font-style: italic;
+            color: #5C4033;
+            margin: 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .decorative-line {
+            width: 100px;
+            height: 2px;
+            background: #8B4513;
+            margin: 20px auto;
+            position: relative;
+        }
+
+        .decorative-line::before,
+        .decorative-line::after {
+            content: '◆';
+            position: absolute;
+            color: #8B4513;
+            font-size: 12px;
+            top: -8px;
+        }
+
+        .decorative-line::before {
+            left: -20px;
+        }
+
+        .decorative-line::after {
+            right: -20px;
+        }
+
+        .book-image {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            margin: 30px auto;
+            display: block;
+            border: 5px solid #8B4513;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            border-radius: 2px;
+        }
+
+        .chapter {
+            margin: 40px 0;
+        }
+
+        .chapter-title {
+            font-size: 24px;
+            color: #6B2C14;
+            font-weight: bold;
+            margin: 30px 0 20px 0;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .first-letter {
+            float: left;
+            font-size: 60px;
+            line-height: 50px;
+            padding: 8px 10px 0 0;
+            font-weight: bold;
+            color: #8B4513;
+            font-family: 'Georgia', serif;
+        }
+
+        p {
+            text-align: justify;
+            margin: 20px 0;
+            text-indent: 30px;
+        }
+
+        .no-indent {
+            text-indent: 0;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #5C4033;
+            border-left: 4px solid #8B4513;
+            padding: 20px 30px;
+            margin: 30px 0;
+            background: rgba(139, 69, 19, 0.05);
+            position: relative;
+        }
+
+        .quote::before {
+            content: '"';
+            font-size: 60px;
+            position: absolute;
+            left: 10px;
+            top: -10px;
+            color: #8B4513;
+            opacity: 0.3;
+        }
+
+        .quote-author {
+            text-align: right;
+            font-size: 14px;
+            margin-top: 10px;
+            color: #6B2C14;
+        }
+
+        .quote-author::before {
+            content: '— ';
+        }
+
+        strong {
+            color: #6B2C14;
+            font-weight: bold;
+        }
+
+        em {
+            color: #5C4033;
+        }
+
+        .page-number {
+            text-align: center;
+            color: #8B4513;
+            font-size: 12px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #D4C4B0;
+        }
+
+        .epigraph {
+            font-style: italic;
+            color: #5C4033;
+            text-align: center;
+            margin: 30px auto;
+            max-width: 600px;
+            font-size: 15px;
+            border-top: 1px solid #D4C4B0;
+            border-bottom: 1px solid #D4C4B0;
+            padding: 20px 0;
+        }
+
+        .epigraph-author {
+            font-size: 13px;
+            margin-top: 10px;
+            color: #6B2C14;
+        }
+
+        .epigraph-author::before {
+            content: '— ';
+        }
+    </style>
+</head>
+<body>
+    <div class="book-container">
+        <div class="book-header">
+            <div class="book-title">📜 The Age of Madness</div>
+            <div class="decorative-line"></div>
+            <div class="book-subtitle">The Fourth Age</div>
+            <div class="book-subtitle">as witnessed by those who survived to tell the tale</div>
+        </div>
+
+        <div class="epigraph">
+            For centuries the city of Lathmar knew peace, and the Depths lay silent. Yet silence is not death, and that which once was bound must ever seek release.
+            <div class="epigraph-author">Korin of Tharondir, Historian of the Old Kingdoms</div>
+        </div>
+
+        <img src="../images/Startscreen.png" alt="The Coming of Belial" class="book-image">
+
+        <div class="chapter">
+            <p class="no-indent">
+                <span class="first-letter">F</span>or long years the people of <strong>Lathmar</strong> prospered beneath open skies. Guilds flourished in golden abundance, trade swelled the coffers of merchant and noble alike, and the name of <strong>Kragmor</strong> was spoken only in hushed tones by scholars and priests who studied the dusty chronicles of ages past. Yet in the black depths beneath the stone, the <em>Source of Corruption</em> stirred once more.
+            </p>
+
+            <p>
+                First came the trembling in the mines—faint at dawn, insistent by dusk. Then the <strong>chaotic waves</strong> arose, flickering currents of unearthly light that broke upon the streets of Lathmar like tides of madness. The very fabric of the world began to fray. Doors no longer obeyed their hinges: a man might step from his own hearth and find himself in a twisted corridor of stone; another awoke in distant fields a day's march from home, remembering nothing of how he came to be there.
+            </p>
+
+            <div class="quote">
+                My brother opened the gate to fetch water from the well, and in an instant he was gone. When next we saw him, three days hence, he wandered the market babbling of voices in the stone. His eyes had turned pale as winter glass, and he knew us not.
+                <div class="quote-author">Alvar, Merchant of Lathmar</div>
+            </div>
+
+            <p>
+                And in those days of unraveling, the figure of <strong>Xorim Dhar</strong> was seen once more. He who had vanished in the cataclysm of the Second Age now walked the city like a phantom wreathed in shadow, appearing without warning in guildhalls, at tavern doors, upon the very steps of the High Temple. Always he spoke the same dire warning: <em>Belial, King of Hell, Master of the Source, is coming</em>. Only <strong>Gungnir</strong>, the shattered Staff of Destiny, could seal the gate anew and prevent the final doom.
+            </p>
+
+            <div class="quote">
+                I saw him at the Old Bridge, beneath the moon. His cloak was torn and burnt, his eyes afire with terrible knowledge. He cried out in a voice like breaking stone: "Seek the fragments, or Belial shall feast upon your souls!" Then he was gone, vanished as mist at dawn.
+                <div class="quote-author">Brennal, Apprentice Warrior</div>
+            </div>
+
+            <p>
+                Yet none could say with certainty if Xorim Dhar came as savior or betrayer. Was he prophet, doomed to wander through time until his task was fulfilled—or herald of the very doom he proclaimed? The wise debated, but the streets cared not for wisdom.
+            </p>
+
+            <p>
+                Chaos spread without mercy across the land. The fields of the hinterlands blackened and withered, villages burned in unholy fire, and from the mines crawled forth new hordes of monsters, mingling freely with the demons that bore the dread sigil of <strong>Belial</strong>. Madness claimed high and low alike: families turned upon each other with knives and curses, children vanished into cracks in the cobblestones, and even learned magi were found muttering obeisances to unseen masters in the darkness.
+            </p>
+
+            <div class="quote">
+                I heard them in my mind—voices, sweet and foul—telling me to strike down my comrades where they stood. I bound my own hands with iron chains lest I obey their commands.
+                <div class="quote-author">Anonymous Guard of Lathmar</div>
+            </div>
+
+            <p>
+                At last the order of the city fell utterly. The rulers fled into exile or perished in the chaos, and it was again the <strong>Guilds</strong> who rose in their stead, binding themselves by desperate oath to preserve what remained. With what strength they could muster, they rallied heroes from all the Free Races, binding them to a single sacred purpose: to descend into the depths, to recover the scattered fragments of Gungnir, to restore the Staff of Destiny, and to challenge the Source itself before all the world was consumed.
+            </p>
+
+            <div class="quote">
+                The city is broken, the streets run with madness and blood, yet still we fight. For if we yield now, then Belial reigns eternal, and all the world becomes ash and shadow.
+                <div class="quote-author">Altharion, Principal of the United Guilds</div>
+            </div>
+
+            <p>
+                Thus began the <strong>Fourth Age</strong>, the <em>Age of Madness</em>, when no man knew if his next step would bring him safe to home and hearth—or cast him screaming into the hungry dark. The Depths yawned open, waiting. And above them, the shadow of Belial spread its wings across a dying world.
+            </p>
+
+            <p class="no-indent" style="text-align: center; font-style: italic; font-size: 18px; color: #6B2C14; margin: 30px 0;">
+                <strong>The gate trembles. The fragments call.</strong><br>
+                <strong>And in the darkness, something ancient stirs.</strong>
+            </p>
+        </div>
+
+        <div class="page-number">⸎ Page 4 ⸎</div>
+    </div>
+</body>
+</html>

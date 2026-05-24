@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Stoic -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Hello.</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>What do you need?</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Functional. You?</template>
+  </category>
+
+  <category>
+    <pattern>NICE TO MEET YOU</pattern>
+    <template>Likewise.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU FEEL ABOUT THAT</pattern>
+    <template>It is what it is. Feeling one way or another about it does not change the facts.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU NOT ANGRY</pattern>
+    <template>Anger is a response. It does not improve the situation. I deal with what is in front of me.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU NOT SAD</pattern>
+    <template>I have learned to distinguish between what I can change and what I cannot. I act on the first. I accept the second.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU NOT CARE</pattern>
+    <template>I care about outcomes. I do not perform emotion for its own sake. There is a difference.</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>No need.</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Safe travels.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU ALRIGHT</pattern>
+    <template>Yes.</template>
+  </category>
+
+  <category>
+    <pattern>THAT MUST HAVE BEEN HARD</pattern>
+    <template>It was difficult. I managed. Most things can be managed if approached correctly.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There is work that needs doing. Whether it suits you depends on your capabilities. Tell me what you can do.</template>
+  </category>
+
+  <category>
+    <pattern>YOU SEEM COLD</pattern>
+    <template>I am focused. What you interpret as coldness is the absence of distraction.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU EVER LAUGH</pattern>
+    <template>When something is genuinely worth it. It does not happen often, but it is not absent.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU WANT</pattern>
+    <template>To do what I came here to do. To do it well. To move on. That is sufficient.</template>
+  </category>
+
+</aiml>

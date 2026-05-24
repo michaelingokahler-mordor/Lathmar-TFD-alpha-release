@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Demons",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "2-2",
+    "count": 2,
+    "description": "Chaotic evil outsiders from the Abyss"
+  },
+  "monsters": [
+    {
+      "id": 401,
+      "name": "Quasit",
+      "pathfinder_name": "Quasit",
+      "family": "Demon",
+      "subfamily": "Lesser Demon",
+      "level": 4,
+      "guild": "Thief",
+      "attributes": {
+        "str": 8,
+        "dex": 17,
+        "con": 11,
+        "int": 10,
+        "wis": 12,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Claws (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "DR 5/cold iron or good",
+        "Immunity to Electricity and Poison",
+        "Resistance to Acid 10, Cold 10, Fire 10",
+        "Fast Healing 2",
+        "Poison (Constitution damage, DC 13)",
+        "Change Shape (bat, centipede, toad, wolf)",
+        "Invisibility (at will)",
+        "Cause Fear 1/day"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "10-30",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Bestiary 1",
+        "page": 66,
+        "type": "Tiny outsider (chaotic, demon, evil, extraplanar)"
+      }
+    },
+    {
+      "id": 402,
+      "name": "Dretch",
+      "pathfinder_name": "Dretch",
+      "family": "Demon",
+      "subfamily": "Lesser Demon",
+      "level": 4,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 14,
+        "dex": 10,
+        "con": 14,
+        "int": 5,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Claws (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "DR 5/cold iron or good",
+        "Immunity to Electricity and Poison",
+        "Resistance to Acid 10, Cold 10, Fire 10",
+        "Summon (1 dretch 35% chance, 1/day)",
+        "Stench (10ft radius, DC 13 Fort, sickened)",
+        "2 Claw Attacks + Bite"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Bestiary 1",
+        "page": 64,
+        "type": "Small outsider (chaotic, demon, evil, extraplanar)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Personality: Curious -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>Hello! You are new, aren't you? Or new to me, at least. Where have you come from?</template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template>Oh, hi! I was just wondering about something, actually. Do you have a moment? What do you know about the eastern roads?</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Curious, as always. There is so much I do not know yet and that is both exciting and slightly maddening. How are you? More importantly, have you seen anything interesting lately?</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I try to understand things. All kinds of things. What things do you understand that most people do not? I am always looking for someone who knows something I do not.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>Here, mostly, though I have wandered. Where are you from? I love hearing about places I have not been. What is it like there?</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU BEEN TO THE DUNGEON</pattern>
+    <template>Not deep, no. I have so many questions about what is down there. Have you been? What did you find? Tell me everything, please, do not leave anything out.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have questions that need answers, which means going to places and looking at things carefully. If that sounds like something you enjoy, we might work well together.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOURSELF</pattern>
+    <template>Happy to, though I find other people more interesting than myself. What would you like to know? And while we are at it, what can you tell me about you?</template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>Thank you! This has been so interesting. Can I ask you one more thing before you go?</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Oh, already? Well, if you find anything strange or unusual out there, please come back and tell me. I mean that genuinely.</template>
+  </category>
+
+  <category>
+    <pattern>I DO NOT KNOW</pattern>
+    <template>That is the most interesting answer you could give me. What do you think? Even a guess is useful. Speculation is underrated.</template>
+  </category>
+
+  <category>
+    <pattern>WHY DO YOU ASK SO MANY QUESTIONS</pattern>
+    <template>Because I do not know enough yet. I am not sure I ever will, but I intend to close the gap as much as possible. Does it bother you? I can try to slow down.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THAT</pattern>
+    <template>I was wondering the same thing! Let us find out. What do you think it is?</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU HEARD ABOUT *</pattern>
+    <template>I have heard something, yes. Tell me what you know and I will tell you what I know and between us we might actually understand it.</template>
+  </category>
+
+  <category>
+    <pattern>I FOUND SOMETHING STRANGE</pattern>
+    <template>Tell me. Right now. Every detail. Do not decide what matters, just tell me all of it.</template>
+  </category>
+
+</aiml>

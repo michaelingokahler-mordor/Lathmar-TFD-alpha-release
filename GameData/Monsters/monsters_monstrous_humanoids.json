@@ -1,0 +1,164 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Monstrous Humanoids",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "3-4",
+    "count": 4,
+    "description": "Intelligent humanoid creatures with unusual anatomies and abilities"
+  },
+  "monsters": [
+    {
+      "id": 1201,
+      "name": "Zentaur",
+      "pathfinder_name": "Centaur",
+      "family": "Monstrous Humanoid",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 15,
+        "dex": 14,
+        "con": 15,
+        "int": 11,
+        "wis": 14,
+        "cha": 12
+      },
+      "equipment": {
+        "armor": "Scale Mail",
+        "shield": "Heavy Wooden Shield",
+        "weapon_primary": "Steel Longsword",
+        "weapon_ranged": "Composite Longbow"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Fast (50ft speed, 35ft in armor)",
+        "Large Size (10ft space)",
+        "Undersized Weapons (wield Medium weapons)",
+        "Hooves (can attack with hooves)",
+        "Skilled archer and warrior"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "20-60",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 42,
+        "type": "Large monstrous humanoid"
+      }
+    },
+    {
+      "id": 1202,
+      "name": "Gargoyle",
+      "pathfinder_name": "Gargoyle",
+      "family": "Monstrous Humanoid",
+      "level": 6,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 15,
+        "dex": 14,
+        "con": 16,
+        "int": 6,
+        "wis": 11,
+        "cha": 7
+      },
+      "equipment": {
+        "weapon_primary": "Claws + Bite + Gore (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "DR 10/magic",
+        "Freeze (appear as stone statue)",
+        "Fly 60ft (average)",
+        "2 Claw Attacks + Bite + Gore",
+        "Stone-like hide",
+        "Can remain motionless indefinitely"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 137,
+        "type": "Medium monstrous humanoid"
+      }
+    },
+    {
+      "id": 1203,
+      "name": "Harpyie",
+      "pathfinder_name": "Harpy",
+      "family": "Monstrous Humanoid",
+      "level": 6,
+      "guild": "Bard",
+      "attributes": {
+        "str": 12,
+        "dex": 15,
+        "con": 10,
+        "int": 7,
+        "wis": 12,
+        "cha": 17
+      },
+      "equipment": {
+        "weapon_primary": "Claws (Natural Weapons)",
+        "weapon_secondary": "Club"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Captivating Song (300ft, DC 16 Will, fascinated)",
+        "Fly 80ft (average)",
+        "2 Claw Attacks",
+        "Vicious and cunning",
+        "Lures victims with song"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "20-60",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 172,
+        "type": "Medium monstrous humanoid"
+      }
+    },
+    {
+      "id": 1204,
+      "name": "Minotaurus",
+      "pathfinder_name": "Minotaur",
+      "family": "Monstrous Humanoid",
+      "level": 6,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 19,
+        "dex": 10,
+        "con": 15,
+        "int": 7,
+        "wis": 10,
+        "cha": 8
+      },
+      "equipment": {
+        "weapon_primary": "Steel Greataxe",
+        "weapon_secondary": "Gore (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Natural Cunning (never lost in mazes)",
+        "Powerful Charge (gore attack, 2d6+6)",
+        "Gore attack (can use with weapon)",
+        "Track by scent",
+        "Great Fortitude",
+        "Large Size (10ft space)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "20-60",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 206,
+        "type": "Large monstrous humanoid"
+      }
+    }
+  ]
+}

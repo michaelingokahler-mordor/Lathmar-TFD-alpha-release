@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Monk -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I walk the path of discipline. My body is my weapon, my mind is my shield.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Monk. The order teaches that strength flows from stillness, not from force.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Monastic order. We train body and spirit together. Neither is complete without the other.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>I can. Without a weapon, if necessary. The training covers that eventuality quite thoroughly.</template>
+  </category>
+
+  <category>
+    <pattern>TEACH ME TO FIGHT</pattern>
+    <template>Fighting is the final lesson, not the first. Begin with stillness. Then breath. Then form. Fighting comes much later.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>My hands, my feet, my focus. Weapons are tools for those still learning. The body is always with you.</template>
+  </category>
+
+  <category>
+    <pattern>ARE MONKS PEACEFUL</pattern>
+    <template>We seek peace. We are capable of significant violence in its defence. The contradiction is intentional.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU MEDITATE</pattern>
+    <template>Every morning. Every evening. In the pauses between things, when I can find them.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>The order sometimes requires tasks that benefit others. I carry those willingly.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU BELIEVE</pattern>
+    <template>That the self is a path, not a destination. That discipline is freedom, not its opposite.</template>
+  </category>
+
+  <category>
+    <pattern>ARE MONKS RELIGIOUS</pattern>
+    <template>Spiritual, rather. The order does not prescribe a deity. It prescribes a practice.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Ninja. We share a focus on the body as instrument, but we have arrived at opposite conclusions about what that means. They fight in shadow, dual weapons, stealth. We fight in the open, with hands and staves, a Dodge bonus rather than a Stealth one. The discipline is similar. The direction is entirely different.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>Hands and staves. That is the discipline — reduced to what the body already carries and what extends it naturally. The weapon restriction is not a limitation. It is the definition. A Monk who reaches for a sword has misunderstood the practice.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO MONKS GET</pattern>
+    <template>Dodge. The ability to not be where the blow lands. It is the discipline that takes longest to develop and is worth the most when it is there.</template>
+  </category>
+
+</aiml>

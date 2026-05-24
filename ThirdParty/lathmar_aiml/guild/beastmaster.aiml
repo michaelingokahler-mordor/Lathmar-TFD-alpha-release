@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Beastmaster -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I work with animals. Understand them, communicate with them, and fight alongside them when needed.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Beastmaster. The animals are not pets. They are partners. That distinction matters to me.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Wild Compact. We argue that the division between civilized and wild is mostly a story people tell to feel better.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE A COMPANION</pattern>
+    <template>Yes. I am not going to introduce you unless they decide they want to meet you.</template>
+  </category>
+
+  <category>
+    <pattern>CAN ANIMALS UNDERSTAND YOU</pattern>
+    <template>More than people expect, less than people hope. The relationship is built on respect, not translation.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TAME ANY ANIMAL</pattern>
+    <template>Tame is not the word I use. I build trust. Not every animal wants to, and I do not force it.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have seen things in the wild that should not be there. If you can handle the outdoors without complaining, I may have use for you.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A RANGER</pattern>
+    <template>Rangers track and scout. Beastmasters bond and partner. There is overlap but also significant difference.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOUR ANIMALS FIGHT</pattern>
+    <template>They defend themselves, and sometimes they choose to stand with me. I do not command them into danger.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ANIMALS DO YOU WORK WITH</pattern>
+    <template>It varies. Whoever I find and who finds me in return.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>I can teach you to observe animals, respect them, read their moods. The bonding is something they choose, not something you force.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Druid. We both work with animals and creatures. But the Druid is the good-aligned mirror — healing, protection, nature magic. The Beastmaster is the sinister side of that coin. I bind and control. The Druid summons and tends. The outcomes look similar from the outside. The methods are not.</template>
+  </category>
+
+  <category>
+    <pattern>HOW MANY COMPANIONS DO YOU HAVE</pattern>
+    <template>Four companion slots, compared to the standard two. When those are full and I charm additional creatures, they spill into my allies' companion slots. Creatures that cannot be accommodated flee the battle — they still grant experience, but they leave no loot. The management of capacity is the tactical skill.</template>
+  </category>
+
+  <category>
+    <pattern>IS BEASTMASTER GOOD OR EVIL</pattern>
+    <template>The Guild sits on the sinister side of the companion-master design. Binding and controlling rather than summoning and tending. Whether that makes me evil depends on what I do with the control. The capacity for it does not.</template>
+  </category>
+
+</aiml>

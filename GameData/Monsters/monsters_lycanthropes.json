@@ -1,0 +1,180 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Lycanthropes",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "2-4",
+    "count": 4,
+    "description": "Cursed shapeshifters who transform between human, hybrid, and animal forms"
+  },
+  "monsters": [
+    {
+      "id": 1301,
+      "name": "Werwesen (Ratte)",
+      "pathfinder_name": "Wererat",
+      "family": "Lycanthrope",
+      "subfamily": "Rat",
+      "level": 4,
+      "guild": "Thief",
+      "attributes": {
+        "str": 15,
+        "dex": 17,
+        "con": 16,
+        "int": 10,
+        "wis": 16,
+        "cha": 6
+      },
+      "equipment": {
+        "armor": "Leather Armor",
+        "weapon_primary": "Rapier",
+        "weapon_ranged": "Light Crossbow"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Scent",
+        "DR 10/silver",
+        "Change Shape (human, hybrid, dire rat)",
+        "Curse of Lycanthropy (DC 15 Fort)",
+        "Disease (Filth Fever, DC 14 Fort)",
+        "Sneak Attack +1d6",
+        "Bite + claws in hybrid form"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "10-30",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Bestiary 2",
+        "page": 180,
+        "type": "Medium humanoid (human, shapechanger)"
+      }
+    },
+    {
+      "id": 1302,
+      "name": "Werwolf",
+      "pathfinder_name": "Werewolf",
+      "family": "Lycanthrope",
+      "subfamily": "Wolf",
+      "level": 4,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 19,
+        "dex": 15,
+        "con": 17,
+        "int": 8,
+        "wis": 14,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Hide Armor",
+        "weapon_primary": "Longsword"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Scent",
+        "DR 10/silver",
+        "Change Shape (human, hybrid, wolf)",
+        "Curse of Lycanthropy (DC 15 Fort)",
+        "Bite (trip) in hybrid form",
+        "Lycanthropic Empathy (wolves and dire wolves)",
+        "Fast (50ft in wolf form)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Bestiary 2",
+        "page": 181,
+        "type": "Medium humanoid (human, shapechanger)"
+      }
+    },
+    {
+      "id": 1303,
+      "name": "Werbär",
+      "pathfinder_name": "Werebear",
+      "family": "Lycanthrope",
+      "subfamily": "Bear",
+      "level": 6,
+      "guild": "Ranger",
+      "attributes": {
+        "str": 21,
+        "dex": 14,
+        "con": 19,
+        "int": 12,
+        "wis": 12,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Hide Armor",
+        "weapon_primary": "Battleaxe",
+        "weapon_ranged": "Throwing Axe"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Scent",
+        "DR 10/silver",
+        "Change Shape (human, hybrid, brown bear)",
+        "Curse of Lycanthropy (DC 17 Fort)",
+        "Bite + 2 claws in hybrid form",
+        "Grab",
+        "Lycanthropic Empathy (bears and dire bears)",
+        "Large Size in hybrid/bear form"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "20-60",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 2",
+        "page": 180,
+        "type": "Large humanoid (human, shapechanger)"
+      }
+    },
+    {
+      "id": 1304,
+      "name": "Wertiger",
+      "pathfinder_name": "Weretiger",
+      "family": "Lycanthrope",
+      "subfamily": "Tiger",
+      "level": 6,
+      "guild": "Thief",
+      "attributes": {
+        "str": 23,
+        "dex": 16,
+        "con": 17,
+        "int": 10,
+        "wis": 16,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Studded Leather Armor",
+        "weapon_primary": "Claws (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Scent",
+        "DR 10/silver",
+        "Change Shape (human, hybrid, tiger)",
+        "Curse of Lycanthropy (DC 15 Fort)",
+        "Bite + 2 claws in hybrid form",
+        "Pounce",
+        "Rake (2 additional claw attacks)",
+        "Grab",
+        "Sneak Attack +2d6",
+        "Lycanthropic Empathy (tigers and dire tigers)",
+        "Large Size in hybrid/tiger form"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "20-60",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 2",
+        "page": 181,
+        "type": "Large humanoid (human, shapechanger)"
+      }
+    }
+  ]
+}

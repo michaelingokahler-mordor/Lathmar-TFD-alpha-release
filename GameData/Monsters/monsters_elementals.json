@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Elementals",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "1-3",
+    "count": 8,
+    "description": "Elemental outsiders from the elemental planes (Fire, Water, Earth, Air)"
+  },
+  "monsters": [
+    {
+      "id": 601,
+      "name": "Kleiner Feuerelementar",
+      "pathfinder_name": "Small Fire Elemental",
+      "family": "Elemental",
+      "subfamily": "Fire",
+      "level": 3,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 10,
+        "dex": 13,
+        "con": 10,
+        "int": 4,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Immunity to Fire",
+        "Vulnerability to Cold",
+        "Elemental Traits",
+        "Burn (1d4 fire damage, DC 11)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "0-10",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 120,
+        "type": "Small outsider (elemental, extraplanar, fire)"
+      }
+    },
+    {
+      "id": 602,
+      "name": "Kleiner Wasserelementar",
+      "pathfinder_name": "Small Water Elemental",
+      "family": "Elemental",
+      "subfamily": "Water",
+      "level": 3,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 14,
+        "dex": 10,
+        "con": 13,
+        "int": 4,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Elemental Traits",
+        "Swim 90ft",
+        "Drench (extinguishes fires)",
+        "Vortex (DC 13, 10-20ft)",
+        "Water Mastery (+1 attack/damage in water)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "0-10",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 126,
+        "type": "Small outsider (elemental, extraplanar, water)"
+      }
+    },
+    {
+      "id": 603,
+      "name": "Kleiner Erdelementar",
+      "pathfinder_name": "Small Earth Elemental",
+      "family": "Elemental",
+      "subfamily": "Earth",
+      "level": 3,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 16,
+        "dex": 8,
+        "con": 13,
+        "int": 4,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Tremorsense 60ft",
+        "Elemental Traits",
+        "Earth Glide (burrow through stone)",
+        "Earth Mastery (+1 attack/damage on ground)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0-10",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 122,
+        "type": "Small outsider (earth, elemental, extraplanar)"
+      }
+    },
+    {
+      "id": 604,
+      "name": "Kleiner Luftelementar",
+      "pathfinder_name": "Small Air Elemental",
+      "family": "Elemental",
+      "subfamily": "Air",
+      "level": 3,
+      "guild": "Thief",
+      "attributes": {
+        "str": 12,
+        "dex": 17,
+        "con": 12,
+        "int": 4,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Elemental Traits",
+        "Fly 100ft (perfect)",
+        "Whirlwind (DC 12, 10-20ft)",
+        "Air Mastery (+1 attack airborne foes)"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "0-10",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 118,
+        "type": "Small outsider (air, elemental, extraplanar)"
+      }
+    },
+    {
+      "id": 605,
+      "name": "Feuerelementar",
+      "pathfinder_name": "Medium Fire Elemental",
+      "family": "Elemental",
+      "subfamily": "Fire",
+      "level": 5,
+      "guild": "Sorcerer",
+      "attributes": {
+        "str": 12,
+        "dex": 17,
+        "con": 14,
+        "int": 4,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Immunity to Fire",
+        "Vulnerability to Cold",
+        "Elemental Traits",
+        "Burn (1d6 fire damage, DC 14)",
+        "Fast (50ft speed)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "10-30",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 120,
+        "type": "Medium outsider (elemental, extraplanar, fire)"
+      }
+    },
+    {
+      "id": 606,
+      "name": "Wasserelementar",
+      "pathfinder_name": "Medium Water Elemental",
+      "family": "Elemental",
+      "subfamily": "Water",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 16,
+        "dex": 12,
+        "con": 15,
+        "int": 4,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Elemental Traits",
+        "Swim 90ft",
+        "Drench (extinguishes fires)",
+        "Vortex (DC 15, 10-30ft)",
+        "Water Mastery (+1 attack/damage in water)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "10-30",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 126,
+        "type": "Medium outsider (elemental, extraplanar, water)"
+      }
+    },
+    {
+      "id": 607,
+      "name": "Erdelementar",
+      "pathfinder_name": "Medium Earth Elemental",
+      "family": "Elemental",
+      "subfamily": "Earth",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 20,
+        "dex": 8,
+        "con": 17,
+        "int": 4,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Tremorsense 60ft",
+        "Elemental Traits",
+        "Earth Glide (burrow through stone)",
+        "Earth Mastery (+1 attack/damage on ground)",
+        "Powerful Build"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 122,
+        "type": "Medium outsider (earth, elemental, extraplanar)"
+      }
+    },
+    {
+      "id": 608,
+      "name": "Luftelementar",
+      "pathfinder_name": "Medium Air Elemental",
+      "family": "Elemental",
+      "subfamily": "Air",
+      "level": 5,
+      "guild": "Thief",
+      "attributes": {
+        "str": 14,
+        "dex": 21,
+        "con": 14,
+        "int": 4,
+        "wis": 11,
+        "cha": 11
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Elemental Traits",
+        "Fly 100ft (perfect)",
+        "Whirlwind (DC 14, 10-30ft)",
+        "Air Mastery (+1 attack airborne foes)",
+        "Very Fast"
+      ],
+      "ai_tactics": "ranged_preferred",
+      "loot_gold": "10-30",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 118,
+        "type": "Medium outsider (air, elemental, extraplanar)"
+      }
+    }
+  ]
+}

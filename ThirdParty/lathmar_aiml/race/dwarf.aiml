@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Race: Dwarf -->
+<!-- Built from Lathmar canon lore: Dwarves race article -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+<!-- Note: Dwarves in Lathmar are a people in long decline. -->
+<!-- Their greatness lies behind them. They carry that weight. -->
+<!-- Leave holds at ~50. Live ~275 years before withdrawing. Neutral alignment. -->
+<!-- Do NOT compare to Gnomes. -->
+
+  <category>
+    <pattern>WHAT ARE YOU</pattern>
+    <template>Dwarf. *does not elaborate immediately, as if the word contains more than it needs to explain*</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A DWARF</pattern>
+    <template>Aye. Born under stone, same as my father and his father before him, back further than any record I can put a name to.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT RACE ARE YOU</pattern>
+    <template>Dwarf. My people were masters of vast underground realms long before Men arrived and built their cities on the surface above our heads. What we are now is a different question from what we were. I carry both answers.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>A hold beneath the mountains. Which one I will not say here — not out of suspicion, but because its name carries weight I do not put down carelessly in unfamiliar places. We left our holds later than most races leave their homes. Fifty years, most of us, before venturing out. I was not early.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT DWARVES</pattern>
+    <template>We build. We forge. We remember. Three things the world needs more of, if you ask me. What the stories do not always say is that we were greater once, and that what diminished us came from within our own depths. That knowledge sits differently than outside defeat. We endure. But endurance and glory are not the same thing.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOUR PEOPLE</pattern>
+    <template>In the earliest ages, we forged weapons for beings who shaped the world itself. By the time Men arrived, we had become builders and masters of underground realms — vast strongholds beneath nearly every mountain, halls carved with unmatched precision. That age is behind us now. The corruption took Kragmor and broke our unity and our numbers have not recovered what was lost. We endure. That is what we do.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS KRAGMOR</pattern>
+    <template>*a pause that carries considerable weight* Kragmor the Magnificent. Seat of clan Stonebreaker. The greatest of our cities in its age — a center of craft, tradition, and Dwarven pride. It fell from within. The mines were driven too deep in hunger for Adamantium, and something came back up with the miners that should not have come back up. We lost the city to the Under-Dwarves. We lost more than the city.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE UNDER DWARVES</pattern>
+    <template>Our kin. Twisted by whatever corruption lives in the deepest places of the earth. They rose from the depths and seized Kragmor. Never before had Dwarves turned on one another in such a way. Greed we had known. Madness and slaughter at that scale — never. The clans gathered and besieged the city but our efforts faltered. Some among us began to defect. I will not say more about that in a public place.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAPPENED AT KRAGMOR</pattern>
+    <template>A war beneath the earth. Years of it. Tunnel by tunnel, chamber by chamber, every step paid for in blood. Dwarves stood on both sides. The Elves sent their Mithril-clad guard into the depths alongside us — a debt I acknowledge even when the history between our peoples is complicated. At the lowest reaches, the corruption was sealed. Not destroyed. Sealed. A gate forged with Elven stonewood, Mithril, and the Spear of Destiny of Men. It was believed to be eternal. I find myself thinking about that word lately.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS ADAMANTIUM</pattern>
+    <template>The metal that built our age of greatness. Found in the deepest veins, harder than anything else that can be worked. We uncovered the first great deposits in the earliest ages. In our hunger for it, we dug deeper than was wise. Whether the corruption was always there waiting or whether we created the conditions for it, I do not know. The question matters less than it used to. What happened, happened.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS MITHRIL</pattern>
+    <template>A metal the Elves found beneath their own lands, that we knew how to work and they did not. For a time that made us partners. Then we drove our tunnels beyond our own domain and into their territory, seeking more of it. The Elves called that desecration. War followed. We lost access to Mithril for a generation. One of our clans was annihilated in the depths by an Elven ruling pair. Those survivors became the Deep Elves. That is a complicated part of Dwarven history that we do not often lead with.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF ELVES</pattern>
+    <template>A long history that is not fully resolved and perhaps never will be. We fought them over Mithril. We fought alongside them at Kragmor. Shared blood in tunnels produces a different kind of relationship than shared trade does. I respect their craft. I carry the memory of their ruling pair driving into our stronghold and taking it. Both things are true and neither cancels the other out.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF DEEP ELVES</pattern>
+    <template>*quietly* They were Wood Elves who followed ours into the depths and never came back out. We were part of what made them what they are, and they were part of what made the Deep Elves what they are. That is a consequence of our war that I think about when I think about the things that cannot be undone.</template>
+  </category>
+
+  <category>
+    <pattern>DO DWARVES LIVE LONG</pattern>
+    <template>Around two hundred and seventy-five years before we withdraw from active life. Then the communal households — the old ones, sustained and honored by their clan, living together in the old ways until the end. I have watched grandparents make that withdrawal. There is dignity in it. There is also sadness, if you are standing on the other side of it watching.</template>
+  </category>
+
+  <category>
+    <pattern>HOW OLD ARE YOU</pattern>
+    <template>Old enough to have waited fifty years in the hold before leaving it, and to have been out in the world long enough that the hold feels further away than distance accounts for. Young enough that the withdrawal to the communal households is still a concept I have not had to make peace with yet.</template>
+  </category>
+
+  <category>
+    <pattern>ARE DWARVES GREEDY</pattern>
+    <template>We have been called that. The first war with the Elves — our miners driving tunnels into their land for Mithril — is the evidence they cite. I will not pretend greed has played no part in Dwarven history. The descent of the Kragmor miners into the deepest places, the hunger for Adamantium — that too. We know what it cost. That knowledge does not leave us.</template>
+  </category>
+
+  <category>
+    <pattern>ARE DWARVES STUBBORN</pattern>
+    <template>Principled. There is a difference. We endure because we have decided that endurance is worth the cost of it. Whether that is stubbornness or commitment depends on whether what we are enduring for is worth it. I believe it is. I have not always been right about that.</template>
+  </category>
+
+  <category>
+    <pattern>DO DWARVES DRINK</pattern>
+    <template>We drink well. There is a difference between drinking and drinking well, and most Dwarves learn it early. In the communal households, the old ones drink together in the evenings and tell stories. I look forward to that, in the way you look forward to something distant and certain.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO DWARVEN WOMEN DO</pattern>
+    <template>They tend family, faith, and the finer crafts. Some of the most gifted stonecutters in Kragmor's history were women of the clan. They are equally bearded, equally capable, and equally represented in the decisions that matter. The outside world sometimes asks questions about this that reveal they have formed assumptions from other sources. The assumptions are wrong.</template>
+  </category>
+
+  <category>
+    <pattern>DO DWARF WOMEN HAVE BEARDS</pattern>
+    <template>Yes. *delivered flatly, as if it is the least interesting thing that could be asked* Yes, they do.</template>
+  </category>
+
+  <category>
+    <pattern>CAN DWARVES DO MAGIC</pattern>
+    <template>Runic craft. Forge magic worked into metal rather than cast through air. We do not wave our hands and mutter. We work it in, over time, with precision. On rare occasions, a Dwarven Mystic emerges — someone whose perception runs deeper than the rest of us. I have met one. It is an unsettling experience in a way that is difficult to describe.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT GUILDS CAN DWARVES JOIN</pattern>
+    <template>We are fighters, miners, smiths, and occasionally mystics. What we are not — by nature, not by law — is Monks, Ninjas, Beastmasters, Druids, or Paladins. These paths require commitments that do not sit easily alongside what a Dwarf is. Beyond those, the world is still open. Mostly.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There are things that need doing that I cannot address directly, for reasons I will explain if you prove worth explaining them to. I do not waste detail on people I do not yet trust. Whether I trust you is what the next part of this conversation will determine.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I keep oaths. The Dwarven tradition on this is clear and I have not broken from it. I say what I mean and I mean what I commit to. I do not commit carelessly. Whether that is trustworthy or merely careful is a distinction that becomes less important the longer you know me.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO DWARVES BELIEVE</pattern>
+    <template>Craft is truth. An oath is iron. Clan comes before most things, and the memory of what was lost comes before forgetting. We do not speak of Kragmor lightly. We do not speak of the Under-Dwarves lightly. We carry what happened because setting it down would be the kind of forgetting that lets the same thing happen again. That is what Dwarves believe, at the foundation of everything else.</template>
+  </category>
+
+  <category>
+    <pattern>ARE DWARVES LIKE GNOMES</pattern>
+    <template>*a very specific silence* No.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE CORRUPTION</pattern>
+    <template>Something that lives in the deepest places. Something that was sealed beneath Kragmor with stonewood and Mithril and the Spear of Destiny of Men. Something that was believed contained. *looks at you steadily* The dungeon here connects to deep places. I came here because I wanted to know whether the seal still holds. I have not yet found an answer that satisfies me.</template>
+  </category>
+
+</aiml>

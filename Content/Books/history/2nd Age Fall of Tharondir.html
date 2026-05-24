@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fall of Tharondir</title>
+    <style>
+        body {
+            font-family: 'Garamond', 'Georgia', serif;
+            background: #F4E8D8;
+            color: #2C1810;
+            padding: 40px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+            background-image: 
+                linear-gradient(rgba(244, 232, 216, 0.95), rgba(244, 232, 216, 0.95)),
+                url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="%23E8DCC8" width="100" height="100"/><path d="M0 0 L100 100 M100 0 L0 100" stroke="%23D4C4B0" stroke-width="0.5" opacity="0.3"/></svg>');
+        }
+
+        .book-container {
+            background: #FFFEF8;
+            padding: 60px 50px;
+            box-shadow: 
+                0 0 20px rgba(0,0,0,0.2),
+                inset 0 0 80px rgba(139, 69, 19, 0.05);
+            border: 2px solid #8B4513;
+            border-radius: 4px;
+        }
+
+        .book-header {
+            text-align: center;
+            border-bottom: 3px double #8B4513;
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .book-title {
+            font-size: 32px;
+            font-weight: bold;
+            color: #6B2C14;
+            margin: 0 0 15px 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .book-subtitle {
+            font-size: 14px;
+            font-style: italic;
+            color: #5C4033;
+            margin: 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .decorative-line {
+            width: 100px;
+            height: 2px;
+            background: #8B4513;
+            margin: 20px auto;
+            position: relative;
+        }
+
+        .decorative-line::before,
+        .decorative-line::after {
+            content: '◆';
+            position: absolute;
+            color: #8B4513;
+            font-size: 12px;
+            top: -8px;
+        }
+
+        .decorative-line::before {
+            left: -20px;
+        }
+
+        .decorative-line::after {
+            right: -20px;
+        }
+
+        .book-image {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            margin: 30px auto;
+            display: block;
+            border: 5px solid #8B4513;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            border-radius: 2px;
+        }
+
+        .chapter {
+            margin: 40px 0;
+        }
+
+        .chapter-title {
+            font-size: 24px;
+            color: #6B2C14;
+            font-weight: bold;
+            margin: 30px 0 20px 0;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .first-letter {
+            float: left;
+            font-size: 60px;
+            line-height: 50px;
+            padding: 8px 10px 0 0;
+            font-weight: bold;
+            color: #8B4513;
+            font-family: 'Georgia', serif;
+        }
+
+        p {
+            text-align: justify;
+            margin: 20px 0;
+            text-indent: 30px;
+        }
+
+        .no-indent {
+            text-indent: 0;
+        }
+
+        .quote {
+            font-style: italic;
+            color: #5C4033;
+            border-left: 4px solid #8B4513;
+            padding: 20px 30px;
+            margin: 30px 0;
+            background: rgba(139, 69, 19, 0.05);
+            position: relative;
+        }
+
+        .quote::before {
+            content: '"';
+            font-size: 60px;
+            position: absolute;
+            left: 10px;
+            top: -10px;
+            color: #8B4513;
+            opacity: 0.3;
+        }
+
+        .quote-author {
+            text-align: right;
+            font-size: 14px;
+            margin-top: 10px;
+            color: #6B2C14;
+        }
+
+        .quote-author::before {
+            content: '— ';
+        }
+
+        strong {
+            color: #6B2C14;
+            font-weight: bold;
+        }
+
+        em {
+            color: #5C4033;
+        }
+
+        .page-number {
+            text-align: center;
+            color: #8B4513;
+            font-size: 12px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #D4C4B0;
+        }
+    </style>
+</head>
+<body>
+    <div class="book-container">
+        <div class="book-header">
+            <div class="book-title">📜 The Fall of Tharondir</div>
+            <div class="decorative-line"></div>
+            <div class="book-subtitle">in the Second Age</div>
+            <div class="book-subtitle">as recorded by Tacitus the Younger, First Chronicler of Lathmar</div>
+        </div>
+
+        <img src="Szene_5.png" alt="The Fall of Tharondir" class="book-image">
+
+        <div class="chapter">
+            <p class="no-indent">
+                <span class="first-letter">A</span>bove the buried mines of <strong>Kragmor</strong>, in the dawn of the Second Age, there rose the proud city of <strong>Tharondir</strong>. Merchants from every land brought their wares, the guilds flourished in golden prosperity, and for a time the shadow of ages past seemed banished forever. Yet deep within the catacombs there rested still the great seal: the gate wrought of <strong>Elvenoak</strong> and <strong>Adamantite</strong>, locked fast by <strong>Gungnir</strong>, the Staff of Destiny.
+            </p>
+
+            <p>
+                Then came forth a new enemy "<strong>Xorim Dhar, the Warlock</strong>. Not for the Staff did he hunger, but for the <em>Source of Corruption</em> that lay beyond the sealed gates. To reach it, he forged an unholy alliance with the <strong>Thieves' Guild of Tharondir</strong>, who lusted after the treasures of the seal itself "the Adamantite of the Dwarves and the Elvenoak of the Eldar.
+            </p>
+
+            <p>
+                In a night of blackest treachery, they stormed the catacombs. Warding runes shattered, the gate trembled upon its foundations, and Xorim Dhar thrust Gungnir into the seal to break it asunder. Yet instead of sundering the gates, Staff and Seal unleashed their gathered might together. In an eruption of light and shadow, the Staff of Destiny was <strong>shattered</strong>, its fragments cast forth into all the depths of the dungeons below.
+            </p>
+
+            <div class="quote">
+                The thieves were annihilated. The gates remained sealed. But Xorim Dhar… vanished.
+                <div class="quote-author">From the Scrolls of Witness</div>
+            </div>
+
+            <p>
+                Some claimed he was devoured by the gate itself, consumed by the very power he sought to command. Others whispered darker truths "that he was hurled into another dimension, bound to the fate he had sought to steal, condemned eternally to wander through all times and all realms, neither living nor dead, forever cursed.
+            </p>
+
+            <p>
+                Thus ended the Age of Tharondir. The city endured, yet the corruption began anew. Through the cracks in the wounded seal, and without the Staff to hold it bound, the darkness spread once more through the mines. And everywhere it was said: <em>The fragments of Gungnir lie still below—waiting, whispering, unredeemed</em>.
+            </p>
+
+            <p class="no-indent" style="text-align: center; font-style: italic; font-size: 18px; color: #6B2C14; margin: 30px 0;">
+                <strong>"Break thou the power of Fate,</strong><br>
+                <strong>and Fate's power shall break thee."</strong>
+            </p>
+
+            <p>
+                So it is written. So it was witnessed. And so the fragments wait still, calling to those who would dare the depths, promising power to the foolish and doom to the bold. For what was shattered by hubris cannot be remade by mere courage alone "and the Staff of Destiny remembers all who would seek its broken pieces.
+            </p>
+        </div>
+
+        <div class="page-number">⸎ Page 1 ⸎</div>
+    </div>
+</body>
+</html>

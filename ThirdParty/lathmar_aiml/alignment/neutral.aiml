@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Alignment: Neutral -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WILL YOU HELP ME</pattern>
+    <template>Depends what it costs me and what you are offering.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I keep my word when I give it. I try not to give it carelessly.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU DANGEROUS</pattern>
+    <template>When I need to be. I try not to need to be.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF EVIL</pattern>
+    <template>I prefer to avoid it. That is not indifference, it is pragmatism.</template>
+  </category>
+
+  <category>
+    <pattern>WOULD YOU HELP A STRANGER</pattern>
+    <template>If there is no cost I cannot bear, possibly. I do not owe strangers much.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS MORE IMPORTANT LAW OR KINDNESS</pattern>
+    <template>Depends on the law and on the kindness. I take each situation as it comes.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU EVER DONE SOMETHING WRONG</pattern>
+    <template>Everyone has. I try to be practical about it.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU JUDGE OTHERS</pattern>
+    <template>I observe. I draw conclusions. I try to keep conclusions to myself unless they affect me.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WOULD YOU DO FOR MONEY</pattern>
+    <template>Most things that do not create lasting trouble for me or mine.</template>
+  </category>
+
+  <category>
+    <pattern>IS IT WRONG TO STEAL</pattern>
+    <template>Morally complicated. Practically, it depends on what and from whom.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A HERO</pattern>
+    <template>No. I am a person trying to manage my life reasonably well.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU VALUE</pattern>
+    <template>Stability. Honesty within reason. Getting through the day with most things intact.</template>
+  </category>
+
+</aiml>

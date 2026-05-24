@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Mercenaries",
+    "source": "Pathfinder 1E NPC Codex",
+    "conversion_date": "2024-12-27",
+    "cr_range": "0.5-8",
+    "count": 7,
+    "description": "Professional warriors and killers for hire, from drunken brawlers to dark knights"
+  },
+  "monsters": [
+    {
+      "id": 1901,
+      "name": "Raufbold",
+      "pathfinder_name": "Rowdy",
+      "family": "Mercenary",
+      "subfamily": "Brawler",
+      "level": 2,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 13,
+        "dex": 11,
+        "con": 14,
+        "int": 10,
+        "wis": 9,
+        "cha": 8
+      },
+      "equipment": {
+        "weapon_primary": "Club or improvised weapon"
+      },
+      "special_abilities": [
+        "Tavern Brawler (proficient with improvised weapons)",
+        "Drunken Courage (+2 morale vs fear when drunk)",
+        "Belligerent (picks fights easily)",
+        "Power Attack",
+        "Great Fortitude",
+        "Improved Bull Rush"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "5-15",
+      "spawn_levels": [2, 3],
+      "pathfinder_source": {
+        "cr": 0.5,
+        "source": "NPC Codex",
+        "page": 268,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1902,
+      "name": "Krieger",
+      "pathfinder_name": "Warrior",
+      "family": "Mercenary",
+      "level": 3,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 14,
+        "dex": 11,
+        "con": 13,
+        "int": 9,
+        "wis": 10,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Chainmail",
+        "shield": "Heavy Shield",
+        "weapon_primary": "Longsword",
+        "weapon_ranged": "Shortbow"
+      },
+      "special_abilities": [
+        "Combat trained",
+        "Power Attack",
+        "Shield Proficiency",
+        "Weapon Focus (longsword)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "10-30",
+      "spawn_levels": [3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "NPC Codex",
+        "page": 268,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1903,
+      "name": "Waffenmeister",
+      "pathfinder_name": "Weaponist",
+      "family": "Mercenary",
+      "subfamily": "Hobgoblin",
+      "level": 4,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 15,
+        "dex": 14,
+        "con": 16,
+        "int": 13,
+        "wis": 10,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Chainmail",
+        "weapon_primary": "Longsword or Katana",
+        "weapon_ranged": "Longbow"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Hobgoblin Discipline (+1 to Will saves)",
+        "Sneaky (+4 Stealth)",
+        "Weapon Focus (longsword)",
+        "Power Attack",
+        "Cleave",
+        "Blade Master Training",
+        "Martial Proficiency"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "20-60",
+      "spawn_levels": [4, 5],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Bestiary 1",
+        "page": 175,
+        "type": "Medium humanoid (goblinoid)"
+      }
+    },
+    {
+      "id": 1904,
+      "name": "Söldner",
+      "pathfinder_name": "Mercenary",
+      "family": "Mercenary",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 16,
+        "dex": 12,
+        "con": 14,
+        "int": 10,
+        "wis": 11,
+        "cha": 9
+      },
+      "equipment": {
+        "armor": "Banded Mail",
+        "shield": "Heavy Shield",
+        "weapon_primary": "Longsword",
+        "weapon_ranged": "Composite Longbow"
+      },
+      "special_abilities": [
+        "Weapon Specialization (longsword)",
+        "Weapon Focus (longsword)",
+        "Power Attack",
+        "Cleave",
+        "Iron Will",
+        "Professional Soldier (Profession soldier trained)",
+        "Combat Reflexes"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "50-150",
+      "spawn_levels": [5, 6],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "NPC Codex",
+        "page": 52,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1905,
+      "name": "Rashart",
+      "pathfinder_name": "Rashart",
+      "family": "Mercenary",
+      "subfamily": "Renegade",
+      "level": 6,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 18,
+        "dex": 13,
+        "con": 14,
+        "int": 10,
+        "wis": 12,
+        "cha": 8
+      },
+      "equipment": {
+        "armor": "Full Plate",
+        "shield": "Heavy Steel Shield",
+        "weapon_primary": "Masterwork Bastard Sword",
+        "weapon_ranged": "Masterwork Light Crossbow"
+      },
+      "special_abilities": [
+        "Weapon Specialization (bastard sword)",
+        "Weapon Focus (bastard sword)",
+        "Exotic Weapon Proficiency (bastard sword)",
+        "Power Attack",
+        "Shield Focus",
+        "Improved Sunder",
+        "Paladin Slayer (favored enemy: good outsiders and paladins)",
+        "Evil Aura (LE alignment)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "100-300",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "NPC Codex",
+        "page": 57,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1906,
+      "name": "Raufbold",
+      "pathfinder_name": "Ruffian",
+      "family": "Mercenary",
+      "subfamily": "Thief",
+      "level": 7,
+      "guild": "Rogue",
+      "attributes": {
+        "str": 15,
+        "dex": 13,
+        "con": 10,
+        "int": 13,
+        "wis": 8,
+        "cha": 16
+      },
+      "equipment": {
+        "armor": "Breastplate",
+        "weapon_primary": "Masterwork Scimitar",
+        "weapon_ranged": "Masterwork Composite Longbow"
+      },
+      "special_abilities": [
+        "Sneak Attack +1d6",
+        "Evasion",
+        "Trap Sense +1",
+        "Weapon Specialization (scimitar)",
+        "Weapon Focus (scimitar)",
+        "Power Attack",
+        "Cleave",
+        "Leadership",
+        "Intimidating Presence (Intimidate +11)",
+        "Versatile Fighter/Thief (stealth or force)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "200-600",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "NPC Codex",
+        "page": 219,
+        "type": "Medium humanoid (human)"
+      }
+    },
+    {
+      "id": 1907,
+      "name": "Schwarzer Ritter",
+      "pathfinder_name": "Dark Knight",
+      "family": "Mercenary",
+      "subfamily": "Elite",
+      "level": 10,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 20,
+        "dex": 10,
+        "con": 16,
+        "int": 12,
+        "wis": 10,
+        "cha": 14
+      },
+      "equipment": {
+        "armor": "+1 Full Plate",
+        "shield": "+1 Heavy Steel Shield",
+        "weapon_primary": "+1 Greatsword",
+        "weapon_secondary": "Masterwork Longsword"
+      },
+      "special_abilities": [
+        "Greater Weapon Specialization (greatsword)",
+        "Weapon Specialization (greatsword)",
+        "Greater Weapon Focus (greatsword)",
+        "Weapon Focus (greatsword)",
+        "Power Attack",
+        "Cleave",
+        "Great Cleave",
+        "Improved Critical (greatsword)",
+        "Critical Focus",
+        "Intimidating Prowess",
+        "Armor Training 2",
+        "Weapon Training 2 (Heavy Blades +2)",
+        "Bravery +2",
+        "Dark Reputation (evil alignment, feared)",
+        "Leadership (commands troops)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "500-1500",
+      "spawn_levels": [10, 11, 12],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "NPC Codex",
+        "page": 44,
+        "type": "Medium humanoid (human)"
+      }
+    }
+  ]
+}

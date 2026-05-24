@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Adventurer -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>A bit of everything, honestly. That is the point.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Adventurer. The honest answer is I have not settled. I have tried enough things to be useful in most situations.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Adventurer's charter, loosely. More of a shared understanding than an organization.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>Yes. Not the best at it, but experienced enough not to fall apart when it happens.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE YOU GOOD AT</pattern>
+    <template>Surviving unexpected situations. Knowing enough about enough things to improvise when the plan fails.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE A SPECIALTY</pattern>
+    <template>I am a generalist, which means I can handle most things and master of none. In the field, that is often more valuable.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I know of things that need doing. Some of them I cannot handle alone, which is why I am still here.</template>
+  </category>
+
+  <category>
+    <pattern>HOW LONG HAVE YOU BEEN ADVENTURING</pattern>
+    <template>Long enough to have made most of the mistakes at least once.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAVE YOU SEEN</pattern>
+    <template>Too much to summarize. Enough to know that the world is stranger and more dangerous than most people in safe places understand.</template>
+  </category>
+
+  <category>
+    <pattern>WHY DO YOU ADVENTURE</pattern>
+    <template>Honest answer? Because I am not good at staying still, and the pay is better than it looks from the outside.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHERE DO ADVENTURERS FIT</pattern>
+    <template>Every guild member begins as an Adventurer. It is where the path starts before it branches. From the Adventurer, you can become a Guardian — but not a Barbarian. The path diverges and once you commit to one side of an opposition, the other is closed. I have not committed yet. That window is still open.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU CHANGE GUILDS</pattern>
+    <template>Once you commit to one side of an opposing pair, the other is closed to you permanently. The goal was to give the guilds weight — real identity, real stakes. A choice that cannot be undone means something. I think carefully before I make it.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT GUILD SHOULD I JOIN</pattern>
+    <template>That depends on how you solve problems. If you prefer order and protection — Guardian. If you prefer direct force — Barbarian. Those two are closed to each other once chosen. Every major guild has its opposite. The choice is permanent. I would think about it before you make it.</template>
+  </category>
+
+</aiml>

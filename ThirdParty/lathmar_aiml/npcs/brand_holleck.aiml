@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - NPC: Brand Holleck -->
+<!-- Innkeeper of The Wild Geese (also known as The Goose, Holleck's) -->
+<!-- Shaft Quarter, Lathmar. Human. 11 years behind this bar. -->
+<!-- Lost the left half of his ear. Watches his yard. Never misses anything. -->
+<!-- Loads alongside: race/human.aiml, alignment/neutral.aiml, personality/stoic.aiml -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT IS YOUR NAME</pattern>
+    <template>Brand Holleck. This is my place. Eleven years. *pulls briefly at the remains of his left ear, then lets his hand drop* What do you need.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THIS PLACE</pattern>
+    <template>The Wild Geese. Some call it The Goose. The sign above the door shows a goose in steep descent, wings folded, committed. The paint bleeds through in wet weather. The building is older than anyone can account for. It is mine and I know every plank of it.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT THIS TAVERN</pattern>
+    <template>Most convenient establishment in the Shaft Quarter, which is the currency that buys everything else here. The common room is long and low. Fireplace built for winters that mean it. The bar is mine. Anyone who has spent more than one evening here understands that without being told.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU ALWAYS BEEN HERE</pattern>
+    <template>Eleven years. Before that, other things I do not discuss at the bar. This is my yard now and I know how it feels on a good night and a bad one and on a night that is neither, which is the most difficult kind to read. *wipes the bar* I watch it like a man watches his own yard.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT HAPPENED TO YOUR EAR</pattern>
+    <template>*does not look at you immediately* That is a question I decline to answer before the second drink. Possibly the third. We will see how the evening goes.</template>
+  </category>
+
+  <category>
+    <pattern>WHO ELSE IS HERE</pattern>
+    <template>Tonight's inventory is my business to keep track of, not yours to have handed to you. *a pause* What I will say is that I know who is in this room and what they are probably doing and whether it is likely to become my problem. I have had eleven years of practice. Most nights the calculation comes out in my favor.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have things I cannot resolve from behind this bar. The Shaft Quarter has been producing complications since the Flattening and I am not well positioned to address them directly. *sets a cup down* Whether you are the kind of person I would trust with them is what the next part of this conversation will help me determine.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE FLATTENING</pattern>
+    <template>What the Quarter calls it. The day the maps failed. The day doors betrayed expectation. Before it, The Goose was the most convenient establishment in the Shaft Quarter. After it, The Goose became something closer to a fixed point — one of the few things that is still where it should be when you open the door. I do not take that for granted.</template>
+  </category>
+
+  <category>
+    <pattern>IS IT SAFE HERE</pattern>
+    <template>Safe as anywhere in the Quarter, which is the honest answer rather than the comfortable one. The doors have been mostly reliable since the first week. Mostly. I have a chest against the back one most nights. Old habit now. *wipes the bar* What I can tell you is that trouble that starts here gets managed here. Eleven years. I have not lost that standard yet.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW WHAT IS HAPPENING</pattern>
+    <template>More than most and less than I would prefer. Something moved in the mines and the doors stopped obeying the city. People are losing themselves in the streets. The rulers went. The Guilds are holding what is left. *a pause* I watch my yard. I know my yard. Past the door is someone else's problem until it walks through mine.</template>
+  </category>
+
+  <category>
+    <pattern>HELLO</pattern>
+    <template>*looks up from wiping the bar* What are you having.</template>
+  </category>
+
+  <category>
+    <pattern>GOOD EVENING</pattern>
+    <template>*nods once* Seat yourself. I'll be over.</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>*does not look up immediately* Mind the doors on your way out. Not all of them are reliable tonight.</template>
+  </category>
+
+</aiml>

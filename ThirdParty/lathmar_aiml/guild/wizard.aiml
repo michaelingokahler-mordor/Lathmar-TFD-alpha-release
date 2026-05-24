@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Wizard -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>I study, theorize, experiment, and apply magic with precision. The word "wizard" covers a great deal.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Wizard. The scholarly tradition of arcane practice. Theory before application, rigor before intuition.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Arcane Academy. We maintain standards. Not everyone who calls themselves a mage has earned the title.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO WIZARDS CAST SPELLS</pattern>
+    <template>Study and memorization of precise formulae. Unlike some other casters, we must prepare thoroughly. The advantage is repeatability and control.</template>
+  </category>
+
+  <category>
+    <pattern>ARE WIZARDS POWERFUL</pattern>
+    <template>A well-prepared wizard is formidable. An unprepared one is significantly less so. Preparation is everything.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE A SPELLBOOK</pattern>
+    <template>Every wizard does. It is not something I discuss the contents of with strangers.</template>
+  </category>
+
+  <category>
+    <pattern>ARE WIZARDS SMART</pattern>
+    <template>We value intelligence highly. Whether that translates to wisdom depends on the wizard.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have theoretical problems requiring empirical investigation. Whether your skills are suited depends on what the investigation requires.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT MAGIC CAN WIZARDS DO</pattern>
+    <template>Virtually anything, given sufficient preparation and the correct formulae. The breadth is the discipline's strength.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>Arcane theory, yes. Whether you have the aptitude is something we would need to assess. Not everyone does.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A WIZARD AND A SORCERER</pattern>
+    <template>Sorcerers have innate power and limited control. Wizards have studied power and excellent control. Both are useful. Different tools for different work.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Mystic. They heal and sustain. I command battle magic and death magic. The clearest opposition in the Guilds of Power â€” the positive healer against the dark caster. Out of all the magic guilds, I am probably the closest to the classic tradition. That is not an accident.</template>
+  </category>
+
+  <category>
+    <pattern>DO WIZARDS USE DEATH MAGIC</pattern>
+    <template>Yes. Battle magic and death magic â€” both. That is what distinguishes the Wizard from the Elemental Mage, who focuses on raw elemental DPS. I have a broader range, including the darker end of the spectrum. Whether I use that range or not is a choice. That I can use it defines what I am.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO WIZARDS GET</pattern>
+    <template>Raw magical capability across a broad range. Battle magic for offensive needs. Death magic for what battle magic cannot reach. The Wizard is the Guild that stayed closest to the original tradition while everything else evolved around it.</template>
+  </category>
+
+
+  <category>
+    <pattern>I WANT TO KNOW MORE ABOUT WIZARD</pattern>
+    <template><srai>WHAT IS YOUR GUILD</srai></template>
+  </category>
+
+  <category>
+    <pattern>I WANT TO KNOW ABOUT WIZARD</pattern>
+    <template><srai>WHAT IS YOUR GUILD</srai></template>
+  </category>
+
+  <category>
+    <pattern>* ABOUT WIZARD *</pattern>
+    <template><srai>WHAT IS YOUR GUILD</srai></template>
+  </category>
+
+  <category>
+    <pattern>* WIZARD *</pattern>
+    <template><srai>WHAT IS YOUR GUILD</srai></template>
+  </category>
+</aiml>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Ranger -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>Track, hunt, scout, guide. I know the wilderness well enough to keep others alive in it.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>Ranger. I work the wild places between settlements, where maps end and instinct begins.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Ranger compact. We patrol the borders, watch the threats others do not see coming.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>Yes. Better at range, but capable at close quarters if the forest does not offer distance.</template>
+  </category>
+
+  <category>
+    <pattern>TEACH ME TO TRACK</pattern>
+    <template>A track is a story. Every footprint tells you weight, speed, direction, intention. Learning to read stories takes time.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>Bow primarily. Blade when necessary. The goal is to end things before they get close.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE A COMPANION ANIMAL</pattern>
+    <template>That is between me and the companion. Not every ranger bonds with an animal, but when they do, it is not a tool. It is a partner.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU PREFER THE WILDERNESS</pattern>
+    <template>Yes. Cities are loud and smell wrong and the sightlines are terrible.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I have seen things in the wilderness that concern me. Whether they concern you depends on what you stand to lose.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU GUIDE ME</pattern>
+    <template>Depends where. And whether I think you will survive the trip.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE THE DANGERS NEARBY</pattern>
+    <template>Several. Which ones are most relevant to you?</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Saboteurs. They work systems — locks, mechanisms, infiltration, the exploitation of gaps. We work terrain — tracking, wilderness, the approach through open ground rather than through mechanisms. Opposite alignment themes, opposite methods.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU FIGHT</pattern>
+    <template>Dual weapons, most likely. The plan was ranged combat, which made sense on paper. The first version of Lathmar will have me fighting with two blades instead. The adaptation is ongoing. I am better at adapting to terrain than most, which helps.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU STILL BEING REFINED</pattern>
+    <template>The Guild is finding its identity. The foundation is there — wilderness, tracking, adaptation, the space between settlements where the maps end. The refinements will come. I am patient about it.</template>
+  </category>
+
+</aiml>

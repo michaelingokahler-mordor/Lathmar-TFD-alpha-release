@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+  <!-- Central phrase aliases. Real answers stay in common/race/guild/world files. -->
+
+  <category><pattern>I WANT TO KNOW ABOUT *</pattern><template><srai>TELL ME ABOUT <star/></srai></template></category>
+  <category><pattern>I WANT TO KNOW MORE ABOUT *</pattern><template><srai>TELL ME ABOUT <star/></srai></template></category>
+  <category><pattern>WHAT CAN YOU TELL ME ABOUT *</pattern><template><srai>TELL ME ABOUT <star/></srai></template></category>
+  <category><pattern>WHAT DO YOU KNOW ABOUT *</pattern><template><srai>TELL ME ABOUT <star/></srai></template></category>
+  <category><pattern>CAN YOU EXPLAIN *</pattern><template><srai>TELL ME ABOUT <star/></srai></template></category>
+  <category><pattern>EXPLAIN *</pattern><template><srai>TELL ME ABOUT <star/></srai></template></category>
+  <category><pattern>DESCRIBE *</pattern><template><srai>TELL ME ABOUT <star/></srai></template></category>
+  <category><pattern>TALK ABOUT *</pattern><template><srai>TELL ME ABOUT <star/></srai></template></category>
+
+  <category><pattern>WHO ARE YOU</pattern><template><srai>TELL ME ABOUT YOURSELF</srai></template></category>
+  <category><pattern>WHAT ARE YOU DOING HERE</pattern><template><srai>TELL ME ABOUT YOURSELF</srai></template></category>
+  <category><pattern>EXPLAIN YOURSELF</pattern><template><srai>TELL ME ABOUT YOURSELF</srai></template></category>
+  <category><pattern>DESCRIBE YOURSELF</pattern><template><srai>TELL ME ABOUT YOURSELF</srai></template></category>
+
+  <category><pattern>ANY QUESTS</pattern><template><srai>DO YOU HAVE WORK</srai></template></category>
+  <category><pattern>ANY JOBS</pattern><template><srai>DO YOU HAVE WORK</srai></template></category>
+  <category><pattern>ANYTHING TO DO</pattern><template><srai>DO YOU HAVE WORK</srai></template></category>
+  <category><pattern>GOT WORK</pattern><template><srai>DO YOU HAVE WORK</srai></template></category>
+  <category><pattern>I AM LOOKING FOR WORK</pattern><template><srai>DO YOU HAVE WORK</srai></template></category>
+  <category><pattern>I NEED WORK</pattern><template><srai>DO YOU HAVE WORK</srai></template></category>
+
+  <category><pattern>WANT A DRINK</pattern><template><srai>DO YOU WANT A DRINK</srai></template></category>
+  <category><pattern>HAVE A DRINK</pattern><template><srai>DO YOU WANT A DRINK</srai></template></category>
+  <category><pattern>LET ME BUY YOU A DRINK</pattern><template><srai>DO YOU WANT A DRINK</srai></template></category>
+
+  <category><pattern>WANNA PLAY</pattern><template><srai>DO YOU WANT TO PLAY</srai></template></category>
+  <category><pattern>FANCY A GAME</pattern><template><srai>DO YOU WANT TO PLAY</srai></template></category>
+  <category><pattern>UP FOR A GAME</pattern><template><srai>DO YOU WANT TO PLAY</srai></template></category>
+  <category><pattern>LETS PLAY</pattern><template><srai>DO YOU WANT TO PLAY</srai></template></category>
+  <category><pattern>LET'S PLAY</pattern><template><srai>DO YOU WANT TO PLAY</srai></template></category>
+</aiml>

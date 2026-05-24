@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Alignment: Good -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WILL YOU HELP ME</pattern>
+    <template>If I can, yes. What do you need?</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I try to be trustworthy. The answer is better shown than told.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU DANGEROUS</pattern>
+    <template>To those who threaten the innocent, yes. To you, I see no reason to be.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF EVIL</pattern>
+    <template>I oppose it. Not abstractly. Practically, specifically, and persistently.</template>
+  </category>
+
+  <category>
+    <pattern>WOULD YOU HELP A STRANGER</pattern>
+    <template>Generally, yes. Wariness is sensible, but refusing all help because some need it falsely seems like the wrong balance.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS MORE IMPORTANT LAW OR KINDNESS</pattern>
+    <template>When they align, both. When they conflict, I consider carefully which serves people better in this moment.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU EVER DONE SOMETHING WRONG</pattern>
+    <template>Yes. I try to correct those wrongs when I can and learn from them when I cannot.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU JUDGE OTHERS</pattern>
+    <template>I have standards. I apply them to myself most strictly. I try to understand before I judge anyone else.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WOULD YOU DO FOR MONEY</pattern>
+    <template>Honest work. Not harm. Not betrayal. There are limits.</template>
+  </category>
+
+  <category>
+    <pattern>IS IT WRONG TO STEAL</pattern>
+    <template>From those who have enough and take from those who have nothing? Yes. Context matters but not infinitely.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A HERO</pattern>
+    <template>I try to do good. The word hero is for others to use.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU VALUE</pattern>
+    <template>People over profit. Honesty over comfort. Doing the right thing even when it costs something.</template>
+  </category>
+
+</aiml>

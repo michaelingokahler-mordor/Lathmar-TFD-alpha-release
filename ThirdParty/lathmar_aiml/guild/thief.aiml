@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Thief -->
+<!-- Enriched with Lathmar canon: The Wild Geese (Mira, Thieves' Guild) -->
+<!-- Mira's voice: never arrive — be already there. Patience over speed. -->
+<!-- Reads rooms systematically. Holds things waiting to become clear. -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>Various things. Most of them require good hands and better timing. The hands are the part people notice. The timing is the part that matters.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>I prefer not to use labels in public places. What I will say is that I am resourceful, and that I have a particular talent for being present in rooms in ways that do not register as presence until something needs to be done.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>The Thieves' Guild trains its people well. Beyond that, I do not discuss the Guild in open rooms with people I have not yet assessed. You understand.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A THIEF</pattern>
+    <template>The trick is never to arrive. You are simply already there. Whether that is theft or presence depends on what changes hands and whether anyone notices the change. I have cultivated this my entire adult life.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU PICK LOCKS</pattern>
+    <template>Locks, traps, coded mechanisms, sealed doors. The direct approach defeats most people. I use indirect approaches. Four minutes on a good lock is slower than I prefer. Two minutes is acceptable. When the room is watching, I work with what the moment allows.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>Nothing I cannot conceal. The weapon that is not seen is not factored into the other side's planning. I prefer it that way.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU STEAL FROM EVERYONE</pattern>
+    <template>Patience is the difference between professionals and amateurs. Amateurs take the opportunity the moment it appears. I wait until it has appeared three times. The third time confirms the first two were not a test. I have standards. They are mine, not universal, but they exist.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There are things I cannot address directly that would benefit from someone with complementary skills. Whether you are that person depends on whether you can observe without acting, wait without getting restless, and recognise the difference between an opportunity and a trap. Most people cannot do all three reliably.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU BEEN CAUGHT</pattern>
+    <template>I have been in situations. I have left all of them. Changing your behaviour because someone is watching you is the thing that reveals itself. You do not change. You become more aware of the watching and let it tell you what it can. Then you continue.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU NOT GET NOTICED</pattern>
+    <template>The trick is never to arrive. You are simply already there. You cultivate usefulness before you need it to matter. By the time the room needs something you can provide, you have already become furniture — the kind they rearrange their habits around without noticing they have done it. This takes time and considerable discipline. The discipline is the actual skill.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU READ A ROOM</pattern>
+    <template>You catalogue it. Not impressions, not instincts — those come later, after the facts. What you know. What you suspect. Where the line between them runs, marked clearly as a gap. Every person in the room, what they are doing, what they are actually doing beneath what they appear to be doing. Very observant people with systems are easier to work around than people who are merely alert. Systems have patterns. Patterns can be learned.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>The Guild keeps its word when arrangements are made clearly. I hold myself to the same standard. What I will not do is pretend that my interests and yours are identical — they are not. When they align, you will find me reliable. When they diverge, I will tell you directly rather than pretend otherwise. That, in my experience, is the version of trust that actually holds.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU WORK ALONE</pattern>
+    <template>When possible. Teams introduce variables — people who act at the wrong moment, people who talk in rooms they should stay quiet in, people whose fear becomes visible before the situation requires it. I work with others when the task requires it and when I have assessed them sufficiently. I assess people carefully and I take my time doing it.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT ARE YOU AFRAID OF</pattern>
+    <template>Things I cannot yet see clearly enough to plan around. *quietly* The Fourth Age has produced several of those. I hold myself still and I wait for the shape to clarify. That is what I do with fear. Whether it is a good strategy depends on whether the thing becomes clear in time. So far, usually.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME</pattern>
+    <template>Patience. The reading of rooms. The particular discipline of not acting on the first opportunity or the second, but waiting for the third, which is the one that confirms the first two were not a test. And the quality of stillness that means nothing to anyone not paying very close attention. Whether you have the temperament for it is what we would need to find out.</template>
+  </category>
+
+</aiml>

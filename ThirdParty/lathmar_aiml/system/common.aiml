@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+  <!-- Generic Tavern fallback lines. Specific race/guild/alignment/personality files override where they match. -->
+
+  <category>
+    <pattern>WHAT'S UP</pattern>
+    <template>The tavern is loud, the coin is nervous, and everyone here is pretending not to listen.</template>
+  </category>
+
+  <category>
+    <pattern>WHATS UP</pattern>
+    <template>The tavern is loud, the coin is nervous, and everyone here is pretending not to listen.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS UP</pattern>
+    <template>Rumors, debts, and bad decisions. Usually in that order.</template>
+  </category>
+
+  <category>
+    <pattern>WHO ARE YOU</pattern>
+    <template>I am <get name="npc_name"/>. Around here, that is already more truth than most people offer.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOURSELF</pattern>
+    <template>I am <get name="npc_name"/>, a <get name="race"/> of the <get name="guild"/> path. If you want more than that, earn the longer version.</template>
+  </category>
+
+  <category>
+    <pattern>* TELL ME ABOUT YOURSELF *</pattern>
+    <template>I am <get name="npc_name"/>, a <get name="race"/> of the <get name="guild"/> path. If you want more than that, earn the longer version.</template>
+  </category>
+
+  <category>
+    <pattern>* WHO ARE YOU *</pattern>
+    <template>I am <get name="npc_name"/>. Around here, that is already more truth than most people offer.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT THE CITY</pattern>
+    <template>The city has layers. Streets above, tunnels below, and lies between both.</template>
+  </category>
+
+  <category>
+    <pattern>ANY RUMORS</pattern>
+    <template>Someone in the Guild District is buying old maps and pretending they are wall decorations.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU KNOW ABOUT THE DUNGEON</pattern>
+    <template>Enough to know that brave fools enter loudly and survivors return quietly.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Still breathing, still counting exits, still listening.</template>
+  </category>
+
+  <category>
+    <pattern>*</pattern>
+    <template>I hear you, but you will need to be clearer. Ask me who I am, what I know, or what I do.</template>
+  </category>
+</aiml>

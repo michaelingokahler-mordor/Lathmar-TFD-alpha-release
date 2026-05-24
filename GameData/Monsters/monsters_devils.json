@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Devils",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "1-2",
+    "count": 2,
+    "description": "Lawful evil outsiders from Hell"
+  },
+  "monsters": [
+    {
+      "id": 501,
+      "name": "Lemure",
+      "pathfinder_name": "Lemure",
+      "family": "Devil",
+      "subfamily": "Lesser Devil",
+      "level": 3,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 13,
+        "dex": 10,
+        "con": 13,
+        "int": 10,
+        "wis": 11,
+        "cha": 10
+      },
+      "equipment": {
+        "weapon_primary": "Claws (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "See in Darkness",
+        "DR 5/good or silver",
+        "Immunity to Fire and Poison",
+        "Immunity to Mind-Affecting Effects",
+        "Resistance to Acid 10, Cold 10",
+        "Mindless (no Intelligence-based skills)"
+      ],
+      "ai_tactics": "mindless",
+      "loot_gold": "5-15",
+      "spawn_levels": [3, 4, 5],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 76,
+        "type": "Medium outsider (devil, evil, extraplanar, lawful)"
+      }
+    },
+    {
+      "id": 502,
+      "name": "Imp",
+      "pathfinder_name": "Imp",
+      "family": "Devil",
+      "subfamily": "Lesser Devil",
+      "level": 4,
+      "guild": "Thief",
+      "attributes": {
+        "str": 10,
+        "dex": 17,
+        "con": 13,
+        "int": 13,
+        "wis": 12,
+        "cha": 14
+      },
+      "equipment": {
+        "weapon_primary": "Sting (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "See in Darkness",
+        "DR 5/good or silver",
+        "Immunity to Fire and Poison",
+        "Resistance to Acid 10, Cold 10",
+        "Fast Healing 2",
+        "Poison (Dexterity damage 1d4, DC 13)",
+        "Change Shape (boar, giant spider, rat, raven)",
+        "Invisibility (at will)",
+        "Detect Good, Detect Magic (at will)"
+      ],
+      "ai_tactics": "caster",
+      "loot_gold": "10-30",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 2,
+        "source": "Bestiary 1",
+        "page": 78,
+        "type": "Tiny outsider (devil, evil, extraplanar, lawful)"
+      }
+    }
+  ]
+}

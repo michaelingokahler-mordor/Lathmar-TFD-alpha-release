@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Plants",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "3-8",
+    "count": 5,
+    "description": "Animate plant creatures with unusual abilities and immunities to mental effects"
+  },
+  "monsters": [
+    {
+      "id": 1501,
+      "name": "Attentäterrebe",
+      "pathfinder_name": "Assassin Vine",
+      "family": "Plant",
+      "level": 5,
+      "guild": "Thief",
+      "attributes": {
+        "str": 20,
+        "dex": 10,
+        "con": 16,
+        "int": 1,
+        "wis": 13,
+        "cha": 9
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Blindsight 30ft",
+        "Camouflage (Perception DC 20 to notice)",
+        "Constrict (1d6+7)",
+        "Entangle (60ft radius, at will)",
+        "Grab",
+        "Immunity to electricity",
+        "Plant Traits (immune to mind-affecting, paralysis, poison, polymorph, sleep, stun)",
+        "Large Size (20ft long vine)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "0",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 22,
+        "type": "Large plant"
+      }
+    },
+    {
+      "id": 1502,
+      "name": "Violetter Pilz",
+      "pathfinder_name": "Violet Fungus",
+      "family": "Plant",
+      "subfamily": "Fungus",
+      "level": 5,
+      "guild": "Warrior",
+      "attributes": {
+        "str": 12,
+        "dex": 8,
+        "con": 16,
+        "int": 1,
+        "wis": 11,
+        "cha": 9
+      },
+      "equipment": {
+        "weapon_primary": "Tentacles (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "4 Tentacle Attacks (1d4+1 plus rot)",
+        "Rot (DC 15 Fort, 1d4 Str and Con damage)",
+        "Plant Traits (immune to mind-affecting, paralysis, poison, polymorph, sleep, stun)",
+        "Stationary (does not move)",
+        "Medium Size (4ft tall mushroom)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "0",
+      "spawn_levels": [5, 6, 7],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 113,
+        "type": "Medium plant"
+      }
+    },
+    {
+      "id": 1503,
+      "name": "Schlurfender Hügel",
+      "pathfinder_name": "Shambling Mound",
+      "family": "Plant",
+      "level": 7,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 21,
+        "dex": 10,
+        "con": 17,
+        "int": 7,
+        "wis": 10,
+        "cha": 9
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Low-Light Vision",
+        "2 Slam Attacks (2d6+5)",
+        "Constrict (2d6+7)",
+        "Grab",
+        "Electric Fortitude (heals from electricity damage)",
+        "Immunity to electricity",
+        "Plant Traits (immune to mind-affecting, paralysis, poison, polymorph, sleep, stun)",
+        "Resistance to fire 10, cold 10",
+        "Large Size (8ft tall, mound of vegetation)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0-10",
+      "spawn_levels": [7, 8, 9],
+      "pathfinder_source": {
+        "cr": 5,
+        "source": "Bestiary 1",
+        "page": 246,
+        "type": "Large plant"
+      }
+    },
+    {
+      "id": 1504,
+      "name": "Tendriculos",
+      "pathfinder_name": "Tendriculos",
+      "family": "Plant",
+      "level": 8,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 24,
+        "dex": 9,
+        "con": 18,
+        "int": 3,
+        "wis": 8,
+        "cha": 3
+      },
+      "equipment": {
+        "weapon_primary": "Bite + Tentacles (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Bite (2d8+7)",
+        "2 Tentacle Attacks (1d6+7 plus grab)",
+        "Paralysis (3d6 rounds, DC 20 Fort)",
+        "Swallow Whole (2d8+7 acid plus paralysis)",
+        "Regeneration 10 (bludgeoning or fire)",
+        "Plant Traits (immune to mind-affecting, paralysis, poison, polymorph, sleep, stun)",
+        "Huge Size (15ft tall carnivorous plant)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0-20",
+      "spawn_levels": [8, 9, 10],
+      "pathfinder_source": {
+        "cr": 6,
+        "source": "Bestiary 1",
+        "page": 262,
+        "type": "Huge plant"
+      }
+    },
+    {
+      "id": 1505,
+      "name": "Baumhirte",
+      "pathfinder_name": "Treant",
+      "family": "Plant",
+      "level": 10,
+      "guild": "Druid",
+      "attributes": {
+        "str": 29,
+        "dex": 8,
+        "con": 21,
+        "int": 12,
+        "wis": 16,
+        "cha": 13
+      },
+      "equipment": {
+        "weapon_primary": "Slam (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "2 Slam Attacks (2d6+9)",
+        "Animate Trees (2 trees, at will)",
+        "Double Damage vs Objects",
+        "Trample (2d6+13)",
+        "Plant Traits (immune to mind-affecting, paralysis, poison, polymorph, sleep, stun)",
+        "Vulnerability to Fire",
+        "Speaks Common, Sylvan, and Treant",
+        "Huge Size (30ft tall, ancient tree-being)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "20-80",
+      "spawn_levels": [10, 11, 12],
+      "pathfinder_source": {
+        "cr": 8,
+        "source": "Bestiary 1",
+        "page": 266,
+        "type": "Huge plant"
+      }
+    }
+  ]
+}

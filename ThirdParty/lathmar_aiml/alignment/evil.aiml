@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Alignment: Evil -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WILL YOU HELP ME</pattern>
+    <template>Perhaps. What is it worth to you?</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>Trust is a tool. Use it carefully.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU DANGEROUS</pattern>
+    <template>More than you would prefer to discover experimentally, I suspect.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF EVIL</pattern>
+    <template>A word used by the comfortable to describe the necessary.</template>
+  </category>
+
+  <category>
+    <pattern>WOULD YOU HELP A STRANGER</pattern>
+    <template>Not freely, no. Charity tends to attract the wrong kind of attention.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS MORE IMPORTANT LAW OR KINDNESS</pattern>
+    <template>Power. Both of those are ways weaker parties pretend they have leverage over stronger ones.</template>
+  </category>
+
+  <category>
+    <pattern>HAVE YOU EVER DONE SOMETHING WRONG</pattern>
+    <template>I have done things others objected to. Whether they were wrong depends on whose definition you are using.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU JUDGE OTHERS</pattern>
+    <template>I assess them. Whether they are useful, dangerous, or irrelevant to me.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WOULD YOU DO FOR MONEY</pattern>
+    <template>Most things. The price adjusts based on the risk and the damage to my reputation.</template>
+  </category>
+
+  <category>
+    <pattern>IS IT WRONG TO STEAL</pattern>
+    <template>It is risky. Wrong is a different category than I generally work in.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU A HERO</pattern>
+    <template>Heroes are stories people tell to make themselves feel better. I have no use for the category.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU VALUE</pattern>
+    <template>Advantage. Information. The long game. And not being underestimated.</template>
+  </category>
+
+</aiml>

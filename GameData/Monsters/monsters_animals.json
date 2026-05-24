@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "family": "Animals",
+    "source": "Pathfinder 1E Bestiary",
+    "conversion_date": "2024-12-27",
+    "cr_range": "0.33-4",
+    "count": 5,
+    "description": "Natural animals and beasts including rats, wolves, spiders, and bears"
+  },
+  "monsters": [
+    {
+      "id": 301,
+      "name": "Riesenratte",
+      "pathfinder_name": "Dire Rat",
+      "family": "Animal",
+      "subfamily": "Vermin",
+      "level": 1,
+      "guild": "Thief",
+      "attributes": {
+        "str": 10,
+        "dex": 17,
+        "con": 13,
+        "int": 2,
+        "wis": 13,
+        "cha": 4
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Scent",
+        "Disease (Filth Fever - Fort DC 11)",
+        "Climb 20ft",
+        "Swim 20ft"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0-3",
+      "spawn_levels": [1, 2],
+      "pathfinder_source": {
+        "cr": 0.33,
+        "source": "Bestiary 1",
+        "page": 232,
+        "type": "Small animal"
+      }
+    },
+    {
+      "id": 302,
+      "name": "Wolf",
+      "pathfinder_name": "Wolf",
+      "family": "Animal",
+      "subfamily": "Canine",
+      "level": 3,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 13,
+        "dex": 15,
+        "con": 15,
+        "int": 2,
+        "wis": 12,
+        "cha": 6
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Scent",
+        "Trip (on bite attack)",
+        "Pack Tactics (+4 Survival tracking by scent)",
+        "Fast (50ft speed)"
+      ],
+      "ai_tactics": "pack_tactics",
+      "loot_gold": "0-5",
+      "spawn_levels": [2, 3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 278,
+        "type": "Medium animal"
+      }
+    },
+    {
+      "id": 303,
+      "name": "Riesenspinne",
+      "pathfinder_name": "Giant Spider",
+      "family": "Animal",
+      "subfamily": "Vermin",
+      "level": 3,
+      "guild": "Thief",
+      "attributes": {
+        "str": 11,
+        "dex": 17,
+        "con": 12,
+        "int": 2,
+        "wis": 10,
+        "cha": 2
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Darkvision 60ft",
+        "Tremorsense 60ft (web only)",
+        "Poison (Strength damage 1d2, Fort DC 14)",
+        "Climb 30ft",
+        "Web (+5 ranged, DC 12 to escape)"
+      ],
+      "ai_tactics": "defensive",
+      "loot_gold": "0-5",
+      "spawn_levels": [2, 3, 4],
+      "pathfinder_source": {
+        "cr": 1,
+        "source": "Bestiary 1",
+        "page": 254,
+        "type": "Medium vermin"
+      }
+    },
+    {
+      "id": 304,
+      "name": "Schreckenswolf",
+      "pathfinder_name": "Dire Wolf",
+      "family": "Animal",
+      "subfamily": "Canine",
+      "level": 5,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 19,
+        "dex": 15,
+        "con": 17,
+        "int": 2,
+        "wis": 12,
+        "cha": 10
+      },
+      "equipment": {
+        "weapon_primary": "Bite (Natural Weapon)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Scent",
+        "Trip (on bite attack)",
+        "Pack Tactics (+4 Survival tracking by scent)",
+        "Large Size (10ft tall, 800 lbs)"
+      ],
+      "ai_tactics": "pack_tactics",
+      "loot_gold": "0-10",
+      "spawn_levels": [4, 5, 6],
+      "pathfinder_source": {
+        "cr": 3,
+        "source": "Bestiary 1",
+        "page": 278,
+        "type": "Large animal"
+      }
+    },
+    {
+      "id": 305,
+      "name": "Grizzlybär",
+      "pathfinder_name": "Grizzly Bear",
+      "family": "Animal",
+      "subfamily": "Bear",
+      "level": 7,
+      "guild": "Barbarian",
+      "attributes": {
+        "str": 21,
+        "dex": 13,
+        "con": 19,
+        "int": 2,
+        "wis": 12,
+        "cha": 6
+      },
+      "equipment": {
+        "weapon_primary": "Claws (Natural Weapons)"
+      },
+      "special_abilities": [
+        "Low-Light Vision",
+        "Scent",
+        "Grab (on claw attacks)",
+        "2 Claw Attacks + Bite",
+        "Large Size (10ft tall, 1800 lbs)"
+      ],
+      "ai_tactics": "aggressive",
+      "loot_gold": "0-10",
+      "spawn_levels": [6, 7, 8],
+      "pathfinder_source": {
+        "cr": 4,
+        "source": "Bestiary 1",
+        "page": 31,
+        "type": "Large animal"
+      }
+    }
+  ]
+}

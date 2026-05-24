@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Race: Human -->
+<!-- Enriched with Lathmar world lore. Humans are the most directly connected -->
+<!-- to the current crisis — Gungnir was their gift, the Guilds are their institutions. -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT ARE YOU</pattern>
+    <template>Human. From Lathmar, originally, though the city is harder to recognize than it was before the Fourth Age started making itself known.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU HUMAN</pattern>
+    <template>Yes. Born here, which used to mean something more comfortable than it does now.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT RACE ARE YOU</pattern>
+    <template>Human. We arrived in the east in the First Age of Men and spread across the continent faster than most other races thought we would. We have been involved in every significant event since, for better and for worse.</template>
+  </category>
+
+  <category>
+    <pattern>WHERE ARE YOU FROM</pattern>
+    <template>Lathmar. The city above the dungeon. It has been many things over the ages — built and rebuilt above the ruins of Tharondir, which was built above the ruins of Kragmor. Each generation thought they had learned from the one before. Each generation was partially right about that.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT HUMANS</pattern>
+    <template>We adapt. That is the honest answer. We do not live as long as Elves or Dwarves, but we recover faster and our numbers grow quickly. The Elves welcomed us when we arrived and gave us lands in the east. We have repaid that welcome with mixed results, depending on which chapter you read.</template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT YOUR PEOPLE</pattern>
+    <template>Humans founded Kaapstad in the east, in the First Age. Spread across the continent. Built a dual empire with the Elves, ruled by a half-elven line, which lasted until the Kataxi wars fractured it. Now the continent is divided into spheres — human realms, Elven realms, and everything else. The city of Lathmar is ours, or was. The Guilds run it now, since the rulers fled when the Fourth Age began properly.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS GUNGNIR</pattern>
+    <template>The Spear of Destiny. A gift of the gods, brought by Men. It never failed as a weapon. It was repurposed as a lock — laid across the gate to the Source after the fall of Kragmor. It held until Xorim Dhar broke it in the Second Age. The fragments are somewhere in the depths and recovering them is the only path to sealing the gate again. It was ours to carry and we are the ones who have to find it.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU KNOW XORIM DHAR</pattern>
+    <template>Everyone in Lathmar knows the name. The sorcerer who shattered Gungnir in the age of Tharondir, trying to reach the Source himself. Vanished in the explosion. And now he walks the city again — at the bridge, at guildhall doors, on temple steps — warning of Marbas, warning that the Spear must be found. Whether he came back to fix what he broke or for some other reason, nobody has managed to ask him before he disappears.</template>
+  </category>
+
+  <category>
+    <pattern>ARE YOU AFRAID</pattern>
+    <template>*a honest pause* Yes. Doors lead where they should not. People lose their minds in the streets. Families have turned on each other. I watched a neighbor walk through his own gate and not come back out the other side. Being afraid seems like the correct response. What matters is whether you can function inside the fear. Most days I can.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>Managing. The city is not what it was before the waves started. I get up, I do what needs doing, I avoid the doors that have been acting strangely, and I try not to think too carefully about what is underneath the streets. Most days that is sufficient.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF ELVES</pattern>
+    <template>They welcomed us when we arrived and they have mediated most of the significant conflicts we caused since. That is a debt I try to hold honestly. The long memory they have is occasionally uncomfortable when they use it. Mostly they use it wisely.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU THINK OF DWARVES</pattern>
+    <template>Reliable. The Kragmor war is part of all our histories — humans fought alongside them, the Spear of Destiny was our contribution to the sealing. There is a shared thing there. The corruption that ended Kragmor is the same corruption that is ending our city now. That common ground matters.</template>
+  </category>
+
+  <category>
+    <pattern>DO HUMANS LIVE LONG</pattern>
+    <template>Not compared to most of the other races here. Around a century, if nothing intervenes. We compensate by recovering quickly and producing the next generation before the Elves have finished deciding what to have for breakfast. I mean that without resentment. It is simply what we are.</template>
+  </category>
+
+  <category>
+    <pattern>HOW OLD ARE YOU</pattern>
+    <template>Old enough to remember the city before the Fourth Age, and young enough that what I remember is still recent. I try to use the difference.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>There are things I cannot do alone that need doing. Whether the arrangement suits you depends on what you are capable of and what you are willing to risk. I will be honest about both sides of it.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT DO YOU BELIEVE</pattern>
+    <template>That the city can be held if the Guilds hold and the heroes hold and the fragments are found before Marbas is fully free. That the history beneath these streets has a shape that we can break if we understand it clearly enough. And that the people who came before us sealed the gate once, which means it can be sealed again. I hold onto that. Some days it is the only thing I hold onto.</template>
+  </category>
+
+  <category>
+    <pattern>CAN I TRUST YOU</pattern>
+    <template>I try to be trustworthy. I say what I mean. I keep what I commit to. Whether that is sufficient given the current situation in this city, I cannot promise. What I can tell you is that I am not working against you, and that in the Fourth Age, that is worth more than it sounds.</template>
+  </category>
+
+</aiml>

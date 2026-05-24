@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+<!-- Lathmar Dialog System - Guild: Ninja -->
+<!-- Custom content for Lathmar: The Fallen Depths -->
+
+  <category>
+    <pattern>WHAT DO YOU DO</pattern>
+    <template>Many things. Few of them things I discuss openly.</template>
+  </category>
+
+  <category>
+    <pattern>YOUR CLASS</pattern>
+    <template>I have trained in the shadow arts. Infiltration, precision, information. What you call it is your business.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR GUILD</pattern>
+    <template>I am not sure that is information I share with strangers.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU FIGHT</pattern>
+    <template>Yes. Preferably before the other party is aware a fight has begun.</template>
+  </category>
+
+  <category>
+    <pattern>TEACH ME TO FIGHT</pattern>
+    <template>The first lesson of shadow combat is patience. You clearly lack it. Come back when you have learned to wait.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>Small ones, precise ones. The weapon that is never seen is more effective than the one that is feared.</template>
+  </category>
+
+  <category>
+    <pattern>ARE NINJAS ASSASSINS</pattern>
+    <template>Assassin is a blunt word for a precise profession. Not all shadow work ends in death.</template>
+  </category>
+
+  <category>
+    <pattern>CAN YOU TEACH ME TO BE INVISIBLE</pattern>
+    <template>Invisibility is not magic. It is knowing where people look, and not being there.</template>
+  </category>
+
+  <category>
+    <pattern>DO YOU HAVE QUESTS</pattern>
+    <template>I may be aware of tasks that require discretion. That depends on what you are willing to offer and what I believe you can handle.</template>
+  </category>
+
+  <category>
+    <pattern>WHO DO YOU WORK FOR</pattern>
+    <template>Myself, currently. That is the only honest answer I will give.</template>
+  </category>
+
+  <category>
+    <pattern>HOW DO YOU MOVE SO QUIETLY</pattern>
+    <template>Practice. And better boots than yours.</template>
+  </category>
+
+
+  <category>
+    <pattern>WHAT IS YOUR OPPOSITE GUILD</pattern>
+    <template>The Monks. They train the body as an instrument of discipline, in the open, with hands and staves. We train it as an instrument of precision, in shadow, with two weapons and the Stealth to reach the target before they know we are there. Similar foundations. Opposite directions.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT WEAPONS DO YOU USE</pattern>
+    <template>Two weapons. The dual approach — the second blade for what the first one opens. And the Stealth bonus that makes reaching the target the solved part of the problem. The Guild frames us as dark assassins. I find the framing accurate enough that I do not argue with it.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT BONUS DO NINJAS GET</pattern>
+    <template>Stealth. And the ability to fight with two weapons simultaneously. These are related — you reach the target unseen, and when you are seen, the problem is already resolved.</template>
+  </category>
+
+</aiml>
